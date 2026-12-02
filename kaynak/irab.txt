@@ -1177,3 +1177,93 @@
 6|109|آية|فاعل|1|isim|جاءتهم fiilinin fâilidir; merfûdur.
 6|110|أفئدتهم|مفعول به|1|isim|نقلب fiilinin mef'ûlüdür; mansûbdur.
 6|110|أول|ظرف|3|isim|لم يؤمنوا fiiline bağlı zaman zarfıdır; مرة ona izâfe edilmiştir. Mansûbdur.
+6|111|الموتى|فاعل|1|isim|كلمهم fiilinin fâilidir; elif üzere takdirî zamme ile merfûdur.
+6|111|قبلا|حال|4|isim|حشرنا fiilinin mef'ûlünün (كل شيء) hâlidir; mansûbdur.
+6|112|عدوا|مفعول به ثان|4|isim|Cedvel'e göre جعلنا fiilinin ikinci mef'ûlüdür; birincisi شياطين'dir. لكل öne geçmiş sıfat olarak hâldir.
+6|112|شياطين|مفعول به|5|isim|Cedvel'e göre جعلنا'nın birinci mef'ûlüdür; عدوا'dan bedel olması da caizdir (o zaman ikinci mef'ûl لكل olur). Gayri munsarif olduğu için tenvin almaz.|بدل
+6|112|غرورا|مفعول لأجله|4|isim|Cedvel'e göre mef'ûl lehdir (aldatmak için); hâl yerinde masdar olması da caizdir.|حال
+6|113|أفئدة|فاعل|1|isim|لتصغى fiilinin fâilidir; merfûdur.
+6|114|حكما|تمييز|5|isim|Cedvel'e göre temyizdir; غير mef'ûl olarak öne geçmiştir. غير'den hâl olması da söylenir.|حال
+6|114|مفصلا|حال|2|isim|الكتاب kelimesinin hâlidir; mansûbdur.
+6|115|صدقا|حال|5|isim|Cedvel'e göre hâl yerinde masdardır (doğru olarak); mansûbdur. Mef'ûl leh olması da caizdir; Ukberî ve Suyûtî temyiz der.|مفعول لأجله;تمييز
+6|115|مبدل|اسم لا|3|isim|Cinsi nefyeden لا'nın ismidir; fetha üzere mebnîdir.
+6|116|أكثر|مفعول به|1|isim|تطع fiilinin mef'ûlüdür; mansûbdur.
+6|116|الظن|مفعول به|2|isim|يتبعون fiilinin mef'ûlüdür; إن nâfiye ile إلا arasında hasr vardır. Mansûbdur.
+6|117|أعلم|خبر إنّ|4|isim|Cedvel'e göre إنّ'nin haberidir; araya giren هو fasıl zamiridir. هو'nun mübtedâ, أعلم'in onun haberi olması da caizdir.|خبر
+6|117|من|مفعول به|6|isim|Cedvel'e göre ism-i mevsûldür ve bâ harfinin hazfiyle (nez'-i hâfız) mahallen mansûbdur: أعلم بمن يضل. أعلم'in delâlet ettiği gizli bir fiilin mef'ûlü ya da istifhâm olarak mübtedâ olduğu da söylenir.|مبتدأ
+6|119|كثيرا|اسم إنّ|2|isim|إنّ'nin ismidir; haberi ليضلون'dur. Mansûbdur.
+6|120|ظاهر|مفعول به|1|isim|ذروا fiilinin mef'ûlüdür; mansûbdur.
+6|121|لفسق|خبر إنّ|1|isim|إنّ'nin haberidir; lâm pekiştirme (mezhalika) lâmıdır. Merfûdur.
+6|121|الشياطين|اسم إنّ|1|isim|إنّ'nin ismidir; mansûbdur.
+6|122|ميتا|خبر كان|1|isim|كان'ın haberidir; mansûbdur.
+6|122|نورا|مفعول به|1|isim|جعلنا fiilinin mef'ûlüdür; mansûbdur.
+6|124|مثل|مفعول به|3|isim|نؤتى fiilinin (ikinci) mef'ûlüdür; nâib-i fâil gizli zamirdir. Mansûbdur.
+6|124|حيث|ظرف|6|isim|Cedvel'e göre zamme üzere mebnî zarftır; أعلم'in delâlet ettiği hazfedilmiş bir fiile bağlıdır, mahallen mansûbdur. Bazıları onu o fiilin mef'ûlü sayar.|مفعول به
+6|124|صغار|فاعل|2|isim|سيصيب fiilinin fâilidir; merfûdur.
+6|125|ضيقا|مفعول به ثان|2|isim|يجعل fiilinin ikinci mef'ûlüdür; birincisi صدره'dir. Mansûbdur.
+6|125|حرجا|نعت|5|isim|Cedvel'e göre ضيقا'nın sıfatıdır; جعل birden çok mef'ûl alabildiği için üçüncü mef'ûl olması da caizdir.|مفعول به
+6|126|مستقيما|حال|4|isim|صراط'ın pekiştiren (müekkide) hâlidir; âmili işaret ismidir ("işaret ederim" anlamı taşır). Mansûbdur.
+6|127|دار|مبتدأ|2|isim|Muahhar mübtedâdır; لهم öne geçmiş haberdir.
+6|128|معشر|منادى|2|isim|Muzâf münâdâdır; mansûbdur.
+6|128|مثواكم|خبر|2|isim|النار mübtedâsının haberidir; elif üzere takdirî zamme ile merfûdur.
+6|128|خالدين|حال|4|isim|مثواكم'deki mecrûr zamirden hâldir; nasb alameti yâdır.
+6|129|بعضا|مفعول به ثان|4|isim|Cedvel'e göre نولي fiilinin ikinci mef'ûlüdür; harf-i cerrin hazfiyle (nez'-i hâfız) mansûb olduğu da söylenir.
+6|130|رسل|فاعل|1|isim|يأتكم fiilinin fâilidir; merfûdur.
+6|131|مهلك|خبر كان|2|isim|يكن'in haberidir; ismi ربك'dir. Mansûbdur.
+6|132|درجات|مبتدأ|2|isim|Muahhar mübtedâdır; ولكل öne geçmiş haberdir.
+6|133|ما|مفعول به|3|isim|يستخلف fiilinin mef'ûlüdür; ism-i mevsûl mebnî olduğu için mahallen mansûbdur.
+6|134|ما|اسم إنّ|4|isim|إنّ'nin ismidir; ism-i mevsûl mebnî olduğu için mahallen mansûbdur, âid zamiri hazfedilmiştir.
+6|134|لآت|خبر إنّ|4|isim|إنّ'nin haberidir; tenvin sebebiyle düşen yâ üzere takdirî zamme ile merfûdur.
+6|135|عاقبة|اسم كان|3|isim|تكون'un ismidir; له öne geçmiş haberdir. Merfûdur.
+6|136|نصيبا|مفعول به|2|isim|جعلوا fiilinin mef'ûlüdür; mansûbdur.
+6|137|قتل|مفعول به|5|isim|Hafs kıraatinde زين fiilinin öne geçmiş (mukaddem) mef'ûlüdür; fâil شركاؤهم'dur. İbn Âmir'in meçhul زُيِّن kıraatinde nâib-i fâil olur.|نائب فاعل
+6|137|شركاؤهم|فاعل|4|isim|Hafs kıraatinde زين fiilinin fâilidir; mef'ûl قتل ondan önce gelmiştir. Merfûdur.
+6|138|حجر|نعت|3|isim|حرث kelimesinin sıfatıdır; merfûdur.
+6|138|ظهورها|نائب فاعل|2|isim|Meçhul حرمت fiilinin nâib-i fâilidir; merfûdur.
+6|138|افتراء|مفعول لأجله|5|isim|Cedvel'e göre mef'ûl lehdir; hâl yerinde masdar ya da mef'ûl-i mutlak olması da söylenir.|حال;مفعول مطلق
+6|139|خالصة|خبر|3|isim|ما ism-i mevsûlünün (mübtedâ) haberidir; merfûdur.
+6|139|ميتة|خبر كان|3|isim|يكن'in haberidir; ismi gizli zamirdir. Mansûbdur.
+6|140|سفها|مفعول لأجله|4|isim|Cedvel'e göre mef'ûl lehdir; hazfedilmiş bir fiilin mef'ûl-i mutlakı olması da caizdir.|مفعول مطلق
+6|140|مهتدين|خبر كان|1|isim|كانوا'nın haberidir; nasb alameti yâdır.
+6|141|مختلفا|حال|3|isim|النخل ve الزرع'ün hâlidir; mansûbdur.
+6|141|أكله|فاعل|5|isim|İsm-i fâil olan مختلفا'nın fâilidir; ism-i fâil fiil gibi amel etmiştir. Merfûdur.
+6|141|يوم|ظرف|2|isim|آتوا fiiline bağlı zaman zarfıdır; mansûbdur.
+6|142|حمولة|مفعول به|3|isim|Önceki âyetteki أنشأ fiilinin mef'ûlüdür (جنات'e atıfla); mansûbdur.
+6|142|عدو|خبر إنّ|1|isim|إنّ'nin haberidir; merfûdur.
+6|143|ثمانية|بدل|4|isim|Önceki âyetteki حمولة'dan bedeldir; mansûbdur.
+6|143|آلذكرين|مفعول به|4|isim|حرم fiilinin öne geçmiş (mukaddem) mef'ûlüdür; hemze inkârî istifhâm içindir. Nasb alameti yâdır.
+6|145|محرما|مفعول به|2|isim|لا أجد fiilinin mef'ûlüdür; mansûbdur.
+6|145|ميتة|خبر كان|2|isim|يكون'un haberidir; ismi gizli zamirdir. Mansûbdur.
+6|146|كل|مفعول به|2|isim|حرمنا fiilinin mef'ûlüdür; mansûbdur.
+6|147|ذو|خبر|2|isim|ربكم mübtedâsının haberidir; esmâ-i hamseden olduğu için ref alameti vavdır.
+6|148|آباؤنا|معطوف|4|isim|أشركنا'daki fâil zamirine (نا) atfedilmiştir; araya giren لا, munfasıl zamir getirmeye gerek bırakmamıştır. Merfûdur.
+6|148|علم|مبتدأ|4|isim|Muahhar mübtedâdır; من zâid olduğu için lafzen mecrûr, mahallen merfûdur. عندكم öne geçmiş haberdir.
+6|149|الحجة|مبتدأ|2|isim|Muahhar mübtedâdır; فلله öne geçmiş haberdir.
+6|149|أجمعين|توكيد|3|isim|هداكم'deki كم zamirinin te'kîdidir; nasb alameti yâdır.
+6|150|هلم|اسم فعل|4|fiil|"Getirin" (أحضروا) anlamında emir ism-i fiilidir; Hicazlılara göre tekil, çoğul, eril, dişil hep aynı kalır. Fâili gizli أنتم zamiridir.
+6|150|شهداءكم|مفعول به|4|isim|İsm-i fiil هلم'ün mef'ûlüdür; mansûbdur.
+6|151|إحسانا|مفعول به|6|isim|Cedvel'e göre takdir edilen أوصيكم fiilinin mef'ûlüdür (وأوصيكم بالوالدين إحسانا). Hazfedilmiş أحسنوا fiilinin mef'ûl-i mutlakı ya da mef'ûl leh olması da söylenir.|مفعول مطلق;مفعول لأجله
+6|151|وإياهم|معطوف|3|isim|نرزقكم'deki muttasıl كم zamirine atfedilmiş munfasıl zamirdir; mahallen mansûbdur.
+6|152|أشده|مفعول به|2|isim|يبلغ fiilinin mef'ûlüdür; mansûbdur.
+6|152|وسعها|مفعول به ثان|4|isim|نكلف fiilinin ikinci mef'ûlüdür; birincisi نفسا'dır. إلا'dan önce müstesnâ minh yoktur (istisnâ-i müferrağ). Mansûbdur.
+6|153|صراطي|خبر إنّ|3|isim|أنّ'nin haberidir; ismi هذا'daki ذا'dır. Yâdan önceki harf üzerinde takdirî zamme ile merfûdur.
+6|153|مستقيما|حال|4|isim|صراطي'nin pekiştiren (müekkide) hâlidir; âmili işaret ismidir. Mansûbdur.
+6|154|تماما|مفعول لأجله|5|isim|Cedvel'e göre mef'ûl lehdir; mansûbdur. Hâl yerinde masdar ya da mef'ûl-i mutlak olması da caizdir.|حال;مفعول مطلق
+6|154|موسى|مفعول به|1|isim|آتينا fiilinin birinci mef'ûlüdür; elif üzere takdirî fetha ile mansûbdur.
+6|155|مبارك|نعت|4|isim|Cedvel'e göre كتاب kelimesinin sıfatıdır; هذا'nın ikinci haberi olması da caizdir.|خبر
+6|156|لغافلين|خبر كان|2|isim|كنا'nın haberidir; إن hafifletilmiş إنّ'dir, lâm farık lâmıdır. Nasb alameti yâdır.
+6|157|أهدى|خبر كان|2|isim|كنا'nın haberidir; ism-i tafdîldir, takdirî fetha ile mansûbdur.
+6|157|بينة|فاعل|1|isim|جاءكم fiilinin fâilidir; merfûdur.
+6|158|إيمانها|فاعل|2|isim|لا ينفع fiilinin fâilidir; mef'ûl نفسا ondan önce gelmiştir. Merfûdur.
+6|159|شيعا|خبر كان|1|isim|كانوا'nın haberidir; mansûbdur.
+6|160|عشر|مبتدأ|2|isim|Muahhar mübtedâdır; فله öne geçmiş haberdir.
+6|160|مثلها|مفعول به|4|isim|يجزى fiilinin (ikinci) mef'ûlüdür; nâib-i fâil gizli zamirdir. Muzâf hazfedilmiştir: مثل جزائها. Mansûbdur.
+6|161|دينا|مفعول به|6|isim|Cedvel'e göre hazfedilmiş bir fiilin (عرفني) mef'ûlüdür. صراط'ın mahallinden (هدى'nın ikinci mef'ûlü) bedel olması da caizdir.|بدل
+6|161|ملة|بدل|4|isim|دينا'dan bedeldir; mansûbdur.
+6|161|حنيفا|حال|4|isim|إبراهيم'in hâlidir; muzâfun ileyhten hâl, muzâf onun cüz'ü gibi olduğu için caizdir. Mansûbdur.
+6|162|صلاتي|اسم إنّ|1|isim|إنّ'nin ismidir; mansûbdur.
+6|163|شريك|اسم لا|2|isim|Cinsi nefyeden لا'nın ismidir; fetha üzere mebnîdir.
+6|164|ربا|تمييز|5|isim|Cedvel'e göre temyizdir; غير ise öne geçmiş mef'ûldür. "Mâbud" anlamında hâl olması da söylenir.|حال
+6|164|وزر|مفعول به|2|isim|لا تزر fiilinin mef'ûlüdür; mansûbdur.
+6|165|خلائف|مفعول به ثان|2|isim|جعلكم fiilinin ikinci mef'ûlüdür; birincisi كم zamiridir. Gayri munsarif olduğu için tenvin almaz.
+6|165|درجات|بدل|6|isim|Cedvel'e göre فوق zarfından bedeldir; nasb alameti kesradır. Hâl (dereceler sahibi olarak), hâl yerinde masdar ya da mef'ûl-i mutlak olması da söylenir.|حال;مفعول مطلق
