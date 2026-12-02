@@ -834,3 +834,72 @@
 4|176|الثلثان|مبتدأ|3|isim|Muahhar mübtedadır; فلهما öne geçmiş haberdir; elif ile merfûdur.
 4|176|إخوة|خبر كان|3|isim|كانوا'nın haberidir; mansûbdur.
 4|176|رجالا|بدل|3|isim|إخوة'den bedeldir; mansûbdur.
+5|1|بهيمة|نائب فاعل|2|isim|Meçhul أحلت fiilinin nâib-i fâilidir; merfûdur.
+5|1|الصيد|مضاف إليه|2|isim|محلي kelimesine izâfe edilmiştir; izâfet sebebiyle محلين'in nûnu düşmüştür. Mecrûrdur.
+5|2|شعائر|مفعول به|1|isim|لا تحلوا fiilinin mef'ûlüdür; mansûbdur.
+5|2|شنآن|فاعل|2|isim|يجرمنكم fiilinin fâilidir; mef'ûl olan كم zamirinden sonra gelmiştir. Merfûdur.
+5|3|الميتة|نائب فاعل|2|isim|Meçhul حرمت fiilinin nâib-i fâilidir; merfûdur.
+5|3|فسق|خبر|1|isim|ذلكم işaret isminin haberidir; merfûdur.
+5|4|الطيبات|نائب فاعل|2|isim|Meçhul أحل fiilinin nâib-i fâilidir; merfû, alameti zammedir.
+5|4|مكلبين|حال|3|isim|علمتم'deki fâil zamirinin hâlidir (avcı köpek yetiştirenler olarak); cemi müzekker sâlim olduğu için nasb alameti yâdır.
+5|5|حل|خبر|2|isim|طعام mübtedâsının haberidir; merfûdur.
+5|5|أجورهن|مفعول به ثان|3|isim|آتيتموهن fiilinin ikinci mef'ûlüdür; birinci mef'ûl هن zamiridir. Mansûbdur.
+5|6|وجوهكم|مفعول به|1|isim|اغسلوا fiilinin mef'ûlüdür; mansûbdur.
+5|6|جنبا|خبر كان|2|isim|كنتم'in haberidir; mansûbdur.
+5|7|نعمة|مفعول به|1|isim|اذكروا fiilinin mef'ûlüdür; mansûbdur.
+5|7|وميثاقه|معطوف|2|isim|و ile نعمة kelimesine atfedilmiştir; ona uyarak mansûbdur.
+5|8|قوامين|خبر كان|2|isim|كونوا'nın haberidir; cemi müzekker sâlim olduğu için nasb alameti yâdır.
+5|8|أقرب|خبر|2|isim|هو mübtedâsının haberidir; ism-i tafdîldir, merfûdur.
+5|9|الله|فاعل|1|isim|وعد fiilinin fâilidir; merfûdur.
+5|9|مغفرة|مبتدأ|2|isim|Muahhar mübtedâdır; لهم öne geçmiş haberdir.
+5|10|أصحاب|خبر|2|isim|أولئك mübtedâsının haberidir; merfûdur.
+5|11|قوم|فاعل|2|isim|هم fiilinin fâilidir; merfûdur.
+5|11|المؤمنون|فاعل|1|isim|فليتوكل fiilinin fâilidir; cemi müzekker sâlim olduğu için ref alameti vavdır.
+5|12|ميثاق|مفعول به|1|isim|أخذ fiilinin mef'ûlüdür; mansûbdur.
+5|12|نقيبا|تمييز|2|isim|اثني عشر sayısının temyizidir; mansûbdur.
+5|13|قلوبهم|مفعول به|1|isim|جعلنا fiilinin birinci mef'ûlüdür; mansûbdur.
+5|13|قاسية|مفعول به ثان|3|isim|جعل (kıldı) fiilinin ikinci mef'ûlüdür; mansûbdur.
+5|14|العداوة|مفعول به|2|isim|أغرينا fiilinin mef'ûlüdür; mansûbdur.
+5|14|الله|فاعل|1|isim|ينبئهم fiilinin fâilidir; merfûdur.
+5|15|رسولنا|فاعل|1|isim|جاءكم fiilinin fâilidir; merfûdur.
+5|15|نور|فاعل|2|isim|İkinci جاءكم fiilinin fâilidir; araya cer-mecrûr girmiştir. Merfûdur.
+5|16|الله|فاعل|2|isim|يهدي fiilinin fâilidir; araya به girmiştir. Merfûdur.
+5|16|رضوانه|مفعول به|1|isim|اتبع fiilinin mef'ûlüdür; mansûbdur.
+5|17|شيئا|مفعول به|2|isim|يملك fiilinin mef'ûlüdür; mansûbdur.
+5|17|ملك|مبتدأ|2|isim|Muahhar mübtedâdır; لله öne geçmiş haberdir.
+5|18|أبناء|خبر|1|isim|نحن mübtedâsının haberidir; merfûdur.
+5|18|بشر|خبر|1|isim|أنتم mübtedâsının haberidir; merfûdur.
+5|19|بشير#2|فاعل|2|isim|جاءكم fiilinin fâilidir; merfûdur.
+5|20|أنبياء|مفعول به|2|isim|جعل fiilinin mef'ûlüdür; araya فيكم girmiştir. Gayri munsarif olduğu için tenvin almaz; mansûbdur.
+5|20|ملوكا|مفعول به ثان|2|isim|جعلكم fiilinin ikinci mef'ûlüdür; birincisi كم zamiridir. Mansûbdur.
+5|21|الله|فاعل|1|isim|كتب fiilinin fâilidir; merfûdur.
+5|21|خاسرين|حال|2|isim|تنقلبوا'daki fâil zamirinin hâlidir; nasb alameti yâdır.
+5|22|قوما|اسم إنّ|2|isim|إنّ'nin ismidir; فيها öne geçmiş haberdir. Mansûbdur.
+5|22|داخلون|خبر إنّ|2|isim|إنا'daki إنّ'nin haberidir; ref alameti vavdır.
+5|23|رجلان|فاعل|1|isim|قال fiilinin fâilidir; tesniye olduğu için ref alameti eliftir.
+5|23|مؤمنين|خبر كان|1|isim|كنتم'in haberidir; nasb alameti yâdır.
+5|24|أبدا|ظرف|2|isim|Zaman zarfıdır; لن ندخل fiiline bağlıdır. Mansûbdur.
+5|24|قاعدون|خبر إنّ|3|isim|إنا'daki إنّ'nin haberidir; هاهنا (ها tenbih, هنا mekân zarfı) habere bağlıdır. Merfûdur.
+5|25|نفسي|مفعول به|2|isim|أملك fiilinin mef'ûlüdür; إلا'dan önce müstesnâ minh zikredilmediği için (istisnâ-i müferrağ) fiil ona doğrudan etki eder.
+5|26|محرمة|خبر إنّ|1|isim|إنها'daki إنّ'nin haberidir; merfûdur.
+5|26|سنة|تمييز|2|isim|أربعين sayısının temyizidir; mansûbdur.
+5|27|نبأ|مفعول به|1|isim|اتل fiilinin mef'ûlüdür; mansûbdur.
+5|27|قربانا|مفعول به|2|isim|قربا fiilinin mef'ûlüdür; mansûbdur.
+5|28|يدك|مفعول به|1|isim|بسطت fiilinin mef'ûlüdür; mansûbdur.
+5|28|يدي|مفعول به|3|isim|İsm-i fâil olan باسط'ın mef'ûlüdür; ism-i fâil fiil gibi amel etmiştir. Mansûbdur.
+5|29|جزاء|خبر|1|isim|ذلك mübtedâsının haberidir; merfûdur.
+5|30|نفسه|فاعل|2|isim|طوعت fiilinin fâilidir; merfûdur.
+5|30|قتل|مفعول به|2|isim|طوعت fiilinin mef'ûlüdür; mansûbdur.
+5|31|غرابا|مفعول به|1|isim|بعث fiilinin mef'ûlüdür; mansûbdur.
+5|31|مثل|خبر كان|2|isim|أكون'un haberidir; mansûbdur.
+5|32|نفسا|مفعول به|1|isim|قتل fiilinin mef'ûlüdür; mansûbdur.
+5|32|رسلنا|فاعل|1|isim|جاءتهم fiilinin fâilidir; merfûdur.
+5|33|جزاء|مبتدأ|2|isim|إنما'dan sonra gelen mübtedâdır; haberi أن يقتلوا masdarıdır.
+5|33|خزي|خبر|3|isim|Cedvel'e göre ذلك işaret isminin haberidir; merfûdur. لهم'u öne geçmiş haber, خزي'yi muahhar mübtedâ sayan görüş de vardır.|مبتدأ
+5|34|الذين|مستثنى|2|isim|إلا ile istisna edilmiştir; ism-i mevsûl mebnî olduğu için mahallen mansûbdur. Ukberî istisnâyı munkatı sayıp الذين'i mübtedâ yapmayı da caiz görür.|مبتدأ
+5|35|الوسيلة|مفعول به|1|isim|ابتغوا fiilinin mef'ûlüdür; mansûbdur.
+5|36|ومثله|معطوف|2|isim|و ile ما ism-i mevsûlüne atfedilmiştir; ona uyarak mansûbdur (أنّ'nin ismi).
+5|37|عذاب|مبتدأ|2|isim|Muahhar mübtedâdır; لهم öne geçmiş haberdir.
+5|38|أيديهما|مفعول به|1|isim|اقطعوا fiilinin mef'ûlüdür; mansûbdur.
+5|39|الله|اسم إنّ|1|isim|إنّ'nin ismidir; mansûbdur.
+5|40|ملك|مبتدأ|2|isim|Muahhar mübtedâdır; له öne geçmiş haberdir. Cümle أنّ'nin haberidir.
