@@ -964,3 +964,63 @@
 5|78|الذين|نائب فاعل|2|isim|Meçhul لعن fiilinin nâib-i fâilidir; ism-i mevsûl mebnî olduğu için mahallen merfûdur.
 5|80|أنفسهم|فاعل|2|isim|قدمت fiilinin fâilidir; merfûdur.
 5|80|خالدون|خبر|2|isim|هم mübtedâsının haberidir; في العذاب ona bağlıdır. Ref alameti vavdır.
+5|81|أولياء|مفعول به ثان|2|isim|اتخذوهم fiilinin ikinci mef'ûlüdür; birincisi هم zamiridir. Gayri munsarif olduğu için tenvin almaz; mansûbdur.
+5|81|كثيرا|اسم إنّ|3|isim|لكنّ'nin (inne'nin kardeşi) ismidir; haberi فاسقون'dur. Mansûbdur.
+5|82|عداوة|تمييز|2|isim|أشد ism-i tafdîlinin temyizidir; mansûbdur.
+5|82|اليهود|مفعول به ثان|5|isim|Cedvel'in ana i'râbına göre تجدن fiilinin ikinci mef'ûlüdür, birinci mef'ûl أشد'dır. Cedvel, اليهود'un birinci, أشد'ın ikinci mef'ûl olmasını da caiz görür ve daha zâhir sayar; bu yüzden o şık yok.|مفعول به
+5|83|أعينهم|مفعول به|1|isim|ترى fiilinin mef'ûlüdür; mansûbdur.
+5|84|ربنا|فاعل|1|isim|يدخلنا fiilinin fâilidir; mef'ûl olan نا zamirinden sonra gelmiştir. Merfûdur.
+5|85|جنات|مفعول به ثان|3|isim|أثابهم fiilinin ikinci mef'ûlüdür; birincisi هم zamiridir. Nasb alameti kesradır.
+5|85|خالدين|حال|2|isim|أثابهم'deki هم zamirinin hâlidir; nasb alameti yâdır.
+5|87|طيبات|مفعول به|1|isim|لا تحرموا fiilinin mef'ûlüdür; cemi müennes sâlim olduğu için nasb alameti kesradır.
+5|88|حلالا|حال|5|isim|Cedvel'e göre hazfedilmiş mef'ûlden (رزقكموه) hâldir; mansûbdur. Mevsûfu (طعاما) hazfedilmiş mef'ûl bih olduğu da söylenir.|مفعول به
+5|89|إطعام|خبر|2|isim|كفارته mübtedâsının haberidir; merfûdur.
+5|89|فصيام|خبر|4|isim|Hazfedilmiş bir mübtedânın haberidir: "onun keffâreti üç gün oruçtur" (فكفارته صيام). Fâ şartın cevabına bağlayan fâdır. Merfûdur.
+5|90|الخمر|مبتدأ|2|isim|إنما'dan sonra gelen mübtedâdır; haberi رجس'tir.
+5|90|رجس|خبر|1|isim|الخمر ve ona atfedilenlerin haberidir; merfûdur.
+5|91|الشيطان|فاعل|1|isim|يريد fiilinin fâilidir; merfûdur.
+5|92|البلاغ|مبتدأ|3|isim|Muahhar mübtedâdır; على رسولنا öne geçmiş haberdir. أنما'daki ما kâffedir, أنّ'nin amelini engellemiştir.
+5|93|جناح|اسم كان|3|isim|ليس'in (kâne'nin kardeşi) muahhar ismidir; على الذين öne geçmiş habere bağlıdır. Merfûdur.
+5|94|أيديكم|فاعل|2|isim|تناله fiilinin fâilidir; mef'ûl olan ه zamirinden sonra gelmiştir. Merfûdur.
+5|95|متعمدا|حال|2|isim|قتل'deki fâil zamirinin (ikinci) hâlidir; mansûbdur.
+5|95|هديا|حال|5|isim|Cedvel'e göre به'deki zamirden hâldir; mansûbdur. Hazfedilmiş bir fiilin mef'ûl-i mutlakı ya da temyiz olduğu da söylenir.|مفعول مطلق;تمييز
+5|95|صياما|تمييز|3|isim|عدل ذلك ifadesindeki "denk" anlamının temyizidir; mansûbdur.
+5|96|صيد|نائب فاعل|2|isim|Meçhul أحل fiilinin nâib-i fâilidir; merfûdur.
+5|96|متاعا|مفعول لأجله|4|isim|Cedvel'e göre mef'ûl lehdir (faydalanmanız için); mansûbdur. متّع fiilinin masdar ismi olarak mef'ûl-i mutlak olması da caizdir.|مفعول مطلق
+5|97|قياما|مفعول به ثان|3|isim|جعل fiilinin ikinci mef'ûlüdür; birincisi الكعبة'dir. جعل "yarattı" anlamında alınırsa hâl olur.|حال
+5|98|شديد|خبر إنّ|1|isim|أنّ'nin haberidir; merfûdur.
+5|99|ما|نافية|4|ma|Bu ما nefiy edatıdır ve amel etmez; إلا ile birlikte hasr ifade eder. Sonrası mübtedâ (البلاغ) ve öne geçmiş haberdir (على الرسول).
+5|100|الخبيث|فاعل|1|isim|لا يستوي fiilinin fâilidir; merfûdur.
+5|100|كثرة|فاعل|2|isim|أعجبك fiilinin fâilidir; mef'ûl olan ك zamirinden sonra gelmiştir. Merfûdur.
+5|101|القرآن|نائب فاعل|2|isim|Meçhul ينزل fiilinin nâib-i fâilidir; merfûdur.
+5|102|قوم|فاعل|1|isim|سألها fiilinin fâilidir; merfûdur.
+5|102|كافرين|خبر كان|2|isim|أصبحوا'nın (kâne'nin kardeşi) haberidir; nasb alameti yâdır.
+5|103|الكذب|مفعول به|1|isim|يفترون fiilinin mef'ûlüdür; mansûbdur.
+5|104|حسبنا|مبتدأ|3|isim|Mübtedâdır; haberi ما ism-i mevsûlüdür ("bize yeten şey… bulduğumuzdur").
+5|104|شيئا|مفعول به|1|isim|لا يعلمون fiilinin mef'ûlüdür; mansûbdur.
+5|105|عليكم|اسم فعل|4|fiil|Cer-mecrûrdan nakledilmiş emir ism-i fiilidir; "kendinize sarılın, kendinize bakın" (الزموا) anlamındadır. Mebnîdir, fâili gizli أنتم zamiridir.
+5|105|أنفسكم|مفعول به|4|isim|İsm-i fiil عليكم'in mef'ûlüdür; mansûbdur.
+5|106|أحدكم|مفعول به|3|isim|حضر fiilinin öne geçmiş (mukaddem) mef'ûlüdür; fâil الموت'tir. Mansûbdur.
+5|106|مصيبة|فاعل|2|isim|أصابتكم fiilinin fâilidir; merfûdur.
+5|107|إثما|مفعول به|2|isim|استحقا fiilinin mef'ûlüdür; mansûbdur.
+5|107|مقامهما|مفعول مطلق|5|isim|يقومان fiilinin mef'ûl-i mutlakıdır (onların durduğu gibi durarak); mansûbdur.
+5|107|الأوليان|فاعل|6|isim|Cedvel'in seçtiği görüşe göre استحق fiilinin fâilidir; tesniye olduğu için ref alameti eliftir. Ukberî beş vecih sayar: fâil, mübtedâ, hazfedilmiş mübtedânın haberi, يقومان'daki zamirden bedel ya da آخران'ın sıfatı.|مبتدأ;خبر;بدل;نعت
+5|108|أدنى|خبر|2|isim|ذلك mübtedâsının haberidir; ism-i tafdîldir, takdiri ref.
+5|108|أيمان|نائب فاعل|2|isim|Meçhul ترد fiilinin nâib-i fâilidir; merfûdur.
+5|109|الرسل|مفعول به|1|isim|يجمع fiilinin mef'ûlüdür; mansûbdur.
+5|110|وكهلا|حال|5|isim|Cedvel'e göre في المهد cer-mecrûrunun yerini tuttuğu hâle atfedilmiştir; yani o da hâldir ("beşikteyken ve yetişkin iken"). Mansûbdur.|معطوف
+5|110|الكتاب|مفعول به ثان|3|isim|علمتك fiilinin ikinci mef'ûlüdür; birincisi ك zamiridir. Mansûbdur.
+5|111|مسلمون|خبر إنّ|1|isim|أنّنا'daki أنّ'nin haberidir; ref alameti vavdır.
+5|112|ربك|فاعل|1|isim|يستطيع fiilinin fâilidir; merfûdur.
+5|112|مائدة|مفعول به|1|isim|ينزل fiilinin mef'ûlüdür; mansûbdur.
+5|113|قلوبنا|فاعل|1|isim|تطمئن fiilinin fâilidir; merfûdur.
+5|114|ربنا|نعت|5|isim|Cedvel'e göre lafza-i celâlin (اللهم) sıfatıdır; muzâf olduğu için mahalle uyarak mansûbdur. Sîbeveyh'e göre اللهم sıfat almaz; bu görüşe göre ربنا ayrı bir münâdâdır.|منادى
+5|114|عيدا|خبر كان|2|isim|تكون fiilinin haberidir; mansûbdur.
+5|115|عذابا|مفعول مطلق|3|isim|أعذبه fiilinin mef'ûl-i mutlakıdır; masdar ismidir (asıl masdar تعذيب). Mansûbdur.
+5|115|أحدا|مفعول به|4|isim|لا أعذبه fiilinin mef'ûlüdür. Bu fiildeki ه zamiri azaba (masdara) döner ve mef'ûl-i mutlaktır; asıl mef'ûl أحدا'dır.
+5|117|شهيدا|خبر كان|1|isim|كنت'in haberidir; mansûbdur.
+5|117|الرقيب|خبر كان|4|isim|كنت'in haberidir; araya giren أنت fasıl zamiridir (ya da ت zamirini pekiştirir). Mansûbdur.
+5|118|عبادك|خبر إنّ|1|isim|إنّ'nin haberidir; ismi هم zamiridir. Merfûdur.
+5|119|صدقهم|فاعل|2|isim|ينفع fiilinin fâilidir; mef'ûl الصادقين ondan önce gelmiştir. Merfûdur.
+5|119|الفوز|خبر|1|isim|ذلك mübtedâsının haberidir; merfûdur.
+5|120|ملك|مبتدأ|2|isim|Muahhar mübtedâdır; لله öne geçmiş haberdir.
