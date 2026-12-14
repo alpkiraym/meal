@@ -170,3 +170,25 @@
 4|142|4-5|المشاكلة|3||Allah'ın, münafıkların aldatmasına verdiği karşılık, onların fiiliyle aynı kelimeyle (aldatan) anılmıştır. Cezanın, işlenen suçun adıyla söylenmesidir.
 4|160|0-0|التنكير|2||ظلم kelimesinin nekre gelmesi zulmün türünü belirsiz bırakır; her türlü haksızlığın dünyada ve ahirette cezayı gerektirebileceğini, ayrıca bu zulmün büyüklüğünü hissettirir.
 4|175|7-9|المجاز المرسل|2||Rahmet, rahmetin bulunduğu yer olan cennet anlamında kullanılmıştır (hâl söylenip mahal kastedilmesi).
+5|6|28-33|الكناية|2|المجاز المرسل;الاستعارة التصريحية|"Biriniz tuvaletten (alçak yerden) gelirse" ifadesi, def-i hâceti edepli bir dille anlatır. Araplar bu ihtiyaç için alçak yerlere gittikleri için yer adı söylenip asıl durum kastedilmiştir.
+5|8|14-16|التكرار|2|الإطناب;الطباق|"Adaletten ayrılmayın" dendikten hemen sonra "adil olun" emri tekrar edilir. Derviş'e göre bu tekrar, bir topluluğa duyulan kinin bile adaleti terk ettirmemesi gerektiğini pekiştirir.
+5|11|11-14|المجاز المرسل|2|الكناية;الاستعارة التصريحية|"Ellerini size uzatmak" ile size zarar vermek kastedilmiştir. Zarar elle verildiği için sebep söylenip sonuç kastedilmiştir; Derviş alâkayı sebebiyye olarak belirtir.
+5|16|8-12|الاستعارة التصريحية|2|الطباق;المقابلة|Küfür ve sapıklık karanlıklara, iman ve hidayet nura benzetilmiştir. Benzetilenler söylenmeyip yalnızca karanlık ve nur anıldığı için istiâre-i tasrîhiyyedir.
+5|32|17-20|التشبيه التمثيلي|1|التشبيه المرسل;التشبيه البليغ|Haksız yere bir canı öldürmek bütün insanları öldürmeye, bir canı kurtarmak bütün insanları kurtarmaya benzetilmiştir. Derviş bunu temsîlî teşbih sayar; amaç cana kıymanın ağırlığını ve hayatı korumanın değerini göstermektir.
+5|44|9-10|الإطناب|2|التتميم|Peygamberlerin hepsi zaten müslüman olduğu hâlde "teslim olmuş (müslüman) peygamberler" denmiştir. Derviş'e göre bu sıfat, büyük şahsiyetlerde bulunduğunu göstererek sıfatın kendisini yüceltmek içindir.
+5|46|14-16|التشبيه البليغ|2|الاستعارة التصريحية|İncil, benzetme edatı kullanılmadan hidayet ve nur olarak anılmıştır; böylece âdeta hidayetin ve nurun kendisi gibi gösterilir.
+5|47|7-12|التكرار|2|الإطناب|"Kim Allah'ın indirdiğiyle hükmetmezse" cümlesi 44, 45 ve 47. âyetlerde tekrar eder; her defasında farklı bir sonla (kâfirler, zalimler, fâsıklar) biter. Tekrar hükmü pekiştirir.
+5|54|15-20|الطباق|1|المقابلة|"Alçakgönüllü" (أذلة) ile "onurlu, güçlü" (أعزة) birbirinin zıddıdır: müminlere karşı yumuşak, kâfirlere karşı onurlu oldukları anlatılır.
+5|60|20-22|المجاز المرسل|2|الكناية;التشبيه البليغ|"Yerce daha kötü" denip o yerin ehli kastedilmiştir. Mekân söylenip orada bulunanlar kastedildiği için alâka mahalliyyedir.
+5|64|5-6|المشاكلة|3|الكناية;المجاز المرسل|Yahudilerin "Allah'ın eli bağlıdır" sözüne karşılık "kendi elleri bağlansın" denmiştir; beddua, onların sözüyle aynı lafızla getirilmiştir.
+5|64|33-36|الكناية|2|الاستعارة التصريحية|"Savaş için ateş yakmak" ifadesi savaş çıkarmaktan kinayedir.
+5|64|34-38|الطباق|1|الكناية;المقابلة|"Yaktılar" ile "söndürdü" birbirinin zıddıdır: onlar savaş ateşi yaktıkça Allah'ın onu söndürdüğü anlatılır.
+5|66|2-4|الإيجاز|3|المجاز المرسل|"Tevrat'ı ve İncil'i ayakta tutsalardı" sözünde muzâf hazfedilmiştir; kastedilen, onların hükümlerini uygulamaktır.
+5|68|4-6|التنكير|2|التعريف|شيء kelimesinin nekre gelmesi değersizliği bildirir: Tevrat'ı ve İncil'i ayakta tutmadıkça sayılmaya değer hiçbir şey üzerinde değilsiniz.
+5|70|15-18|الالتفات|1|المقابلة;التقديم|"Bir kısmını yalanladılar" mâzî, "bir kısmını öldürüyorlar" muzâri fiille gelmiştir. Derviş'e göre fiil kipindeki bu geçiş, geçmişteki öldürme sahnesini göz önünde canlandırır ve dehşetini artırır.
+5|75|13-15|الكناية|2|المجاز المرسل|"İkisi de yemek yerlerdi" sözü, Îsâ ve annesinin beşer olduklarından kinayedir. Yemek yemenin gerektirdiği hâller açıkça söylenmeden edepli bir dille ilâh olamayacakları anlatılır.
+5|75|21-24|التكرار|2|الإطناب|"Bak" emri iki kez gelir: ilkiyle âyetlerin nasıl açıklandığına, ikincisiyle onların nasıl çevrildiğine bakılması istenir. Tekrar, dikkatli düşünmeye çağırır.
+5|93|15-20|التكرار|2|الإطناب|"Sakınmak" fiili tekrar edilmiş, iman ve ihsanla birlikte anılmıştır. Derviş bu tekrarı kişinin kendisiyle, insanlarla ve Rabbiyle ilişkisine ya da hayatın üç dönemine işaret olarak yorumlar.
+5|94|6-8|التنكير|2|التعريف|"Avdan bir şeyle" ifadesindeki nekre, imtihanın büyük belâlardan olmadığını, küçük ve hafif olduğunu hissettirir. Derviş'e göre bu yumuşak ifade müminleri sabra teşvik eder.
+5|95|35-37|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|İhram yasağını çiğnemenin kötü sonucu, tadı acı bir yiyeceğe benzetilmiş; ona ait olan "tatmak" fiili kullanılmıştır. Derviş bunu mekniyye-tebeiyye olarak niteler.
+5|99|7-10|الطباق|1|المقابلة|"Açığa vurduklarınız" ile "gizledikleriniz" birbirinin zıddıdır; Allah'ın her ikisini de bildiği vurgulanır.
