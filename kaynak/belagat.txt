@@ -192,3 +192,29 @@
 5|94|6-8|التنكير|2|التعريف|"Avdan bir şeyle" ifadesindeki nekre, imtihanın büyük belâlardan olmadığını, küçük ve hafif olduğunu hissettirir. Derviş'e göre bu yumuşak ifade müminleri sabra teşvik eder.
 5|95|35-37|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|İhram yasağını çiğnemenin kötü sonucu, tadı acı bir yiyeceğe benzetilmiş; ona ait olan "tatmak" fiili kullanılmıştır. Derviş bunu mekniyye-tebeiyye olarak niteler.
 5|99|7-10|الطباق|1|المقابلة|"Açığa vurduklarınız" ile "gizledikleriniz" birbirinin zıddıdır; Allah'ın her ikisini de bildiği vurgulanır.
+6|1|7-8|الطباق|1|المقابلة|"Karanlıklar" ile "nur" birbirinin zıddıdır. Derviş ayrıca karanlıkların çoğul, nurun tekil gelmesinin batıl yolların çok, hakkın tek oluşuna işaret ettiğini belirtir.
+6|1|13-13|الإيجاز|3|التتميم|يعدلون fiilinin mef'ûlü söylenmemiştir; bağlamdan anlaşıldığı için hazfedilmiştir: Rablerine başkalarını denk tutarlar.
+6|2|7-7|التنكير|2|التعريف|أجلا kelimesinin nekre gelmesi, belirlenen ecelin önemini ve büyüklüğünü hissettirir.
+6|6|11-14|الالتفات|1|الإيجاز|Âyet helak edilen nesillerden üçüncü şahısla söz ederken "size vermediğimiz imkânları" diye dinleyenlere doğrudan hitap eder. Bu geçiş, muhatapları uyarının içine çeker.
+6|6|15-18|المجاز المرسل|2|الاستعارة التصريحية;الكناية|"Göğü üzerlerine bol bol gönderdik" denip gökten inen yağmur kastedilmiştir. Mahal söylenip ondan gelen kastedildiği için alâka mahalliyyedir.
+6|7|6-7|الإطناب|2|التتميم|Dokunmak zaten elle olur; yine de "elleriyle" denmiştir. Derviş'e göre bu ek, görme ile dokunmayı birleştirerek inkârlarının ne kadar inatçı olduğunu gösterir.
+6|25|4-7|الكناية|2|الاستعارة التصريحية|Kalplerin üzerine örtüler konması ve kulaklarda ağırlık, akıllarının ve duyularının hakkı kabule kapalı olmasından kinayedir.
+6|26|1-4|الجناس|2|التكرار;الطباق|ينهون ile ينأون arasında yalnızca bir harf farkı vardır. Derviş bunu cinâs-ı tasrîf olarak anar: hem başkalarını alıkoyarlar hem de kendileri uzak dururlar.
+6|27|0-5|الإيجاز|3|التتميم|لو şartının cevabı söylenmemiştir. Cevabın hazfi, ateşin başında durdurulduklarında görülecek manzaranın anlatılamayacak kadar korkunç olduğunu okuyucunun hayaline bırakır.
+6|30|14-15|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Azap tadılan bir şeye benzetilmiş; benzetilen söylenmeyip ona ait olan "tatmak" fiili kullanılmıştır.
+6|31|20-20|الاستعارة التصريحية|2|التشبيه البليغ;الكناية|Günahlar insanın sırtına yüklenen ağır yüklere benzetilmiş; benzetilen söylenmeyip yalnızca "yükler" (أوزار) anılmıştır. "Sırtlarında" ifadesi bu ağırlığı daha da vurgular.
+6|34|10-12|الالتفات|1|التكرار|Âyet "sabrettiler, eziyete uğradılar" diye üçüncü şahısla anlatırken "yardımımız geldi" diye birinci çoğul şahsa geçer. Yardımı doğrudan Allah'ın ağzından anmak, onun büyüklüğünü hissettirir ve sabra teşvik eder.
+6|49|3-4|الاستعارة التبعية|3|الاستعارة التصريحية;الاستعارة المكنية|Azap, dilediği gibi dokunup acı veren canlı bir varlık gibi gösterilmiş ve "dokunmak" fiili ona verilmiştir. Derviş bunu tasrîhiyye-tebeiyye olarak niteler.
+6|50|24-25|الطباق|1|التشبيه البليغ;الاستعارة التصريحية|"Kör" ile "gören" birbirinin zıddıdır; sapık ile hidayete ermiş olanın eşit olmadığı anlatılır. Derviş, bu iki kelimenin aynı zamanda teşbih ya da istiâre yoluyla sapık ve hidayet ehli için kullanıldığını belirtir.
+6|59|1-2|الاستعارة التصريحية|2|التشبيه البليغ;الكناية|Gayb kilitli hazinelere benzetilmiş, benzetilen söylenmeyip yalnızca "anahtarlar" anılmıştır. Gaybı açacak anahtarların yalnızca Allah'ın katında olduğu anlatılır.
+6|59|23-26|الطباق|1|المقابلة;مراعاة النظير|"Yaş" ile "kuru" birbirinin zıddıdır. Önceki "kara ve deniz" karşıtlığıyla birlikte, yaratılmış her şeyin Allah'ın ilmi içinde olduğunu kapsayıcı biçimde anlatır.
+6|71|17-22|التشبيه التمثيلي|1|التشبيه المرسل;التشبيه البليغ|Hidayetten sonra şirke dönmek, şeytanların yeryüzünde ayartıp şaşkın bıraktığı kimsenin hâline benzetilmiştir. Benzetme bir tablo üzerinden kurulduğu için temsîlîdir.
+6|93|26-28|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Ölümün şiddetli sıkıntıları, insanı kaplayıp boğan sulara benzetilmiş ve "gamarât" (boğan sular) kelimesi kullanılmıştır. Derviş bunu temsîlî istiâre olarak niteler.
+6|96|0-1|الاستعارة التصريحية|2|التشبيه التمثيلي|Sabahın aydınlığının ortaya çıkışı, bir şeyin yarılıp açılmasına benzetilmiş ve "yaran" (فالق) kelimesi kullanılmıştır. Derviş bunu temsîlî istiâre sayar.
+6|96|2-4|التشبيه البليغ|2|المجاز المرسل;الاستعارة التصريحية|Gece, insanın içinde dinlendiği bir sükûn yerine benzetilmiş; benzetme edatı ve yönü söylenmeden "geceyi dinlenme kıldı" denmiştir.
+6|99|6-10|الالتفات|1|التكرار|Âyet "gökten su indiren O'dur" diye üçüncü şahısla başlar, ardından "onunla her türlü bitkiyi çıkardık" diye birinci çoğul şahsa geçer. Bu geçiş bitkileri çıkarma işini ve Allah'ın kudretini öne çıkarır.
+6|122|0-3|التشبيه التمثيلي|1|الاستعارة التصريحية;الطباق|Hakka hidayet edilen mümin, ölüyken diriltilip kendisine bir nur verilen kimseye; kâfir ise karanlıklar içinde kalan kimseye benzetilmiştir. Benzetme bir tablo üzerinden kurulduğu için temsîlîdir.
+6|125|16-19|التشبيه التمثيلي|1|التشبيه المرسل|Göğsü daraltılan kimsenin hâli, göğe yükselmeye zorlanan kimsenin hâline benzetilmiştir; nefes darlığı ve zorlanma tek bir tablo hâlinde gösterilir.
+6|150|11-13|الاستعارة التبعية|3|المجاز المرسل;الاستعارة التصريحية|Batıl bir şahitliğe katılıp onaylamak "şahitlik etmek" fiiliyle anlatılmıştır. Derviş bunu tasrîhiyye-tebeiyye istiâre sayar; gerektirme alâkasıyla mecâz-ı mürsel olması da söylenir.
+6|151|16-17|المجاز المرسل|2|الكناية|إملاق (malın tükenmesi) denip onun sonucu olan fakirlik kastedilmiştir; sebep söylenip sonuç kastedilmiştir.
+6|165|5-9|الكناية|2|المجاز المرسل;الاستعارة التصريحية|"Bir kısmınızı diğerlerinin üstüne derecelerle yükseltti" ifadesi şeref ve fazilette farklılıktan kinayedir. Derviş'e göre bu farklılık bir imtihandır.
