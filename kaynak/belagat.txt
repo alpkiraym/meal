@@ -251,3 +251,14 @@
 9|85|0-3|التكرار|2|الإطناب|Bu ifade aynı sûrenin 55. âyetinde de geçer; tekrar, mal ve evlada aldanmamak uyarısını zihne yerleştirmek içindir.
 9|109|13-16|الاستعارة التصريحية|2|التشبيه التمثيلي|Dinini nifak üzerine kuranın durumu, binasını çökmek üzere olan bir yarın kenarına kuranın durumuna benzetilmiştir. Derviş bunu temsîlî istiâre sayar.
 9|111|28-29|الالتفات|1||Âyette müminlerden üçüncü şahısla bahsedilirken "yaptığınız alışverişe sevinin" diye doğrudan onlara hitap edilmiştir; sevinçlerini artırmak içindir.
+10|2|16-17|المجاز المرسل|2|الكناية;الاستعارة التصريحية|"Doğruluk ayağı" denip önceden gönderilen güzel ameller ve onların kazandırdığı yüksek derece kastedilmiştir; ilerlemek ayakla olduğu için sebep söylenip sonuç kastedilmiştir.
+10|22|11-12|الالتفات|1||Âyet "sizi karada ve denizde gezdiren O'dur" diye hitapla başlar, "gemiler onları götürdü" diyerek gâib üslûba geçer.
+10|23|13-15|المجاز المرسل|2|الاستعارة التصريحية|"Azgınlığınız kendi aleyhinizedir" denip azgınlığın kötü sonucu kastedilmiştir; sebep söylenip sonuç kastedilmiştir (sebebiyye alâkası).
+10|24|0-4|التشبيه التمثيلي|1|التشبيه المرسل|Dünya hayatının hâli, yağmurla yeşerip süslenen, sonra bir anda kurumuş ekin gibi biçilen bitkilerin hâline benzetilmiştir; benzetme bütün bir durumdan çıkarılmıştır.
+10|24|18-20|الاستعارة المكنية|2|الاستعارة التصريحية|Yeryüzü süslerini giyinen bir geline benzetilmiş, gelin zikredilmeyip ona ait "süsünü almak" ifadesiyle işaret edilmiştir.
+10|49|4-6|الطباق|1||"Zarar" ile "fayda" zıt anlamlı iki kelime bir arada zikredilmiştir.
+10|52|4-6|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Azap tadılan bir yiyeceğe benzetilmiş, yiyecek zikredilmeyip ona ait "tatmak" fiiliyle işaret edilmiştir.
+10|61|27-31|التقديم|2|الطباق|Gök yerden daha geniş olduğu hâlde yer önce zikredilmiştir; çünkü söz yeryüzündekilerin işleri ve hâlleri hakkındadır.
+10|67|7-8|المجاز العقلي|2|الاستعارة المكنية|Görmek gündüze isnat edilmiştir; oysa gündüzde gören insanlardır. Fiil zamanına isnat edildiği için mecâz-ı aklîdir.
+10|71|11-13|المجاز العقلي|2|المجاز المرسل|Ağır gelmek Nûh'un "durduğu yer"e isnat edilmiştir; kastedilen onun kendisi ve davetidir. Yer, orada bulunanı gerektirdiği için ona isnat edilmiştir.
+10|103|5-9|التشبيه التمثيلي|1|التشبيه المرسل|Müminlerin kurtarılması, önceki ümmetlerin müminlerinin kurtarılmasına benzetilmiştir; "işte böyle" edatıyla bütün bir olay bir olaya benzetilmiştir.
