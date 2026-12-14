@@ -238,3 +238,16 @@
 8|14|0-1|الالتفات|1||Önceki âyette kâfirlerden üçüncü şahısla bahsedilirken burada "işte bu, tadın onu" diye doğrudan onlara hitap edilmiştir.
 8|27|8-9|الاستعارة التبعية|3|الاستعارة التصريحية|Hıyânet aslında eksik bırakmak demektir; emanete riayet etmemek bu fiille anlatılmıştır. İstiâre fiilde olduğu için tebeiyyedir.
 8|51|1-3|المجاز المرسل|2|الكناية|"Ellerinizin önceden yaptığı" denip kişinin kendi yaptıkları kastedilmiştir; işler çoğunlukla elle yapıldığı için el söylenip kişi ve gücü kastedilmiştir (sebebiyye alâkası).
+9|21|2-4|التنكير|2|التعريف|"Rahmet" ve "rızâ" kelimeleri nekre (belirsiz) gelmiştir; müjdelenen nimetin vasfa sığmayacak kadar büyük olduğunu göstermek içindir.
+9|29|25-26|الكناية|2|المجاز المرسل|"Elden (vererek)" sözü boyun eğmekten kinayedir; cizyeyi direnmeden, teslimiyetle vermeleri kastedilmiştir.
+9|46|13-14|التتميم|3|الإطناب|"Oturun" demek yeterken "oturanlarla birlikte" sözü eklenmiştir; bu ek onları evde kalan âcizler, kadınlar ve çocuklar arasına katarak geride kalışlarını kınar.
+9|49|7-10|المجاز المرسل|2|الاستعارة التصريحية|"Fitneye düştüler" denip fitnenin götürdüğü yer (cehennem) kastedilmiştir; hâl söylenip mahal kastedilmiştir (hâliyye alâkası).
+9|52|2-21|التعطف|3|التكرار;الجناس;المقابلة|"Beklemek" (تربص) fiili âyetin başında ve sonunda farklı anlam yönleriyle tekrar edilmiş, âyetin başı ile sonu birbirine bağlanmıştır.
+9|61|5-6|المجاز المرسل|2|الاستعارة التصريحية;الكناية|Münafıklar Peygamber için "o bir kulaktır" demiş, herkesi dinleyen kimseyi kulak diye anmıştır; cüz söylenip kül kastedilmiştir.
+9|67|10-11|الكناية|2|المجاز المرسل|"Ellerini sıkıyorlar" sözü cimrilikten, hayra harcamamaktan kinayedir.
+9|69|10-19|التكرار|2|الإطناب|"Faydalandılar" fiili üç defa tekrar edilmiştir; bu tekrar onları önceki ümmetlerle aynı yere koyarak kınamayı güçlendirir.
+9|69|20-20|الاستعارة التبعية|3|الاستعارة التصريحية|Bâtıla dalmak suya dalmaya benzetilmiş, bu anlam "daldınız" fiiliyle anlatılmıştır; istiâre fiilde olduğu için tebeiyyedir.
+9|82|0-3|المقابلة|2|الطباق|"Gülmek" ile "ağlamak", "az" ile "çok" karşı karşıya getirilmiştir; iki çift zıt anlam sırayla dizilmiştir.
+9|85|0-3|التكرار|2|الإطناب|Bu ifade aynı sûrenin 55. âyetinde de geçer; tekrar, mal ve evlada aldanmamak uyarısını zihne yerleştirmek içindir.
+9|109|13-16|الاستعارة التصريحية|2|التشبيه التمثيلي|Dinini nifak üzerine kuranın durumu, binasını çökmek üzere olan bir yarın kenarına kuranın durumuna benzetilmiştir. Derviş bunu temsîlî istiâre sayar.
+9|111|28-29|الالتفات|1||Âyette müminlerden üçüncü şahısla bahsedilirken "yaptığınız alışverişe sevinin" diye doğrudan onlara hitap edilmiştir; sevinçlerini artırmak içindir.
