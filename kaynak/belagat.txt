@@ -88,6 +88,59 @@
 2|283|2-3|الاستعارة التبعية|3|الاستعارة التصريحية;الاستعارة المكنية|Yolculuğa çıkmış olmak, bineğin üstüne yerleşmiş biniciye benzetilmiştir; على harf-i cerri bu benzetmeyi taşıdığı için istiâre tebeiyyedir.
 2|283|25-27|المجاز العقلي|2|المجاز المرسل|Günah kalbe isnad edilmiştir; oysa günahkâr olan kişinin kendisidir. Kalp bedeni yöneten merkez sayıldığı için fiil ona bağlanmıştır.
 2|286|6-11|المقابلة|2|الطباق|"Kazandığı (iyilik) onun lehine" ile "kazandığı (kötülük) onun aleyhinedir" karşılıklı getirilmiştir. Derviş, iyilik için كسب, kötülük için zahmet bildiren اكتسب kullanılmasına da dikkat çeker.
+3|5|6-10|الطباق|1|المقابلة|"Yer" ile "gök" birbirinin karşıtıdır. İki zıt kavramın birlikte anılması, hiçbir şeyin Allah'a gizli kalmadığını kapsayıcı bir dille anlatır.
+3|6|5-6|الإيجاز|3|التتميم|"Dilediği gibi" ifadesinde fiilin mef'ûlü söylenmemiştir. Hazf, sözü kısaltırken Allah'ın kudretinin sınırsızlığını öne çıkarır.
+3|20|3-5|المجاز المرسل|2|الكناية;الاستعارة التصريحية|"Yüzümü Allah'a teslim ettim" denip kişinin bütün varlığı kastedilmiştir. Yüz, bedenin en şerefli parçası olduğu için onunla bütüne işaret edilmiştir (cüz söylenip küll kastedilir).
+3|26|4-11|المقابلة|2|الطباق|"Mülkü dilediğine verirsin" ile "dilediğinden mülkü çekip alırsın" karşılıklı getirilmiştir. Âyetin devamında aziz kılmak ile zelil kılmak da aynı şekilde karşılaştırılır.
+3|27|8-11|الاستعارة التصريحية|2|الطباق;المقابلة;الكناية|Derviş'e göre "diri" mümine, "ölü" kâfire benzetilmiş; benzetilenler söylenmeyip yalnızca diri ve ölü anılmıştır. Böylece Allah'ın kâfirden mümin çıkarması anlatılır.
+3|28|16-20|الالتفات|1|الإيجاز|Âyet müminlerden üçüncü şahısla söz ederken "ancak onlardan sakınmanız hâli müstesna" diye doğrudan hitaba geçer. Bu geçiş, kâfirleri dost edinme yasağını daha güçlü kılar.
+3|36|14-16|الإطناب|2|التتميم|İmrân'ın hanımının "Ona Meryem adını verdim" demesi bilgi vermek için zorunlu değildir. Derviş'e göre bu ek söz, adı açıkça anarak Allah'a yakınlaşmayı, kızın korunmasını dilemeyi ve adağı yerine getirmeyi amaçlar.
+3|37|0-2|الجناس|2|التكرار;التعطف|"Kabul etti" (تقبل) ile "kabul" (قبول) aynı kökten gelen, biçimce farklı kelimelerdir. Derviş bunu cinâs-ı mugâyir olarak anar.
+3|37|16-16|التنكير|2|التعريف|رزقا kelimesinin nekre gelmesi, Meryem'in yanında bulunan rızkın tek türden değil, bol ve çeşitli olduğunu hissettirir.
+3|43|4-5|التقديم|2|المجاز المرسل|Secde rükûdan önce anılmıştır. Derviş'e göre bu takdim, secdenin önemini ve tevazuyla bağını öne çıkarır.
+3|43|4-4|المجاز المرسل|2|الكناية;التقديم|"Secde et" denip namazın tamamı kastedilmiştir; secde namazın en faziletli rüknü olduğu için parça söylenip bütün kastedilmiştir.
+3|43|0-1|التكرار|2|الإطناب|Meryem'e "Ey Meryem" hitabı bir önceki âyette de geçmiştir. Derviş'e göre tekrarın iki ayrı maksadı vardır: önce nimet hatırlatılır, sonra görev bildirilir.
+3|44|10-11|الكناية|2|المجاز المرسل;الاستعارة التصريحية|"Kalemlerini atıyorlardı" ifadesi kur'a çekmekten kinayedir; söz, kimin Meryem'e bakacağını belirlemek için yapılan kur'ayı dolaylı yoldan anlatır.
+3|54|1-2|المشاكلة|3|الاستعارة التصريحية;المجاز المرسل|Allah'ın inkârcıların tuzağını boşa çıkarması, onların "tuzak kurdular" fiiline karşılık olarak aynı kelimeyle (مكر) anılmıştır. Gerçekte bir aldatma değil, tuzaklarının karşılığıdır.
+3|77|2-4|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Allah'a verdikleri ahdi ve yeminleri dünyalık bir karşılıkla değişmeleri bir alışverişe benzetilmiştir. Derviş bunu istiâre-i mekniyye sayar.
+3|77|14-19|الكناية|2|المجاز المرسل;الاستعارة المكنية|Allah'ın kıyamet günü onlarla konuşmaması ve onlara bakmaması, O'nun onlara gazabından ve onlardan hoşnut olmamasından kinayedir.
+3|103|0-3|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|Allah'ın dinine ve korumasına sarılmak, yüksekten sarkıtılmış sağlam bir ipe tutunarak düşmekten kurtulan kişinin hâline benzetilmiştir. Benzetilen söylenmeyip yalnızca ip (حبل الله) anılmıştır; Derviş bunu temsîlî istiâre sayar.
+3|103|12-18|الطباق|1|المقابلة|"Düşmanlar" ile "kardeşler" birbirinin zıddıdır. İki zıt hâl, Allah'ın nimetiyle düşmanlığın kardeşliğe dönüştüğünü gösterir.
+3|104|6-10|المقابلة|2|الطباق|"İyiliği emretmek" ile "kötülükten alıkoymak" karşılıklı getirilmiştir: emir ile nehiy, ma'rûf ile münker sırayla karşılaşır.
+3|106|12-13|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Azap, tadı acı bir yiyeceğe benzetilmiş; benzetilen söylenmeyip ona ait olan "tatmak" fiili anılmıştır. Derviş bunu tebeiyye-mekniyye olarak niteler.
+3|106|0-4|الطباق|1|الكناية;المقابلة|"Ağarmak" ile "kararmak" zıt iki renktir. Derviş bunu tedbîc diye anar: iki zıt renk, hak ehli ile batıl ehlinden kinaye olarak kullanılmıştır.
+3|107|4-6|المجاز المرسل|2|الكناية;الاستعارة التصريحية|"Allah'ın rahmetindedirler" denip rahmetin tecelli ettiği yer, yani cennet kastedilmiştir. Hâl söylenip mahal kastedildiği için alâka hâliyyedir.
+3|117|7-10|التشبيه التمثيلي|1|التشبيه البليغ;التشبيه المرسل|İnkârcıların dünya hayatında yaptıkları harcamalar, zulmeden bir kavmin ekinini vurup yok eden dondurucu bir rüzgârın hâline benzetilmiştir. Benzetme bir tablo üzerinden kurulduğu için temsîlîdir.
+3|117|9-10|التتميم|3|الإطناب|"İçinde dondurucu soğuk bulunan" sözü rüzgârın tasvirini tamamlar; yok edişin şiddetini artırır ve rüzgârı somut hâle getirir.
+3|118|6-6|الاستعارة التصريحية|2|الكناية;التشبيه البليغ|بطانة kelimesinin asıl anlamı elbisenin astarıdır, yani bedene en yakın olan kısım. Burada sırlara vâkıf olan yakın dost için kullanılmıştır.
+3|118|15-22|الطباق|1|المقابلة|"Açığa çıktı" ile "gizledikleri" birbirinin zıddıdır. Ağızlarından taşan kin ile göğüslerinde gizledikleri karşılaştırılarak düşmanlıklarının büyüklüğü gösterilir.
+3|119|15-19|الكناية|2|المجاز المرسل|Parmak uçlarını ısırmak, şiddetli öfke ve hınçtan kinayedir; söz, iç dünyalarını bir jestle tasvir eder.
+3|120|0-2|الاستعارة المكنية|2|الاستعارة التبعية|İyilik, insana dokunan bir şeye benzetilmiş ve "dokunmak" fiili ona verilmiştir. Derviş'e göre bu, müminlere ulaşan en küçük iyiliğin bile onları üzdüğünü anlatır.
+3|123|4-5|الكناية|2|التشبيه البليغ|"Siz zayıf (az) idiniz" ifadesi, müminlerin Bedir'de sayıca az ve donanımca zayıf olmalarından kinayedir.
+3|127|0-1|الاستعارة التبعية|3|الاستعارة التصريحية;الاستعارة المكنية|Kâfirlerden bir kısmını öldürmek ya da saflarını dağıtmak "kesip koparmak" fiiliyle anlatılmıştır. İstiâre fiil üzerinden kurulduğu için tebeiyyedir.
+3|133|6-8|التشبيه البليغ|2|الكناية;المجاز المرسل|Cennetin eni göklere ve yere eşitlenmiş, benzetme edatı söylenmemiştir. Derviş'e göre genişliğin anılması, eni bu kadarsa boyunun çok daha büyük olacağını düşündürerek cennetin enginliğini vurgular.
+3|144|0-3|القصر|1|التقديم;الاختصاص|ما ve إلا ile Hz. Muhammed (s.a.v.) yalnızca elçilik sıfatıyla sınırlanmıştır. Derviş'e göre bu hasr, onun ölümden muaf olduğu ya da önceki elçilerden farklı olduğu yanlış kanaatini düzeltir.
+3|151|0-5|الالتفات|1|الاستعارة التبعية;الاستعارة المكنية|Önceki âyette Allah'tan üçüncü şahısla söz edilirken burada "korku salacağız" diye birinci çoğul şahsa geçilir. Bu geçiş, kâfirlerin kalbine korkunun salınmasının ne kadar ciddi bir iş olduğunu vurgular.
+3|154|60-61|الكناية|2|المجاز المرسل|"Yatakları" ifadesi, öldürülüp düşecekleri yerlerden kinayedir.
+3|154|11-14|الإيجاز|3|التتميم|"Bir grup ise kendi canlarının derdine düşmüştü" cümlesinde haber hazfedilmiştir. Derviş'e göre bu hazf, onların kendi dertlerine düşmüş olarak açıkça nitelenmesinden kaçınmak içindir.
+3|156|30-32|الطباق|1|المقابلة|"Diriltir" ile "öldürür" birbirinin zıddıdır. Hayatın ve ölümün, kişi yolculuğa çıksa da evinde otursa da Allah'ın elinde olduğu anlatılır.
+3|157|1-6|التقديم|2|القصر;الاختصاص|Burada "öldürülmek" "ölmek"ten önce gelir, 158. âyette ise sıra tersine döner. Derviş'e göre her yerde o bağlamda daha önemli ve şerefli olan öne alınmıştır.
+3|162|2-6|الطباق|1|المقابلة|Allah'ın rızası ile Allah'ın gazabı birbirinin zıddıdır. Rızaya uyan ile gazaba uğrayanın aynı olmadığı bu karşıtlıkla vurgulanır.
+3|163|0-1|التشبيه البليغ|2|الاستعارة التصريحية|"Onlar derecelerdir" denmiştir; kişiler, derecelerin kendisi gibi gösterilmiştir. Edat ve benzerlik yönü söylenmediği için teşbîh-i belîğdir; mükâfat ve cezadaki büyük farkı vurgular.
+3|169|7-9|الطباق|1|المقابلة|"Ölüler" ile "diriler" zıt kavramlardır. Bu karşıtlık, Allah yolunda öldürülenlerin Rableri katında diri olduğunu canlı bir şekilde gösterir.
+3|170|0-6|مراعاة النظير|3|الطباق;التكرار|Sevinmek, müjdelenmek, korku ve hüzün olmaması gibi birbirine yakın, aynı alana ait kavramlar bir arada kullanılmıştır.
+3|176|7-10|التنكير|2|التعريف|شيئا kelimesinin nekre gelmesi, onların Allah'a verebilecekleri zararın en küçüğünün bile olmadığını, verebilecekleri zararın değersiz olduğunu vurgular.
+3|177|2-4|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|İmanı bırakıp küfrü seçmeleri bir alışverişe benzetilmiştir. Derviş bunu istiâre-i mekniyye sayar.
+3|178|5-6|الاستعارة التصريحية|2|الاستعارة التبعية;الكناية|Allah'ın onlara mühlet verip kendi hâllerine bırakması, atın yularını salıvermeye benzetilmiş ve "imlâ" (salıvermek) kelimesi kullanılmıştır.
+3|180|9-15|الطباق|1|المقابلة|"Hayır" ile "şer" birbirinin zıddıdır. Cimrilerin hayır sandıkları şeyin aslında kendileri için şer olduğu bu karşıtlıkla gösterilir.
+3|180|27-29|الالتفات|1|الإطناب|Âyet cimrilerden üçüncü şahısla söz ederken "yaptıklarınızdan haberdardır" diye doğrudan hitaba geçer; bu geçiş uyarıyı güçlendirir.
+3|181|6-10|الطباق|1|المقابلة|"Fakir" ile "zenginler" birbirinin zıddıdır. Âyet, bu sözü söyleyenlerin küstahlığını onların kendi zıt ifadeleriyle aktarır.
+3|182|1-3|المجاز المرسل|2|الكناية;الاستعارة التصريحية|"Ellerinizin önden gönderdiği" denip yapılan günahlar kastedilmiştir. İşler çoğunlukla elle yapıldığı için alet söylenip iş kastedilmiştir; Derviş alâkayı sebebiyye olarak belirtir.
+3|185|21-22|التشبيه البليغ|2|الاستعارة التصريحية|Dünya hayatı, satıcının alıcıyı aldattığı bir mala benzetilmiştir. Edat ve benzerlik yönü söylenmeden "aldatıcı bir metadır" denildiği için teşbîh-i belîğdir.
+3|187|7-10|الالتفات|1|التكرار|Allah'ın kitap ehlinden aldığı söz üçüncü şahısla anlatılırken "onu insanlara mutlaka açıklayacaksınız ve gizlemeyeceksiniz" diye doğrudan hitaba geçilir. Bu geçiş, sözü onlara daha doğrudan yöneltir.
+3|191|3-6|الطباق|1|مراعاة النظير;المقابلة|Ayakta durmak, oturmak ve yan yatmak birbirine karşıt hâllerdir. Bu hâllerin bir arada sayılması, Allah'ı her durumda andıklarını anlatır.
+3|193|3-5|الإطناب|2|التكرار;الجناس|"Çağıran" (منادي) ile "çağırır" (ينادي) birlikte kullanılmış ve "imana" ifadesiyle kayıtlanmıştır. Derviş'e göre bu tekrarla yapılan itnâb, çağıranın şanını yüceltir.
+3|195|0-5|الالتفات|1|التكرار|"Rableri onların duasını kabul etti" diye üçüncü şahısla söz edilirken "Ben hiçbir çalışanın amelini zayi etmem" diye birinci şahsa geçilir. Derviş'e göre bu, duaya verilen cevaba özen gösterildiğini ve dua edenlerin şereflendirildiğini gösterir.
 4|2|1-1|المجاز المرسل|2||Mallar ancak ergenliğe erip yetimlikten çıkınca teslim edilir. Teslim anında artık yetim olmadıkları hâlde, önceki hâllerine bakılarak "yetimler" denmiştir (geçmişteki hâle göre adlandırma).
 4|2|8-9|الاستعارة المكنية|2|المجاز المرسل|Mal, yenen bir yiyeceğe benzetilmiştir. Benzetilen yiyecek söylenmemiş, ona ait olan "yemek" fiili mala yüklenmiştir. Haksız yere el koymanın tamamen tüketmek gibi olduğunu hissettirir.
 4|2|5-6|الطباق|1||Haram mal anlamındaki الخبيث ile helal mal anlamındaki الطيب zıt anlamlı iki kelimedir; yan yana getirilmeleri farkı keskinleştirir.
