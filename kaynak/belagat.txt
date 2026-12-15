@@ -502,3 +502,6 @@
 43|72|3-3|الاستعارة التبعية|3|الاستعارة التصريحية|Salih amellerle kazanılan cennet, mirasçıya kalıp tükenmeyen mirasa benzetilmiş ve "mirasçı kılındınız" (أورثتموها) fiili kullanılmıştır.
 44|29|0-4|الاستعارة المكنية|2|المجاز المرسل|Gök ve yer, ölünün ardından ağlayan kimselere benzetilmiş ve onlara "ağlamak" fiili nispet edilmiştir; helâk olanların hiçbir değeri olmadığını, ardından hiçbir şeyin değişmediğini anlatır.
 44|48|0-6|الاستعارة المكنية|2|الاستعارة التبعية|Azap, baş üstünden dökülen bir sıvıya benzetilmiş ve ona ait "dökmek" (صبوا) fiili zikredilmiştir.
+45|14|10-10|التنكير|2|التعريف|"Bir kavim" (قوما) nekre gelmiştir; kastedilen belli müminler olduğu hâlde, eziyete sabırlarını övmek ve onları yüceltmek için belirsiz bırakılmıştır.
+45|29|0-4|الاستعارة المكنية|2|المجاز العقلي|Amel defteri, hakkı söyleyen bir şahide benzetilmiş, şahit zikredilmeyip ona ait "konuşmak" (ينطق) fiili bırakılmıştır.
+45|35|9-12|الالتفات|1||"Siz Allah'ın âyetlerini alaya aldınız" diye ikinci şahısla hitap edilirken "Artık bugün oradan çıkarılmazlar" diye üçüncü şahsa geçilmiştir; onları hitaba layık görmeyip küçümser.
