@@ -560,3 +560,4 @@
 57|13|15-19|الاستعارة التصريحية|2|التشبيه التمثيلي|Münafıkların nifak karanlığında kalıp nurdan mahrum olmaları, nurla arasına kapılı bir sur çekilmiş kimsenin hâline benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar.
 57|13|20-26|المقابلة|2|الطباق|"İçi" (باطنه) ile "dışı" (ظاهره), "rahmet" ile "azap" karşı karşıya getirilmiştir.
 57|20|13-17|التشبيه التمثيلي|1|الاستعارة التصريحية|Dünya hayatının çabucak geçmesi, yağmurla bitip ekincileri hayran bırakan, sonra sararıp çerçöp olan bitkiye benzetilmiştir; Derviş ve Cedvel buna temsîlî istiâre der.
+58|12|8-10|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|"Gizli konuşmanızın önünde (ellerinin arasında)" denmiştir; önce gelmek, elleri olan bir kimsenin önünde bulunmak gibi tasvir edilmiştir. Cedvel bunu temsîlî, mekniyye ihtimaliyle de anar.
