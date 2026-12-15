@@ -561,3 +561,5 @@
 57|13|20-26|المقابلة|2|الطباق|"İçi" (باطنه) ile "dışı" (ظاهره), "rahmet" ile "azap" karşı karşıya getirilmiştir.
 57|20|13-17|التشبيه التمثيلي|1|الاستعارة التصريحية|Dünya hayatının çabucak geçmesi, yağmurla bitip ekincileri hayran bırakan, sonra sararıp çerçöp olan bitkiye benzetilmiştir; Derviş ve Cedvel buna temsîlî istiâre der.
 58|12|8-10|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|"Gizli konuşmanızın önünde (ellerinin arasında)" denmiştir; önce gelmek, elleri olan bir kimsenin önünde bulunmak gibi tasvir edilmiştir. Cedvel bunu temsîlî, mekniyye ihtimaliyle de anar.
+59|9|0-3|الإيجاز|3|المشاكلة|"Yurda ve imana yerleşenler" denmiş, "yerleşmek" fiili ikisine birden bağlanmıştır; iman için ayrıca "sarıldılar" gibi bir fiil söylenmeyip anlaşılmaya bırakılmıştır.
+59|18|10-10|التنكير|2|التعريف|"Yarın" (غد) nekre gelmiştir; kıyamet gününün büyüklüğünü ve hakikatinin bilinmezliğini vurgular.
