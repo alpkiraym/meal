@@ -405,3 +405,8 @@
 28|73|2-10|المقابلة|2|الطباق|Gece ve gündüz zikredilmiş, ardından aynı sırayla "dinlenesiniz" ve "O'nun lütfundan arayasınız" denmiştir; birinci kısımdaki iki zıt, ikinci kısımdaki iki zıtla karşılaştırılmıştır.
 28|77|6-10|التتميم|3|الإطناب|"Dünyadan nasibini unutma" sözü, ahiret yurdunu aramayı emreden cümleyi tamamlar; dünyayı ahiret için değerlendirmeyenin ahirette payı olmayacağını gösterir.
 28|85|5-7|التنكير|2|التعريف|"Dönülecek yer" (معاد) nekre gelmiştir; bu dönüşün büyüklüğünü ve Peygamber'e mahsus şanını gösterir.
+29|3|5-8|الالتفات|1||Âyet "andolsun, onlardan öncekileri denedik" diye birinci şahısla başlar, "Allah doğruları elbette bilecektir" diyerek lafza-i celâle geçer; bu geçiş söze heybet katar.
+29|17|14-17|التنكير|2|التعريف|Putların verebileceği "rızık" nekre gelmiştir; onların verebileceğinin ne kadar az olduğunu gösterir. Hemen ardından Allah katındaki rızık lâmlı (belirli) gelerek bolluğuna işaret eder.
+29|41|7-10|التشبيه التمثيلي|1|الاستعارة التصريحية;التشبيه المرسل|Allah'tan başka dostlar edinenlerin hâli, kendine ev edinen örümceğin hâline benzetilmiştir; evlerin en zayıfı örümcek evi olduğu gibi onların dayandıkları da en çürük dayanaktır.
+29|48|7-9|الإطناب|2|الإيجاز|"Sağ elinle yazmazdın" denerek yazının yapıldığı uzuv da zikredilmiştir; bu fazlalık, Peygamber'in yazı yazmadığını daha açık gösterir ve pekiştirir.
+29|69|0-2|الإيجاز|3|الإطناب|"Bizim yolumuzda cihad edenler" sözünde cihadın kime karşı olduğu söylenmemiştir; nefis, şeytan ve din düşmanlarına karşı her türlü çabayı kapsar.
