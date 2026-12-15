@@ -566,3 +566,4 @@
 61|3|6-8|التكرار|2|الإطناب|Bir önceki âyetteki "yapmayacağınız şeyi" (ما لا تفعلون) ifadesi burada tekrar edilmiştir; tekrar, söz verip yapmamanın ne kadar büyük bir kusur olduğunu pekiştirir.
 61|8|0-4|الاستعارة التصريحية|2|التشبيه التمثيلي|Hakkı ve Allah'ın dinini ortadan kaldırma çabaları, güneşi ağzıyla üfleyerek söndürmeye çalışan kimsenin hâline benzetilmiştir; onları küçümseyen bir temsildir.
 62|5|0-10|التشبيه التمثيلي|1|التشبيه المرسل|Tevrat kendilerine yüklendiği hâlde onunla amel etmeyenler, sırtında kitaplar taşıyıp onlardan hiçbir şey anlamayan merkebe benzetilmiştir; ikisi de taşıdığından fayda görmez.
+63|4|8-10|التشبيه التمثيلي|1|التشبيه المرسل|Münafıklar, görünüşü heybetli ama içinde iman ve anlayış olmayan bedenleriyle duvara dayanmış kütüklere benzetilmiştir.
