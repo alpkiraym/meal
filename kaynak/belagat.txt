@@ -494,3 +494,9 @@
 42|20|3-4|الاستعارة التصريحية|2|التشبيه البليغ|Ameller ekilen tohuma, onların karşılığı da kaldırılan ürüne benzetilmiş ve âhiret için yapılan amele "âhiret ekini" (حرث الآخرة) denmiştir.
 42|23|14-17|المجاز المرسل|2|الكناية|"Yakınlıkta sevgi" denerek akrabalık sevginin yeri (mahalli) gibi gösterilmiştir; kastedilen akrabaya duyulan sevgidir (mahalliyye alakası).
 42|40|0-3|الجناس|2|المشاكلة|Kötülüğün karşılığı da "kötülük" (سيئة) kelimesiyle anılmıştır; aslında o bir cezadır, söz uyumu için aynı lafız tekrarlanmıştır. Derviş buna "müzâvece cinâsı" der.
+43|4|1-3|الاستعارة التصريحية|2|المجاز المرسل|"Ana" (أم) kelimesi asıl ve kaynak anlamında kullanılmış, Kitab'ın aslı olan Levh-i Mahfûz'a "Ümmü'l-Kitâb" denmiştir.
+43|11|6-9|الالتفات|1||"Gökten ölçüyle su indiren O'dur" diye üçüncü şahısla başlayan âyet, "onunla ölü bir beldeyi dirilttik" diye birinci şahsa geçer; nimeti vurgular ve dikkati çeker.
+43|45|0-4|المجاز المرسل|2|الإيجاز|"Senden önce gönderdiğimiz elçilere sor" denmiş, kastedilen onların ümmetleri ve kitaplarını bilenlerdir; Derviş bunu bir kelimenin hazfıyla da açıklar.
+43|51|0-3|المجاز المرسل|2|المجاز العقلي|"Kavmi içinde seslendi" sözünde kavim, toplandıkları yer yerine anılmıştır; Firavun çağrıyı onların toplantı yerlerinde yaptırmıştır (mahalliyye alakası).
+43|71|6-11|الإيجاز|3|الطباق|Cennet nimetlerinin hepsi iki ifadeye sığdırılmıştır: nefislerin arzu ettiği ve gözlerin hoşlandığı her şey.
+43|72|3-3|الاستعارة التبعية|3|الاستعارة التصريحية|Salih amellerle kazanılan cennet, mirasçıya kalıp tükenmeyen mirasa benzetilmiş ve "mirasçı kılındınız" (أورثتموها) fiili kullanılmıştır.
