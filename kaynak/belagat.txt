@@ -270,3 +270,10 @@
 11|44|3-7|الجناس|2|التكرار|"İbleî" (yut) ile "aklıî" (dur) kelimeleri birbirine yakın ses taşır; aralarında yalnızca bazı harflerde fark vardır (cinâs-ı nâkıs).
 11|85|2-4|التكرار|2|الإطناب|Önceki âyette ölçü ve tartıyı eksik yapmak yasaklanmış, burada aynı konu "tam yapın" emriyle yeniden söylenmiştir; tekrar, bu kötü âdetin ne kadar yerleştiğini ve emrin önemini gösterir.
 11|112|0-0|الإيجاز|3|الإطناب|"Dosdoğru ol" tek kelimesi, inanç, ibadet, ahlâk ve muamelenin tamamında doğruluğu içine alır; az sözle çok anlam ifade edilmiştir.
+12|14|6-8|المجاز المرسل|2|الكناية|"O zaman biz gerçekten kaybedenleriz" sözüyle âcizlik ve zayıflık kastedilmiştir; kaybetmek âcizliğin sonucu olduğu için sonuç söylenip sebep kastedilmiştir.
+12|31|27-31|التشبيه البليغ|2|القصر|Kadınlar Yûsuf'u güzelliği sebebiyle değerli bir meleğe benzetmiş, benzetme edatını ve benzetme yönünü söylemedikleri için teşbih belîğ olmuştur. "Ancak" (إن ... إلا) ile de kasr yapılmıştır.
+12|36|8-9|المجاز المرسل|2|الاستعارة التصريحية|"Şarap sıkıyorum" denip üzüm kastedilmiştir; üzüm sonunda şaraba dönüşeceği için varacağı hâliyle anılmıştır (i'tibâr-ı mâ yeûl).
+12|70|11-12|المجاز المرسل|2|الإيجاز|"Ey kervan" denip kervandakiler kastedilmiştir; kervan söylenip onda bulunan insanlar kastedilmiştir.
+12|82|0-1|المجاز المرسل|2|الإيجاز|"Köye sor" denip köyün halkı kastedilmiştir; yer söylenip orada oturanlar kastedilmiştir (mahalliyye alâkası).
+12|84|3-6|الجناس|2|التكرار|"Esef" (أسفى) ile "Yûsuf" (يوسف) kelimeleri ses bakımından birbirine yakındır; bu ses uyumu Ya'kûb'un hüznünü dile getirir.
+12|103|3-4|الاعتراض|3|الإطناب|"Sen ne kadar istesen de" cümlesi, insanların çoğunun iman etmeyeceğini bildiren cümlenin arasına girmiştir; Peygamber'in onların imanına ne kadar düşkün olduğunu gösterir.
