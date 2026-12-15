@@ -318,3 +318,15 @@
 17|64|14-18|الالتفات|1|القصر|İblis'e "sen" diye hitap edilirken "şeytan onlara aldatmadan başka bir şey vaat etmez" denerek üçüncü şahsa geçilmiştir; bu geçiş onu küçümsemek içindir.
 17|105|4-8|القصر|1|الإيجاز|"Seni ancak müjdeleyici ve uyarıcı olarak gönderdik" sözünde olumsuzluk ve istisna ile Peygamber'in görevi müjdeleme ve uyarmaya hasredilmiştir (kasr-ı izâfî).
 17|109|0-2|التكرار|2|الإطناب|"Çenelerinin üstüne kapanırlar" ifadesi 107. âyetten sonra burada yeniden söylenmiştir; ilkinde secde hâli, burada ağlama hâli anlatılır, böylece hâlleri birbirinden ayrılır.
+18|6|0-4|التشبيه التمثيلي|1|التشبيه البليغ;الكناية|Peygamber'in, iman etmeyenlerin ardından üzüntüden kendini helâk edecek hâle gelmesi, sevdikleri ayrılıp gidince arkalarından kahrolan kimsenin hâline benzetilmiştir.
+18|11|0-2|الاستعارة التصريحية|2|الكناية;الاستعارة التبعية|Derin uyku, kulakların üzerine sesi engelleyen bir perde vurulmasına benzetilmiştir; "kulaklarına vurduk" sözüyle onlara hiçbir sesin ulaşmadığı ağır uyku anlatılmıştır.
+18|14|0-2|الاستعارة التبعية|3|الاستعارة التصريحية|Kalplerin sabır ve imanla güçlendirilmesi bir şeyin sıkıca bağlanmasına benzetilmiş, bu anlam "bağladık" fiiliyle anlatılmıştır; istiâre fiilde olduğu için tebeiyyedir.
+18|18|0-3|الطباق|1||"Uyanık" (أيقاظا) ile "uyuyan" (رقود) zıt anlamlı iki kelime bir arada zikredilmiştir.
+18|22|8-9|الاستعارة المكنية|2|الاستعارة التصريحية|Gayb, taşlanan bir şeye benzetilmiş ve ona ait "taşlamak" (رجم) zikredilmiştir; bilmeden tahminle konuşmak, hedefi görmeden taş atmak gibidir.
+18|28|10-13|المجاز العقلي|2|الاستعارة المكنية|"Gözlerin onlardan başkasına kaymasın" denerek geçip gitmek gözlere isnat edilmiştir; oysa yönelen kişinin kendisidir. Gözler bakmanın aleti olduğu için fiil onlara isnat edilmiştir.
+18|42|2-4|الكناية|2|المجاز المرسل|"Ellerini ovuşturup durdu" sözü, bağına harcadıklarına duyduğu pişmanlıktan kinayedir; pişman olan avuçlarını birbirine vurur.
+18|45|0-5|التشبيه التمثيلي|1|التشبيه المرسل|Dünya hayatı, gökten inen yağmurla yeşerip gürleşen, sonra kuruyup rüzgârın savurduğu çer çöpe dönen bitkiye benzetilmiştir; benzetme bütün bir süreçten çıkarılmıştır.
+18|51|10-12|التشبيه البليغ|2|الاستعارة التصريحية|Saptırıcılar, insanın dayandığı "pazu"ya (yardımcıya) benzetilmiş; benzetme edatı ve yönü söylenmediği için teşbîh-i belîğdir.
+18|77|13-16|الاستعارة المكنية|2|المجاز العقلي|Duvar, irade sahibi bir varlığa benzetilmiş ve ona ait "istemek" fiili verilmiştir; "yıkılmak istiyordu" ile yıkılmak üzere olduğu anlatılır.
+18|79|7-9|التقديم|2|الإيجاز|Hızır gemiyi kusurlu yapmak istediğini, sebebi olan "her gemiyi gasp eden kral"dan önce söylemiştir; maksadın önemini öne çıkarmak için sonuç sebepten önce getirilmiştir.
+18|104|7-9|الجناس|2|التكرار|"Sanırlar" (يحسبون) ile "iyi yaparlar" (يحسنون) yazılışta yalnızca noktalarla ayrılır; buna cinâs-ı tashîf denir.
