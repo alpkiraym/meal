@@ -563,3 +563,5 @@
 58|12|8-10|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|"Gizli konuşmanızın önünde (ellerinin arasında)" denmiştir; önce gelmek, elleri olan bir kimsenin önünde bulunmak gibi tasvir edilmiştir. Cedvel bunu temsîlî, mekniyye ihtimaliyle de anar.
 59|9|0-3|الإيجاز|3|المشاكلة|"Yurda ve imana yerleşenler" denmiş, "yerleşmek" fiili ikisine birden bağlanmıştır; iman için ayrıca "sarıldılar" gibi bir fiil söylenmeyip anlaşılmaya bırakılmıştır.
 59|18|10-10|التنكير|2|التعريف|"Yarın" (غد) nekre gelmiştir; kıyamet gününün büyüklüğünü ve hakikatinin bilinmezliğini vurgular.
+61|3|6-8|التكرار|2|الإطناب|Bir önceki âyetteki "yapmayacağınız şeyi" (ما لا تفعلون) ifadesi burada tekrar edilmiştir; tekrar, söz verip yapmamanın ne kadar büyük bir kusur olduğunu pekiştirir.
+61|8|0-4|الاستعارة التصريحية|2|التشبيه التمثيلي|Hakkı ve Allah'ın dinini ortadan kaldırma çabaları, güneşi ağzıyla üfleyerek söndürmeye çalışan kimsenin hâline benzetilmiştir; onları küçümseyen bir temsildir.
