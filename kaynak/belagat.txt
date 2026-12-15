@@ -491,3 +491,6 @@
 41|44|14-15|التشبيه البليغ|2||Kur'an, iman edenler için doğrudan "hidayet ve şifa" diye anılmıştır; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
 41|44|26-29|الاستعارة التصريحية|2|التشبيه التمثيلي|Kur'an'dan yüz çevirenler, çok uzaktan seslenilip sesi duyduğu hâlde ne dendiğini anlamayan kimsenin hâline benzetilmiştir.
 41|51|10-12|الاستعارة المكنية|2|الكناية|Dua, genişliği olan bir şeye benzetilmiş ve ona "geniş" (عريض) sıfatı verilmiştir; bitmeyen, uzun ve bol duayı anlatır.
+42|20|3-4|الاستعارة التصريحية|2|التشبيه البليغ|Ameller ekilen tohuma, onların karşılığı da kaldırılan ürüne benzetilmiş ve âhiret için yapılan amele "âhiret ekini" (حرث الآخرة) denmiştir.
+42|23|14-17|المجاز المرسل|2|الكناية|"Yakınlıkta sevgi" denerek akrabalık sevginin yeri (mahalli) gibi gösterilmiştir; kastedilen akrabaya duyulan sevgidir (mahalliyye alakası).
+42|40|0-3|الجناس|2|المشاكلة|Kötülüğün karşılığı da "kötülük" (سيئة) kelimesiyle anılmıştır; aslında o bir cezadır, söz uyumu için aynı lafız tekrarlanmıştır. Derviş buna "müzâvece cinâsı" der.
