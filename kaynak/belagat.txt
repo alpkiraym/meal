@@ -567,3 +567,7 @@
 61|8|0-4|الاستعارة التصريحية|2|التشبيه التمثيلي|Hakkı ve Allah'ın dinini ortadan kaldırma çabaları, güneşi ağzıyla üfleyerek söndürmeye çalışan kimsenin hâline benzetilmiştir; onları küçümseyen bir temsildir.
 62|5|0-10|التشبيه التمثيلي|1|التشبيه المرسل|Tevrat kendilerine yüklendiği hâlde onunla amel etmeyenler, sırtında kitaplar taşıyıp onlardan hiçbir şey anlamayan merkebe benzetilmiştir; ikisi de taşıdığından fayda görmez.
 63|4|8-10|التشبيه التمثيلي|1|التشبيه المرسل|Münafıklar, görünüşü heybetli ama içinde iman ve anlayış olmayan bedenleriyle duvara dayanmış kütüklere benzetilmiştir.
+64|1|8-11|التقديم|2|القصر|"Ona aittir" (له) öne alınarak mülkün ve hamdin yalnızca Allah'a ait olduğu vurgulanmıştır.
+64|2|3-6|الطباق|1||"Kâfir" ile "mümin" karşı karşıya getirilmiştir.
+64|4|6-9|الطباق|1||"Gizlediğiniz" (تسرون) ile "açığa vurduğunuz" (تعلنون) karşı karşıya getirilmiştir.
+64|9|4-6|الاستعارة التصريحية|2|التشبيه التمثيلي|Kıyamet günü iki zümrenin hâli, alışverişte birbirini aldatan tarafların hâline benzetilmiş ve ona "aldanma günü" (يوم التغابن) denmiştir; Derviş bunu temsîl sayar.
