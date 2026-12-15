@@ -555,3 +555,8 @@
 56|19|0-4|الإيجاز|3|الطباق|Cennet içkisi için iki kısa ifadeyle dünya şarabının bütün kusurları olumsuzlanmıştır: ne baş ağrısı verir ne de aklı giderir.
 56|23|0-2|التشبيه المرسل|1|التشبيه البليغ|Hûriler, saflık ve korunmuşlukta sedefinde saklı inciye benzetilmiş, benzetme yönü söylenmemiştir; edat zikredildiği için mürsel (mücmel) teşbihtir.
 56|83|0-3|الاستعارة المكنية|2|الكناية|Can, boğaza kadar yükselen katı bir cisme benzetilmiş ve ona "ulaştı" (بلغت) fiili nispet edilmiştir.
+57|12|4-8|الاستعارة التصريحية|2|الكناية|Müminlerin sahip olduğu hidayet ve Allah'ın rızası "nur" diye istiâre edilmiş, bu nurun önlerinde ve sağlarında koştuğu anlatılmıştır.
+57|12|16-17|الالتفات|1||"Bugün sizin müjdeniz..." diye ikinci şahısla hitap edilirken "orada ebedî kalıcılar olarak" diye üçüncü şahıs hâline geçilmiştir.
+57|13|15-19|الاستعارة التصريحية|2|التشبيه التمثيلي|Münafıkların nifak karanlığında kalıp nurdan mahrum olmaları, nurla arasına kapılı bir sur çekilmiş kimsenin hâline benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar.
+57|13|20-26|المقابلة|2|الطباق|"İçi" (باطنه) ile "dışı" (ظاهره), "rahmet" ile "azap" karşı karşıya getirilmiştir.
+57|20|13-17|التشبيه التمثيلي|1|الاستعارة التصريحية|Dünya hayatının çabucak geçmesi, yağmurla bitip ekincileri hayran bırakan, sonra sararıp çerçöp olan bitkiye benzetilmiştir; Derviş ve Cedvel buna temsîlî istiâre der.
