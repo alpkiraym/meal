@@ -437,3 +437,15 @@
 34|46|7-8|الطباق|1||"İkişer" (مثنى) ile "teker teker" (فرادى) karşı karşıya getirilmiştir; kalabalıktan uzak, herkesin kendi başına düşünmesi istenir.
 34|49|3-7|الكناية|2|المجاز المرسل|"Bâtıl ne yeni bir şey başlatabilir ne de eskiyi geri getirebilir" sözü, bâtılın yok olup gittiğinden kinayedir.
 34|52|3-8|الاستعارة التصريحية|2|التشبيه التمثيلي|İman fayda vermeyecek vakitte onu elde etmeye çalışmaları, çok uzaktaki bir şeye uzanmaya çalışan kimsenin hâline benzetilmiştir. Derviş ve Cedvel bunu temsîl kabul eder.
+35|9|6-9|الالتفات|1||Âyet "Allah... rüzgârları gönderendir" diye üçüncü şahısla başlamış, ardından "onu ölü bir beldeye sevk ettik" diye birinci şahsa geçmiştir; fiilin yalnızca O'na ait olduğunu vurgular.
+35|9|15-16|التشبيه المرسل|1|التشبيه البليغ|Ölülerin diriltilmesi, yağmurla ölü toprağın diriltilmesine benzetilmiştir; benzetme edatı (كذلك) zikredildiği için mürsel teşbihtir.
+35|12|0-2|الاستعارة التصريحية|2|التشبيه التمثيلي|"İki deniz bir olmaz" sözü, tatlı ve tuzlu su örneğiyle mümin ile kâfirin eşit olmadığını anlatan bir temsildir.
+35|15|3-6|التعريف|2|القصر|"Fakirler" (الفقراء) belirli gelmiştir; insanlar sanki fakirliğin tek sahibiymiş gibi gösterilerek Allah'a ihtiyaçlarının ne kadar büyük olduğu vurgulanır.
+35|18|0-4|الجناس|2|التكرار|"Tezir" (yüklenmez), "vâzira" (yük taşıyan) ve "vizr" (yük) aynı kökten gelmiştir; iştikak cinâsı, kimsenin başkasının yükünü taşımayacağını pekiştirir.
+35|19|0-3|الطباق|1|الاستعارة التصريحية|"Kör" (الأعمى) ile "gören" (البصير) karşı karşıya getirilmiştir; kâfir ile mümin bu iki hâl ile temsil edilir.
+35|22|0-4|الطباق|1|الاستعارة التصريحية|"Diriler" (الأحياء) ile "ölüler" (الأموات) karşı karşıya getirilmiştir; imana gelenler ile küfürde direnenler kastedilir.
+35|27|8-10|الالتفات|1||"Allah gökten su indirdi" diye üçüncü şahısla başlayan âyet, "onunla meyveler çıkardık" diye birinci şahsa geçer; meyveleri çıkarma işinin önemini vurgular.
+35|28|7-12|القصر|1|التقديم|"Ancak" (إنما) ile ve failin sona alınmasıyla Allah'tan gereği gibi korkmak, kulları arasından âlimlere hasredilmiştir.
+35|32|0-2|الاستعارة التبعية|3|الاستعارة المكنية|Kitabın verilmesi, mirasçının emek ve zahmet çekmeden mirasa konmasına benzetilmiş ve "mirasçı kıldık" (أورثنا) fiili kullanılmıştır.
+35|42|15-18|المجاز العقلي|2||Nefretlerinin artması, sadece sebebi olan uyarıcıya isnat edilmiştir; asıl artıran onların kendi inatlarıdır.
+35|45|6-9|الاستعارة المكنية|2||Yeryüzü bir binek hayvanına benzetilmiş, hayvan zikredilmeyip ona ait "sırt" (ظهر) kelimesi bırakılmıştır.
