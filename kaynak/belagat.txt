@@ -459,3 +459,8 @@
 36|39|3-6|التشبيه المرسل|1|التشبيه البليغ|Ay'ın son evresi; incelik, kıvrılma ve sararmada eskimiş hurma salkımı sapına benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
 36|52|3-6|الاستعارة التصريحية|2|التشبيه البليغ|Ölüm, iradeli hareketin kesildiği bir uyku hâline benzetilmiş ve kabirleri için "uyku yerimiz" (مرقدنا) denmiştir.
 36|55|4-6|التنكير|2|التعريف|"Bir meşguliyet" (شغل) nekre gelmiştir; cennet ehlini saran nimetlerin anlatılamayacak kadar büyük olduğunu gösterir.
+37|38|0-3|الالتفات|1||Müşriklerden üçüncü şahısla söz edilirken "Siz elbette o acı azabı tadacaksınız" diye doğrudan onlara hitap edilmiştir; büyüklenenlere yönelik tehdidi sertleştirir.
+37|47|0-6|الإيجاز|3|الطباق|Cennet içkisi için iki kısa ifadeyle hem baş ağrısı ve zarar (غول) hem de sarhoşluk ve aklın gitmesi (ينزفون) olumsuzlanmış; dünya içkisinin bütün kusurları az sözle dışarıda bırakılmıştır.
+37|49|0-2|التشبيه المرسل|1|التشبيه البليغ|Cennet kadınları, renklerinin duruluğu ve korunmuşlukları bakımından saklı yumurtalara benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
+37|101|0-2|الإيجاز|3|التنكير|Kısa müjde üç anlamı birden taşır: doğacak olan erkektir, ergenlik çağına erişecektir ve yumuşak huylu (halîm) olacaktır.
+37|177|0-5|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية;المجاز المرسل|Azabın gelişi, uyarıları dinlemeyen bir kavmin yurduna sabah vakti baskın yapan orduya benzetilmiştir; Derviş bunu temsîl sayar, Cedvel mekniyye istiâre der.
