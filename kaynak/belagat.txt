@@ -292,3 +292,7 @@
 14|24|6-9|التشبيه التمثيلي|1|التشبيه المرسل|Güzel söz (tevhid), kökü sağlam, dalları göğe yükselen ve her zaman meyve veren güzel bir ağaca benzetilmiştir; benzetme birçok özellikten oluşan bir tablodan çıkarılmıştır.
 14|30|3-5|الاستعارة التبعية|3|الاستعارة التصريحية|Ortak koşmanın sonucu olan sapıtma, amaç bildiren lâm (لِ) ile anlatılmıştır; sonuç, amaca benzetilmiş ve istiâre harfte yapıldığı için tebeiyye olmuştur.
 14|38|3-6|الطباق|1||"Gizlediğimiz" ile "açığa vurduğumuz" zıt anlamlı iki fiil bir araya getirilmiştir.
+15|22|0-2|الاستعارة المكنية|2|التشبيه البليغ|Rüzgârlar, bulutları yüklenip yağmur doğurdukları için gebe develere benzetilmiş; benzetilen söylenmeyip ona ait "aşılayan/gebe" (لواقح) vasfıyla işaret edilmiştir.
+15|41|1-4|الإيجاز|3|الإطناب|"Bu, bana varan dosdoğru yoldur" kısa cümlesi, ihlâslı kulların korunacağı ve herkesin dönüşünün Allah'a olduğu gibi birçok anlamı az sözle toplar.
+15|79|3-4|الاستعارة التصريحية|2|المجاز المرسل|Açık yol "imam" diye anılmıştır; yolcu yola, cemaatin imama uyduğu gibi uyup hedefine varır. Benzetilen (yol) söylenmemiş, benzeyen (imam) zikredilmiştir.
+15|88|12-14|الاستعارة المكنية|2|الكناية;الاستعارة التصريحية|Tevazu ve şefkat, yavrularını kanatlarının altına alan kuşa benzetilmiş; kuş söylenmeyip ona ait "kanat indirmek" ifadesiyle işaret edilmiştir.
