@@ -350,3 +350,7 @@
 21|93|0-2|الالتفات|1||Önceki âyette "ey insanlar, bu sizin ümmetinizdir" diye hitap edilirken "dinlerini aralarında parçaladılar" diye üçüncü şahsa geçilmiştir; bu geçiş onları kınamak içindir.
 21|108|1-7|القصر|1|التكرار|"Bana ancak, ilahınızın tek bir ilah olduğu vahyediliyor" sözünde "innemâ" ile vahyin özü tevhide hasredilmiştir.
 21|109|3-5|الإيجاز|3|الإطناب|"Size eşit olarak bildirdim" üç kelimesi, uyarının herkese açıkça ve ayrım yapılmadan ulaştırıldığı uzun bir anlamı toplar.
+22|2|12-14|التشبيه البليغ|2|الاستعارة التصريحية|Kıyamet günü dehşetten aklı başından gidenler sarhoşlara benzetilmiştir; edat söylenmediği için teşbîh-i belîğdir. Ardından "oysa sarhoş değillerdir" denerek hakiki sarhoşluk reddedilmiştir.
+22|19|7-11|الاستعارة التصريحية|2|التشبيه التمثيلي|Ateşin kâfirleri her yandan sarması, ölçüsüne göre biçilmiş elbisenin bedeni sarmasına benzetilmiştir; ifadede alay anlamı da vardır. Derviş bunu temsîlî istiâre sayar.
+22|31|8-13|التشبيه التمثيلي|1|التشبيه المرسل|Allah'a ortak koşan kimsenin hâli, gökten düşüp kuşların kaptığı ya da rüzgârın uzak bir yere savurduğu kimsenin hâline benzetilmiştir; benzetme birkaç unsurdan oluşan bir tablodan çıkarılmıştır.
+22|55|14-15|الاستعارة المكنية|2|التشبيه البليغ|Kıyamet ya da savaş günü, doğurmayan kısır bir kadına benzetilmiş ve ona ait "kısır" (عقيم) vasfı verilmiştir; o günden hiçbir hayır doğmaz.
