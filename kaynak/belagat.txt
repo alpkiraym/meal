@@ -449,3 +449,13 @@
 35|32|0-2|الاستعارة التبعية|3|الاستعارة المكنية|Kitabın verilmesi, mirasçının emek ve zahmet çekmeden mirasa konmasına benzetilmiş ve "mirasçı kıldık" (أورثنا) fiili kullanılmıştır.
 35|42|15-18|المجاز العقلي|2||Nefretlerinin artması, sadece sebebi olan uyarıcıya isnat edilmiştir; asıl artıran onların kendi inatlarıdır.
 35|45|6-9|الاستعارة المكنية|2||Yeryüzü bir binek hayvanına benzetilmiş, hayvan zikredilmeyip ona ait "sırt" (ظهر) kelimesi bırakılmıştır.
+36|8|0-4|الاستعارة التصريحية|2|التشبيه التمثيلي|İnkârda direnmeleri ve hakka yönelememeleri, boynu ve elleri zincirle bağlanmış, başını oynatamayan kimsenin hâline benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar.
+36|8|4-4|التنكير|2|التعريف|"Zincirler" (أغلالا) nekre gelmiştir; o zincirlerin büyüklüğünü ve dehşetini vurgular.
+36|14|5-6|الإيجاز|3|التنكير|"Üçüncüyle destekledik" denmiş, kimin desteklendiği (o ikisi) söylenmemiştir; söz, destek olarak gelen üçüncü elçiye yoğunlaşır.
+36|21|5-6|الإطناب|2|التتميم|"Sizden ücret istemeyenlere uyun" dendikten sonra "onlar doğru yoldadır" diye eklenmiştir; ek cümle elçilere uyma teşvikini güçlendirir.
+36|22|0-5|الالتفات|1||Adam kavmine öğüt verirken "Ben beni yaratana neden kulluk etmeyeyim" diye sözü kendine çevirir, ardından "O'na döndürüleceksiniz" diye onlara hitap eder; öğüdü yumuşatır ve uyarır.
+36|29|5-7|التشبيه البليغ|2|الاستعارة التصريحية|Helak edilen kavim, sönüp küle dönmüş ateşe benzetilmiştir; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
+36|37|3-5|الاستعارة المكنية|2|الاستعارة التبعية|Gündüzün geceden çekilip alınması, bir hayvanın derisinin yüzülmesine benzetilmiş ve "soyarız" (نسلخ) fiili kullanılmıştır.
+36|39|3-6|التشبيه المرسل|1|التشبيه البليغ|Ay'ın son evresi; incelik, kıvrılma ve sararmada eskimiş hurma salkımı sapına benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
+36|52|3-6|الاستعارة التصريحية|2|التشبيه البليغ|Ölüm, iradeli hareketin kesildiği bir uyku hâline benzetilmiş ve kabirleri için "uyku yerimiz" (مرقدنا) denmiştir.
+36|55|4-6|التنكير|2|التعريف|"Bir meşguliyet" (شغل) nekre gelmiştir; cennet ehlini saran nimetlerin anlatılamayacak kadar büyük olduğunu gösterir.
