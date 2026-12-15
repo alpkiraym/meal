@@ -540,3 +540,10 @@
 53|34|2-2|الاستعارة التصريحية|2|التشبيه التمثيلي|Biraz verip sonra elini çeken kimse, kuyu kazarken sert kayaya rastlayıp kazmayı bırakan kimseye benzetilmiş ve "ekdâ" (أكدى) fiili kullanılmıştır.
 53|43|2-3|الطباق|1||"Güldürdü" (أضحك) ile "ağlattı" (أبكى) karşı karşıya getirilmiştir.
 53|45|3-4|الطباق|1|المقابلة|"Erkek" (الذكر) ile "dişi" (الأنثى) karşı karşıya getirilmiştir; Cedvel bu âyetleri mukâbele olarak da anar.
+54|7|0-1|الكناية|2|المجاز العقلي|"Gözleri yere eğik" sözü, onların zilletinden ve perişanlığından kinayedir.
+54|7|5-7|التشبيه المرسل|1|التشبيه التمثيلي|Kabirlerden çıkanlar, çokluk ve şaşkınca dağılmada yayılmış çekirgelere benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
+54|11|0-4|الاستعارة التصريحية|2|التشبيه التمثيلي|Bulutlardan boşanan sağanak yağmur, gökyüzünün kapıları açılmışçasına akan sulara benzetilmiştir; Cedvel bunu temsîl sayar.
+54|13|1-4|الكناية|2|الإيجاز|Gemi adıyla anılmamış, "tahtaları ve çivileri olan" diye sıfatlarıyla anlatılmıştır; sıfat, mevsufun yerini tutar (mevsuftan kinaye).
+54|17|4-6|التكرار|2|الإطناب|"Öğüt alan yok mu?" sorusu sûrede her kıssanın ardından tekrarlanır; her haberde öğüdü tazeler ve gafleti uyandırır.
+54|20|2-5|التشبيه التمثيلي|1|التشبيه المرسل|Rüzgârın savurduğu Âd kavmi, kökünden sökülmüş hurma kütüklerine benzetilmiştir; Derviş ve Cedvel buna "mürsel temsîlî teşbih" der.
+54|31|5-7|التشبيه المرسل|1|التشبيه البليغ|Helak edilen Semûd kavmi, ağıl yapan kimsenin topladığı kuru, kırık dallara benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
