@@ -336,3 +336,11 @@
 19|50|6-8|المجاز المرسل|2|الكناية|"Yüce bir doğruluk dili" denip onlar hakkında söylenen güzel söz ve iyi ün kastedilmiştir; dil sözün aleti olduğu için alet söylenip ondan doğan şey kastedilmiştir.
 19|78|0-1|الاستعارة المكنية|2|الاستعارة التصريحية|Gayb, tırmanılması imkânsız yüce bir dağa benzetilmiş; dağ söylenmeyip ona ait "tepesine çıkıp bakmak" (اطّلع) fiiliyle işaret edilmiştir. Gaybı bildiğini iddia edenle alay edilir.
 19|89|0-3|الالتفات|1||Önceki âyette "Rahmân çocuk edindi dediler" diye üçüncü şahısla söz edilirken "andolsun, çok çirkin bir şey ortaya attınız" diye doğrudan onlara hitap edilmiştir.
+20|22|0-3|الاستعارة المكنية|2|الاستعارة التصريحية|Mûsâ'nın koltuk altı ve yanı, kuşun kanadına benzetilmiş ve "kanat" diye anılmıştır; kuşun kanatlarını yanına toplaması gibi elini yanına bastırması istenmiştir.
+20|22|6-8|الكناية|2|التتميم|"Hiçbir kötülük olmaksızın" sözü, elin beyazlığının alaca (baras) hastalığından olmadığından kinayedir; beyazlığın bir hastalık sanılmasını önler.
+20|27|0-3|التنكير|2|التعريف|"Düğüm" kelimesi nekre gelmiştir; Mûsâ dilindeki tutukluğun tamamının değil, sözünün anlaşılmasına yetecek kadarının çözülmesini istemiştir.
+20|39|7-9|المجاز العقلي|2|الاستعارة المكنية|Sandığı kıyıya atmak denize isnat edilmiştir; oysa deniz akıl sahibi değildir, onu kıyıya bırakan Allah'ın dilemesidir. Fiil, sebebine (yerine) isnat edilmiştir.
+20|50|7-8|الإيجاز|3|الإطناب|"Sonra yol gösterdi" iki kelimesi, her yaratılmışa yaratılış amacına uygun yolu göstermenin sayısız ayrıntısını az sözle toplar.
+20|71|18-20|الاستعارة التبعية|3|الاستعارة المكنية|Hurma gövdelerinin "üstünde" değil "içinde" denmiştir; asılanın gövdeye sıkıca yerleşmesi, bir kabın içinde bulunmaya benzetilmiş, istiâre harfte (في) yapıldığı için tebeiyye olmuştur.
+20|77|9-12|المجاز المرسل|2|الاستعارة التصريحية|Henüz su içindeyken denizdeki yol "kuru" diye vasıflandırılmıştır; yol, Mûsâ asasını vurduktan sonra varacağı hâliyle anılmıştır (i'tibâr-ı mâ yeûl).
+20|128|6-7|المجاز المرسل|2|الاستعارة التصريحية|"Nesiller/çağlar" (القرون) denip o çağlarda yaşayan ümmetler kastedilmiştir; zaman söylenip içindekiler kastedilmiştir.
