@@ -282,3 +282,13 @@
 13|14|11-15|التشبيه التمثيلي|1|التشبيه المرسل|Putlara dua edenlerin hâli, suyun ağzına gelmesi için avucunu uzatıp bekleyen, ama suya hiç ulaşamayan kimsenin hâline benzetilmiştir.
 13|31|0-5|الإيجاز|3|الإطناب|"Eğer bir Kur'an ile dağlar yürütülseydi" şartının cevabı söylenmemiştir; dinleyen cevabı kendisi tamamlar ("bu Kur'an olurdu" ya da "yine iman etmezlerdi").
 13|41|8-9|الالتفات|1||Âyette Allah "Biz" diye birinci şahısla konuşurken "Allah hükmeder" diyerek üçüncü şahsa geçilmiştir; hükmün yüceliğini ve kesinliğini vurgular.
+14|1|6-9|الاستعارة التصريحية|2|الطباق|Küfür ve sapıklık "karanlıklar"a, iman ve hidayet "nur"a benzetilmiş; benzetilenler söylenmeyip yalnızca benzeyenler zikredilmiştir.
+14|4|5-6|المجاز المرسل|2|الاستعارة التصريحية|"Kavminin diliyle" denip kavminin konuştuğu lisan kastedilmiştir; konuşma dille yapıldığı için alet söylenip ondan doğan şey kastedilmiştir (âliyye alâkası).
+14|9|20-23|الكناية|2|المجاز المرسل|"Ellerini ağızlarına götürdüler" sözü öfkeden, kızgınlıktan ve peygamberleri reddetmekten kinayedir.
+14|17|0-0|التتميم|3|الإطناب|"Yudum yudum içmeye zorlanır" anlamındaki fiil kalıbı, içmenin isteksizce ve zorlanarak yapıldığı anlamını tamamlar; "içer" denseydi bu anlam eksik kalırdı.
+14|18|0-5|التشبيه التمثيلي|1|التشبيه المرسل|Kâfirlerin amelleri, fırtınalı bir günde rüzgârın savurup hiçbir iz bırakmadığı küle benzetilmiştir; benzetme bütün bir durumdan çıkarılmıştır.
+14|18|9-11|المجاز العقلي|2|الاستعارة المكنية|"Fırtınalı gün" denmiştir; oysa fırtınalı olan gün değil rüzgârdır. Fırtına, içinde estiği zamana isnat edilmiştir.
+14|22|35-36|الاستعارة التصريحية|2|الاستعارة التبعية;المجاز المرسل|Şeytan, kendisine kötülükte itaat edilmesini "beni ortak koşmanız" diye anlatır; itaat, ortak koşmaya benzetilmiştir.
+14|24|6-9|التشبيه التمثيلي|1|التشبيه المرسل|Güzel söz (tevhid), kökü sağlam, dalları göğe yükselen ve her zaman meyve veren güzel bir ağaca benzetilmiştir; benzetme birçok özellikten oluşan bir tablodan çıkarılmıştır.
+14|30|3-5|الاستعارة التبعية|3|الاستعارة التصريحية|Ortak koşmanın sonucu olan sapıtma, amaç bildiren lâm (لِ) ile anlatılmıştır; sonuç, amaca benzetilmiş ve istiâre harfte yapıldığı için tebeiyye olmuştur.
+14|38|3-6|الطباق|1||"Gizlediğimiz" ile "açığa vurduğumuz" zıt anlamlı iki fiil bir araya getirilmiştir.
