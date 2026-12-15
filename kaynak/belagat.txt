@@ -531,3 +531,8 @@
 51|41|5-6|الاستعارة المكنية|2|التشبيه البليغ|Yağmur getirmeyen, ağaçları aşılamayan rüzgâr doğurmayan kadına benzetilmiş ve ona "kısır" (العقيم) sıfatı verilmiştir.
 51|56|2-3|الطباق|1||"Cinler" (الجن) ile "insanlar" (الإنس) karşı karşıya getirilmiştir; biri gizli, öbürü görünen iki varlık türüdür.
 51|59|0-6|الاستعارة التصريحية|2|التشبيه التمثيلي|Zalimlerin azaptaki payı, kovadan sırayla su alanların payına benzetilmiştir: öncekiler gibi onların da bir "kova payı" (ذنوب) vardır. Derviş bunu temsîl sayar.
+52|2|0-1|التنكير|2|التعريف|"Bir kitap" (كتاب) nekre gelmiştir; bu kitabı diğer kitaplardan ayırıp ona özel bir değer verir.
+52|12|0-4|الاستعارة التصريحية|2|الاستعارة التبعية|Bâtıla dalıp yalana kapılmak, derin suya dalan kimseye benzetilmiş ve "dalma" (خوض) kelimesi kullanılmıştır.
+52|24|4-6|التشبيه المرسل|1|التشبيه البليغ|Cennetteki hizmetçi gençler, beyazlık ve temizlikte sedefinde saklı inciye benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
+52|30|5-6|الاستعارة التصريحية|2|المجاز المرسل|Zamanın musibetleri, kalıcı olmayan şüpheye benzetilmiş ve onlara "ölümün şüphesi" (ريب المنون) denmiştir.
+52|32|0-3|المجاز العقلي|2|الاستعارة المكنية|Emretme fiili, övündükleri akıllarına (أحلامهم) isnat edilmiştir; o akılların onlara hakkı göstermediğini alaylı bir dille anlatır.
