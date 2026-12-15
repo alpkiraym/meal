@@ -505,3 +505,4 @@
 45|14|10-10|التنكير|2|التعريف|"Bir kavim" (قوما) nekre gelmiştir; kastedilen belli müminler olduğu hâlde, eziyete sabırlarını övmek ve onları yüceltmek için belirsiz bırakılmıştır.
 45|29|0-4|الاستعارة المكنية|2|المجاز العقلي|Amel defteri, hakkı söyleyen bir şahide benzetilmiş, şahit zikredilmeyip ona ait "konuşmak" (ينطق) fiili bırakılmıştır.
 45|35|9-12|الالتفات|1||"Siz Allah'ın âyetlerini alaya aldınız" diye ikinci şahısla hitap edilirken "Artık bugün oradan çıkarılmazlar" diye üçüncü şahsa geçilmiştir; onları hitaba layık görmeyip küçümser.
+46|15|10-10|المجاز المرسل|2|الكناية|"Sütten kesilme" (فصال) kelimesiyle, ona varan bütün emzirme süresi kastedilmiştir; süre, sonundaki sütten kesilme ile anılmıştır (mücâvere alakası).
