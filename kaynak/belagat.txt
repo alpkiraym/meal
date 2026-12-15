@@ -385,3 +385,12 @@
 26|84|0-5|المجاز المرسل|2|الكناية|"Sonrakiler arasında bir doğruluk dili" denip İbrâhîm'in ardından anılacak güzel söz ve iyi ün kastedilmiştir; dil sözün aleti olduğu için alet söylenip ondan doğan şey kastedilmiştir.
 26|110|0-2|التكرار|2|الإطناب|"Allah'tan korkun ve bana itaat edin" emri 108. âyette geçmiş, burada yeniden söylenmiştir; emri pekiştirir ve her birinin ayrı bir sebeple istendiğini gösterir.
 26|225|3-6|الاستعارة التصريحية|2|التشبيه التمثيلي|Şairlerin sözün her türlü yolunda ölçüsüzce dolaşması, her vadide şaşkın şaşkın gezinen kimsenin hâline benzetilmiştir. Derviş bunu temsîlî istiâre sayar.
+27|1|4-5|التنكير|2|التعريف|"Apaçık bir Kitap" ifadesinde "kitap" nekre gelmiştir; Kur'an'ın şanının yüceliğini ve tarife sığmayacak büyüklüğünü gösterir.
+27|13|2-3|المجاز العقلي|2|الاستعارة المكنية|Mucizeler "gören" (مبصرة) diye vasfedilmiştir; oysa gören insanlardır, mucizeler görmeye sebep olur. Fiil sebebine isnat edilmiştir.
+27|22|10-13|الجناس|2|التكرار|"Sebe'" (سبإ) ile "haber" (نبإ) kelimeleri yalnızca bir harfte ayrılır; bu ses uyumu söze güzellik katar (cinâs-ı tasrîf).
+27|33|7-11|الإيجاز|3|الإطناب|"Emir senindir, ne buyuracağına sen bak" kısa sözü, ileri gelenlerin hem kraliçenin görüşüne saygı duyduklarını hem de ona itaat edeceklerini birlikte anlatır.
+27|40|9-13|الكناية|2|المجاز المرسل|"Gözünü açıp kapamadan" sözü son derece hızlı olmaktan kinayedir; göz kırpmak en kısa sürede yapılan iştir.
+27|44|22-24|الجناس|2|التكرار|"Teslim oldum" (أسلمت) ile "Süleyman" (سليمان) kelimelerinin harfleri birbirine yakındır; bu ses uyumu cinâs kabul edilmiştir.
+27|48|5-9|التتميم|3|الإطناب|"Islah etmezler" eki, bozguncuların ara sıra da olsa iyilik yapabilecekleri ihtimalini ortadan kaldırarak anlamı tamamlar.
+27|60|9-13|الالتفات|1||Âyette Allah'tan üçüncü şahısla söz edilirken "onunla bahçeler bitirdik" diye birinci şahsa geçilmiştir; tek sudan türlü bahçeleri ancak Yaratıcı'nın bitirebileceğini vurgular.
+27|88|2-7|الطباق|1|التشبيه المرسل|Dağların "donmuş, hareketsiz" (جامدة) sanılması ile "bulutlar gibi geçip gitmesi" karşı karşıya getirilmiştir; durgunluk ile hareket zıtlığı kurulmuştur.
