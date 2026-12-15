@@ -307,3 +307,14 @@
 16|97|3-8|التتميم|3|الإطناب|"Erkek veya kadın" sözü vaadin bir cinse mahsus sanılmasını önler; "mümin olarak" kaydı da amelin kabul şartını tamamlar.
 16|112|18-20|الاستعارة التصريحية|2|الاستعارة المكنية;التشبيه البليغ|İnsanları her yandan saran açlık ve korku, giyenini kuşatan bir elbiseye benzetilmiş ve "elbise" diye anılmıştır.
 16|116|2-5|المجاز العقلي|2|الاستعارة المكنية|Yalanı vasfetmek dillere isnat edilmiştir; oysa vasfeden insandır. Dil, sözün aleti olduğu için fiil ona isnat edilmiş, sanki diller yalanı sürekli anlatıyormuş gibi gösterilmiştir.
+17|1|12-13|الالتفات|1||Âyet "kulunu geceleyin yürüten O (Allah)" diye üçüncü şahısla başlar, "çevresini bereketli kıldığımız" diyerek birinci şahsa geçer, sonra yine "O işitendir, görendir" diye üçüncü şahsa döner.
+17|12|7-10|المجاز العقلي|2|الاستعارة المكنية|Görmek gündüzün alametine isnat edilmiştir; oysa gören, gündüz vakti insanlardır. Fiil, gerçekleştiği zamana isnat edilmiştir.
+17|13|2-5|الكناية|2|المجاز المرسل|"Kuşunu boynuna doladık" sözü, kişinin hayır ve şer amelinin ondan hiç ayrılmayacağından kinayedir; Araplar uğuru ve uğursuzluğu kuşun uçuşuna bağladıkları için amel "kuş" diye anılmıştır.
+17|15|0-6|الطباق|1||"Doğru yolu bulan" ile "sapan" zıt anlamlı iki fiil bir araya getirilmiştir.
+17|24|0-5|الاستعارة المكنية|2|الكناية;الاستعارة التصريحية|Anne babaya karşı tevazu, yavrularını kanadının altına alan kuşa benzetilmiş; kuş söylenmeyip ona ait "kanat indirmek" ifadesiyle işaret edilmiştir.
+17|29|0-9|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Cimrinin hâli eli boynuna bağlı kimsenin hâline, müsrifin hâli elini sonuna kadar açan kimsenin hâline benzetilmiştir; maksat harcamada orta yolu tutmaktır. Derviş bunu temsîlî istiâre sayar.
+17|33|11-14|الإطناب|2|الإيجاز|Kısas hükmü burada "velisine yetki verdik, öldürmede aşırı gitmesin, o yardım görmüştür" diye ayrıntılı anlatılmıştır; "kısasta hayat vardır" âyetindeki îcâzın aksine geniş söylenmiştir.
+17|62|1-1|المجاز المرسل|2|الاستعارة التصريحية|"Gördün mü?" (أرأيتك) sözüyle "bana haber ver" kastedilmiştir; görmek bilgi edinmenin sebebi olduğu için sebep söylenip sonuç kastedilmiştir.
+17|64|14-18|الالتفات|1|القصر|İblis'e "sen" diye hitap edilirken "şeytan onlara aldatmadan başka bir şey vaat etmez" denerek üçüncü şahsa geçilmiştir; bu geçiş onu küçümsemek içindir.
+17|105|4-8|القصر|1|الإيجاز|"Seni ancak müjdeleyici ve uyarıcı olarak gönderdik" sözünde olumsuzluk ve istisna ile Peygamber'in görevi müjdeleme ve uyarmaya hasredilmiştir (kasr-ı izâfî).
+17|109|0-2|التكرار|2|الإطناب|"Çenelerinin üstüne kapanırlar" ifadesi 107. âyetten sonra burada yeniden söylenmiştir; ilkinde secde hâli, burada ağlama hâli anlatılır, böylece hâlleri birbirinden ayrılır.
