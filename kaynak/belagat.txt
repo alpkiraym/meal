@@ -354,3 +354,4 @@
 22|19|7-11|الاستعارة التصريحية|2|التشبيه التمثيلي|Ateşin kâfirleri her yandan sarması, ölçüsüne göre biçilmiş elbisenin bedeni sarmasına benzetilmiştir; ifadede alay anlamı da vardır. Derviş bunu temsîlî istiâre sayar.
 22|31|8-13|التشبيه التمثيلي|1|التشبيه المرسل|Allah'a ortak koşan kimsenin hâli, gökten düşüp kuşların kaptığı ya da rüzgârın uzak bir yere savurduğu kimsenin hâline benzetilmiştir; benzetme birkaç unsurdan oluşan bir tablodan çıkarılmıştır.
 22|55|14-15|الاستعارة المكنية|2|التشبيه البليغ|Kıyamet ya da savaş günü, doğurmayan kısır bir kadına benzetilmiş ve ona ait "kısır" (عقيم) vasfı verilmiştir; o günden hiçbir hayır doğmaz.
+23|20|7-8|الاستعارة التصريحية|2|التشبيه البليغ|Ekmeğin bandırıldığı yağ ve katık "boya" (صبغ) diye anılmıştır; ekmek yağa batırılınca boyaya batırılmış gibi rengini alır. Benzetilen söylenmeyip benzeyen zikredilmiştir.
