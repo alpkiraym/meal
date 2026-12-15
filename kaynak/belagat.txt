@@ -377,3 +377,11 @@
 25|46|0-1|الاستعارة التبعية|3|الاستعارة التصريحية|"Sonra" (ثم) zaman aralığı için değil, gölgenin uzatılıp toplanması aşamalarının derecesini göstermek için kullanılmıştır; istiâre harfte olduğu için tebeiyyedir.
 25|47|2-5|التشبيه البليغ|2|الاستعارة التصريحية|Gece, insanları örtmesi bakımından elbiseye benzetilmiştir; benzetme edatı söylenmediği için teşbîh-i belîğdir.
 25|74|8-9|التنكير|2|التعريف|"Göz aydınlığı" nekre gelmiştir; sınırı olmayan, kendine has bir sevinci ifade eder. "A'yun" çoğul kalıbı da salihlerin azlığına işaret eder.
+26|4|7-10|المجاز العقلي|2|المجاز المرسل|Boyun eğmek "boyunlar"a isnat edilmiştir; oysa boyun eğen, insanların kendisidir. Boyun eğiş en çok boyunda göründüğü için fiil ona isnat edilmiştir.
+26|7|7-10|التتميم|3|الإطناب|"Her" (كل) ve "değerli" (كريم) kelimeleri anlamı tamamlar; Allah'ın her türden faydalı bitkiyi bitirdiğini ve hiçbir şeyi boşuna yaratmadığını gösterir.
+26|28|1-3|الطباق|1||"Doğu" (المشرق) ile "batı" (المغرب) zıt anlamlı iki kelime bir arada zikredilmiştir; güneşin her gün düzenle doğup batmasına dikkat çekilir.
+26|46|0-2|المشاكلة|3|الاستعارة التبعية;الاستعارة المكنية|Sihirbazların secdeye kapanması "atıldılar" (أُلقي) fiiliyle anlatılmıştır; bu fiil, önceki âyetlerde ip ve asaların "atılması"na uyum için seçilmiştir. Sanki birileri onları yere atmış gibi secdeye kapandıklarını anlatır.
+26|71|1-5|الإطناب|2|الإيجاز|"Neye tapıyorsunuz?" sorusuna "putlara" demek yeterken "putlara tapıyoruz ve onlara bağlı kalıyoruz" diye uzun cevap verilmiştir; putlarıyla övündüklerini gösterir.
+26|84|0-5|المجاز المرسل|2|الكناية|"Sonrakiler arasında bir doğruluk dili" denip İbrâhîm'in ardından anılacak güzel söz ve iyi ün kastedilmiştir; dil sözün aleti olduğu için alet söylenip ondan doğan şey kastedilmiştir.
+26|110|0-2|التكرار|2|الإطناب|"Allah'tan korkun ve bana itaat edin" emri 108. âyette geçmiş, burada yeniden söylenmiştir; emri pekiştirir ve her birinin ayrı bir sebeple istendiğini gösterir.
+26|225|3-6|الاستعارة التصريحية|2|التشبيه التمثيلي|Şairlerin sözün her türlü yolunda ölçüsüzce dolaşması, her vadide şaşkın şaşkın gezinen kimsenin hâline benzetilmiştir. Derviş bunu temsîlî istiâre sayar.
