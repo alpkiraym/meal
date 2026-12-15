@@ -478,3 +478,16 @@
 40|18|3-7|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Kalplerin gırtlaklara dayanması, o günün dehşetinden insanların düştüğü son derece sıkıntılı hâli tasvir eder; Derviş bunu temsîl, Cedvel kinaye sayar.
 40|41|0-1|التكرار|2|الإطناب|Mü'min adam sözlerinde "Ey kavmim" nidasını tekrar tekrar kullanmıştır; tekrar, kavmini gafletten uyandırma isteğini ve uyarının ciddiyetini gösterir.
 40|61|7-8|المجاز العقلي|2|الاستعارة المكنية|"Gören" sıfatı gündüze isnat edilmiştir; oysa gören, gündüzde bulunan insanlardır; gündüz görmenin zamanı olduğu için ona nispet edilmiştir.
+41|5|1-3|الاستعارة التصريحية|2|التشبيه التمثيلي|Müşrikler, davete kapalı kalplerini örtüler içine sarılmış, hiçbir şeyi içeri almayan bir şeye benzetirler; Derviş ve Cedvel bunu temsîl sayar.
+41|11|4-5|التشبيه البليغ|2|الاستعارة التصريحية|Gök, yaratılışının başında görünüş bakımından dumana benzetilmiştir; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
+41|11|10-12|الطباق|1||"İsteyerek" (طوعا) ile "istemeyerek" (كرها) karşı karşıya getirilmiştir.
+41|13|0-1|الالتفات|1||Önceki âyette onlara hitap edilirken "Eğer yüz çevirirlerse" diye üçüncü şahsa geçilmiştir; yüz çevirdikleri için onlardan da yüz çevrilmiş gibi anlatılır.
+41|16|8-9|المجاز العقلي|2|الاستعارة المكنية|"Rezillik azabı" denerek rezillik azaba nispet edilmiştir; oysa rezil olan, azap görenlerdir.
+41|16|13-15|المشاكلة|3|المجاز العقلي|Önceki "rezillik azabı" ifadesine uyum için âhiret azabı hakkında da "daha rezil edicidir" (أخزى) denmiştir.
+41|17|3-6|الاستعارة التصريحية|2|الطباق|Küfür körlüğe benzetilmiş, benzetilen (küfür) zikredilmeyip "körlük" (العمى) kelimesi kullanılmıştır; körlük ile hidayet de karşı karşıya gelmiştir.
+41|30|5-6|الإيجاز|3||"Sonra dosdoğru oldular" (استقاموا) tek kelimesi, takvanın bütün vasıflarını ve hiçbir sapmaya yer vermeyen kulluğu kapsar.
+41|39|3-5|الاستعارة المكنية|2|التشبيه التمثيلي|Kurak toprak, boynu bükük, mütevazı bir insana benzetilmiş ve ona "huşû içinde" (خاشعة) sıfatı verilmiştir.
+41|44|8-9|الطباق|1||"Yabancı dilde" (أعجمي) ile "Arap" (عربي) karşı karşıya getirilmiştir: Kitap yabancı dilde, peygamber Arap mı olacaktı?
+41|44|14-15|التشبيه البليغ|2||Kur'an, iman edenler için doğrudan "hidayet ve şifa" diye anılmıştır; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
+41|44|26-29|الاستعارة التصريحية|2|التشبيه التمثيلي|Kur'an'dan yüz çevirenler, çok uzaktan seslenilip sesi duyduğu hâlde ne dendiğini anlamayan kimsenin hâline benzetilmiştir.
+41|51|10-12|الاستعارة المكنية|2|الكناية|Dua, genişliği olan bir şeye benzetilmiş ve ona "geniş" (عريض) sıfatı verilmiştir; bitmeyen, uzun ve bol duayı anlatır.
