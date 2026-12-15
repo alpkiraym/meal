@@ -522,6 +522,12 @@
 49|10|0-2|التشبيه البليغ|2|القصر|Müminler, iman bağıyla birbirlerine bağlı oldukları için kardeşlere benzetilmiştir; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
 49|12|18-24|الاستعارة التصريحية|2|التشبيه التمثيلي|Gıybet, ölmüş kardeşinin etini yemeye benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar ve tiksindirici bir tablo ile gıybetten nefret ettirir.
 50|1|2-2|المجاز العقلي|2||Kur'an "mecîd" (şerefli, yüce) diye nitelenmiştir; şeref, onu bilip emirlerine uyanlara aittir ve ona sebep olduğu için Kur'an'a nispet edilmiştir.
-50|15|2-2|التعريف|2|التنكير|"İlk yaratma" (الخلق الأول) belirli gelmiştir; bilinen o büyük ilk yaratılışın azametini gösterir: onu yapan, yeniden yaratmaktan elbette âciz değildir.
+50|15|1-2|التعريف|2|التنكير|"İlk yaratma" (الخلق الأول) belirli gelmiştir; bilinen o büyük ilk yaratılışın azametini gösterir: onu yapan, yeniden yaratmaktan elbette âciz değildir.
 50|15|8-9|التنكير|2|التعريف|"Yeni bir yaratılış" (خلق جديد) nekre gelmiştir; ilk yaratılışın yanında onun kolaylığını hissettirir.
 50|22|6-8|الكناية|2|الاستعارة التصريحية|Gözün üzerindeki "perde" (غطاء), dünyadaki gaflettendir; kıyamet günü bu gaflet kalkar ve insan hakikati görür. Derviş bunu tasrîhî istiâre olarak da okumaya izin verir.
+51|9|0-3|الكناية|2|المجاز المرسل|"Ondan çevrilen çevrilir" sözüyle, adı anılmadan hakkı inkâr edip ondan döndürülen kimse kastedilmiştir (mevsuftan kinaye); asıl yüz çevirmenin bu olduğunu hissettirir.
+51|14|0-1|الاستعارة المكنية|2|الاستعارة التبعية|Azap, tadılan bir yiyeceğe benzetilmiş, yiyecek zikredilmeyip ona ait "tadın" (ذوقوا) fiili bırakılmıştır.
+51|28|7-8|المجاز المرسل|2|الكناية|Henüz doğmamış çocuk "bilgin bir oğul" diye müjdelenmiştir; ileride olacağı hâle itibarla nitelenmiştir.
+51|41|5-6|الاستعارة المكنية|2|التشبيه البليغ|Yağmur getirmeyen, ağaçları aşılamayan rüzgâr doğurmayan kadına benzetilmiş ve ona "kısır" (العقيم) sıfatı verilmiştir.
+51|56|2-3|الطباق|1||"Cinler" (الجن) ile "insanlar" (الإنس) karşı karşıya getirilmiştir; biri gizli, öbürü görünen iki varlık türüdür.
+51|59|0-6|الاستعارة التصريحية|2|التشبيه التمثيلي|Zalimlerin azaptaki payı, kovadan sırayla su alanların payına benzetilmiştir: öncekiler gibi onların da bir "kova payı" (ذنوب) vardır. Derviş bunu temsîl sayar.
