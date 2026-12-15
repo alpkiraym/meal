@@ -355,3 +355,14 @@
 22|31|8-13|التشبيه التمثيلي|1|التشبيه المرسل|Allah'a ortak koşan kimsenin hâli, gökten düşüp kuşların kaptığı ya da rüzgârın uzak bir yere savurduğu kimsenin hâline benzetilmiştir; benzetme birkaç unsurdan oluşan bir tablodan çıkarılmıştır.
 22|55|14-15|الاستعارة المكنية|2|التشبيه البليغ|Kıyamet ya da savaş günü, doğurmayan kısır bir kadına benzetilmiş ve ona ait "kısır" (عقيم) vasfı verilmiştir; o günden hiçbir hayır doğmaz.
 23|20|7-8|الاستعارة التصريحية|2|التشبيه البليغ|Ekmeğin bandırıldığı yağ ve katık "boya" (صبغ) diye anılmıştır; ekmek yağa batırılınca boyaya batırılmış gibi rengini alır. Benzetilen söylenmeyip benzeyen zikredilmiştir.
+24|10|0-3|الالتفات|1||Önceki âyetlerde suçlayanlardan ve suçlananlardan üçüncü şahısla söz edilirken "Allah'ın size lütfu olmasaydı" diye doğrudan hitaba geçilmiştir; lütfu vurgular ve muhataplara mazeret bırakmaz.
+24|12|3-7|الالتفات|1|المجاز المرسل|Önceki âyette "siz" diye hitap edilirken "mümin erkekler ve kadınlar kendi hakkında iyi zan besleselerdi" diye üçüncü şahsa geçilmiştir; iman vasfını öne çıkararak kınamayı güçlendirir.
+24|16|0-3|التقديم|2|الإيجاز|"Onu duyduğunuz zaman" zarfı "deseydiniz" fiilinden önce getirilmiştir; iftirayı duyar duymaz reddetmeleri gerektiğini vurgular.
+24|27|9-10|الكناية|2|المجاز المرسل|"Ünsiyet edinceye kadar" (تستأنسوا) sözü izin istemekten kinayedir; çünkü içeride rahat etmek, izin alındıktan sonra olur.
+24|30|2-6|التقديم|2|الإيجاز|Gözleri sakınmak, iffeti korumaktan önce zikredilmiştir; çünkü bakış zinaya açılan kapıdır ve ondan korunmak daha zordur.
+24|35|21-24|الطباق|1||"Doğuya ait" ile "batıya ait" zıt anlamlı iki kelime bir araya getirilmiştir; zeytin ağacının gün boyu güneş aldığını anlatır.
+24|35|32-34|التنكير|2|التعريف|"Nur üstüne nur" ifadesinde "nur" kelimesi nekre gelmiştir; sınırı belirlenemeyen, kat kat artan bir aydınlığı ifade eder.
+24|37|15-18|المجاز العقلي|2|الاستعارة المكنية|Kalplerin ve gözlerin altüst olması o güne isnat edilmiştir ("içinde kalplerin ve gözlerin döndüğü gün"); fiil, gerçekleştiği zamanla birlikte anılarak dehşet vurgulanmıştır.
+24|39|2-4|التشبيه التمثيلي|1|التشبيه المرسل|Kâfirlerin amelleri, susuzun su sandığı, yanına varınca hiçbir şey bulamadığı düz arazideki serâba benzetilmiştir; benzetme bütün bir durumdan çıkarılmıştır.
+24|43|20-24|التشبيه البليغ|2|الاستعارة التصريحية|Büyük dolu kütleleri büyüklükleri sebebiyle dağlara benzetilmiş ve "dağlar" diye anılmıştır; edat söylenmediği için teşbîh-i belîğdir.
+24|61|54-56|الطباق|1||"Topluca" (جميعا) ile "ayrı ayrı" (أشتاتا) zıt anlamlı iki kelime bir arada zikredilmiştir.
