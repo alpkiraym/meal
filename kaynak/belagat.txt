@@ -344,3 +344,9 @@
 20|71|18-20|الاستعارة التبعية|3|الاستعارة المكنية|Hurma gövdelerinin "üstünde" değil "içinde" denmiştir; asılanın gövdeye sıkıca yerleşmesi, bir kabın içinde bulunmaya benzetilmiş, istiâre harfte (في) yapıldığı için tebeiyye olmuştur.
 20|77|9-12|المجاز المرسل|2|الاستعارة التصريحية|Henüz su içindeyken denizdeki yol "kuru" diye vasıflandırılmıştır; yol, Mûsâ asasını vurduktan sonra varacağı hâliyle anılmıştır (i'tibâr-ı mâ yeûl).
 20|128|6-7|المجاز المرسل|2|الاستعارة التصريحية|"Nesiller/çağlar" (القرون) denip o çağlarda yaşayan ümmetler kastedilmiştir; zaman söylenip içindekiler kastedilmiştir.
+21|11|0-3|المجاز المرسل|2|الإيجاز|"Nice köyleri kırıp geçirdik" denip köylerin halkı kastedilmiştir; yer söylenip orada oturanlar kastedilmiştir (mahalliyye alâkası).
+21|15|5-7|التشبيه البليغ|2|الاستعارة التصريحية|Helâk edilenler biçilmiş ekine ve sönmüş ateşe benzetilmiştir; benzetme edatı ve yönü söylenmediği için teşbîh-i belîğdir.
+21|18|0-5|الاستعارة المكنية|2|الاستعارة التصريحية;الطباق|Hak, fırlatılan sert bir taşa; bâtıl da başı kırılan bir şeye benzetilmiş, benzeyenler söylenmeyip onlara ait "fırlatmak" ve "beynini dağıtmak" fiilleri zikredilmiştir.
+21|93|0-2|الالتفات|1||Önceki âyette "ey insanlar, bu sizin ümmetinizdir" diye hitap edilirken "dinlerini aralarında parçaladılar" diye üçüncü şahsa geçilmiştir; bu geçiş onları kınamak içindir.
+21|108|1-7|القصر|1|التكرار|"Bana ancak, ilahınızın tek bir ilah olduğu vahyediliyor" sözünde "innemâ" ile vahyin özü tevhide hasredilmiştir.
+21|109|3-5|الإيجاز|3|الإطناب|"Size eşit olarak bildirdim" üç kelimesi, uyarının herkese açıkça ve ayrım yapılmadan ulaştırıldığı uzun bir anlamı toplar.
