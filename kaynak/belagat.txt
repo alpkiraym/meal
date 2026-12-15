@@ -428,3 +428,12 @@
 33|49|4-6|المجاز المرسل|2|الكناية|"Nikâh" kelimesiyle evlilik akdi kastedilmiştir; akid birleşmenin sebebi olduğu için sebep-müsebbeb ilgisiyle böyle anılmıştır.
 33|49|9-12|الكناية|2|المجاز المرسل|"Onlara dokunmadan önce" sözü cinsel birleşmeden kinayedir; Kur'an bu tür konuları edepli bir dille anlatır.
 33|50|34-38|الالتفات|1||Âyette Peygamber'e "sen" diye hitap edilirken "Peygamber onunla evlenmek isterse" diye üçüncü şahsa geçilmiştir; bu imtiyazın ona mahsus bir ikram olduğunu gösterir.
+34|8|14-15|المجاز العقلي|2|الاستعارة المكنية|Uzaklık "sapıklık"a isnat edilmiştir; oysa uzaklaşan, doğru yoldan ayrılan kişinin kendisidir. Yoldan uzaklaştıkça sapıklığın derinleştiği anlatılır.
+34|13|7-8|التشبيه المرسل|1|التشبيه البليغ|Büyük yemek kapları, genişlik ve büyüklükleri bakımından havuzlara benzetilmiştir; benzetme edatı (كَ) zikredildiği için mürsel teşbihtir.
+34|16|7-7|المشاكلة|3|الاستعارة التصريحية|Sel sonrası verilen ılgın ve acı meyveli ağaçlıklar, önceki bahçelere uyum için "iki bahçe" diye anılmıştır; bu ifadede alay anlamı da vardır.
+34|18|14-16|التنكير|2|التعريف|"Geceler ve günler" nekre gelmiştir; bolluk içinde yaşadıkları için yolculuklarının kısa sürdüğüne işaret eder.
+34|37|0-7|الالتفات|1||Önceki âyetlerde müşriklerden üçüncü şahısla söz edilirken "sizi bize yaklaştıracak olan ne mallarınız ne de evlatlarınızdır" diye doğrudan onlara hitap edilmiştir.
+34|43|23-28|التكرار|2|الإطناب|Âyette "dediler" fiili tekrar edilmiş, üçüncüsünde de "inkâr edenler" diye açıkça anılmışlardır; tekrar, öfkelerini ve hakkı ne kadar çabuk reddettiklerini vurgular.
+34|46|7-8|الطباق|1||"İkişer" (مثنى) ile "teker teker" (فرادى) karşı karşıya getirilmiştir; kalabalıktan uzak, herkesin kendi başına düşünmesi istenir.
+34|49|3-7|الكناية|2|المجاز المرسل|"Bâtıl ne yeni bir şey başlatabilir ne de eskiyi geri getirebilir" sözü, bâtılın yok olup gittiğinden kinayedir.
+34|52|3-8|الاستعارة التصريحية|2|التشبيه التمثيلي|İman fayda vermeyecek vakitte onu elde etmeye çalışmaları, çok uzaktaki bir şeye uzanmaya çalışan kimsenin hâline benzetilmiştir. Derviş ve Cedvel bunu temsîl kabul eder.
