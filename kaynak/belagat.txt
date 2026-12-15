@@ -366,3 +366,14 @@
 24|39|2-4|التشبيه التمثيلي|1|التشبيه المرسل|Kâfirlerin amelleri, susuzun su sandığı, yanına varınca hiçbir şey bulamadığı düz arazideki serâba benzetilmiştir; benzetme bütün bir durumdan çıkarılmıştır.
 24|43|20-24|التشبيه البليغ|2|الاستعارة التصريحية|Büyük dolu kütleleri büyüklükleri sebebiyle dağlara benzetilmiş ve "dağlar" diye anılmıştır; edat söylenmediği için teşbîh-i belîğdir.
 24|61|54-56|الطباق|1||"Topluca" (جميعا) ile "ayrı ayrı" (أشتاتا) zıt anlamlı iki kelime bir arada zikredilmiştir.
+25|7|4-8|الكناية|2|المجاز المرسل|"Yemek yiyor ve çarşılarda dolaşıyor" sözü, Peygamber'in yiyip içmeye ve geçimini kazanmaya muhtaç bir insan olmasından kinayedir.
+25|23|6-8|التشبيه البليغ|2|الاستعارة التصريحية|Kâfirlerin amelleri, değersizliği ve hiçbir fayda vermemesi bakımından savrulmuş toza benzetilmiştir; edat söylenmediği için teşbîh-i belîğdir.
+25|27|1-4|الكناية|2|المجاز المرسل|"Zalim ellerini ısırır" sözü, son derece pişmanlık, öfke ve hüzünden kinayedir; çünkü bu hâller böyle davranışlarla birlikte görülür.
+25|33|0-2|الاستعارة التصريحية|2|التشبيه البليغ|Müşriklerin ileri sürdükleri itirazlar "mesel" diye anılmıştır; mesellerin çoğu uydurma olduğu gibi onların itirazları da asılsızdır.
+25|34|6-10|المجاز العقلي|2|الاستعارة المكنية|Kötülük "yer"e, sapıklık "yol"a isnat edilmiştir; oysa kötü ve sapık olan, orada bulunanlardır. İsnat mübalağa için yapılmıştır.
+25|36|7-8|الإيجاز|3|الإطناب|"İkiniz gidin" emrinden sonra gidip tebliğ ettikleri ve kavmin yalanladığı söylenmeden doğrudan "onları darmadağın ettik" denmiştir; aradaki olaylar sözden çıkarılır.
+25|43|2-4|التقديم|2|القصر|"Hevâsını ilah edindi" sözünde ikinci meful olan "ilah" öne alınmıştır; kişinin ilah olarak yalnızca hevâsını tanıdığını vurgular.
+25|44|7-10|التشبيه التمثيلي|1|التشبيه المرسل;القصر|Kâfirler, duyup anlamamaları bakımından hayvanlara benzetilmiş, ardından "hatta yolca daha sapıktırlar" denilmiştir.
+25|46|0-1|الاستعارة التبعية|3|الاستعارة التصريحية|"Sonra" (ثم) zaman aralığı için değil, gölgenin uzatılıp toplanması aşamalarının derecesini göstermek için kullanılmıştır; istiâre harfte olduğu için tebeiyyedir.
+25|47|2-5|التشبيه البليغ|2|الاستعارة التصريحية|Gece, insanları örtmesi bakımından elbiseye benzetilmiştir; benzetme edatı söylenmediği için teşbîh-i belîğdir.
+25|74|8-9|التنكير|2|التعريف|"Göz aydınlığı" nekre gelmiştir; sınırı olmayan, kendine has bir sevinci ifade eder. "A'yun" çoğul kalıbı da salihlerin azlığına işaret eder.
