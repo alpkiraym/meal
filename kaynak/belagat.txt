@@ -500,3 +500,5 @@
 43|51|0-3|المجاز المرسل|2|المجاز العقلي|"Kavmi içinde seslendi" sözünde kavim, toplandıkları yer yerine anılmıştır; Firavun çağrıyı onların toplantı yerlerinde yaptırmıştır (mahalliyye alakası).
 43|71|6-11|الإيجاز|3|الطباق|Cennet nimetlerinin hepsi iki ifadeye sığdırılmıştır: nefislerin arzu ettiği ve gözlerin hoşlandığı her şey.
 43|72|3-3|الاستعارة التبعية|3|الاستعارة التصريحية|Salih amellerle kazanılan cennet, mirasçıya kalıp tükenmeyen mirasa benzetilmiş ve "mirasçı kılındınız" (أورثتموها) fiili kullanılmıştır.
+44|29|0-4|الاستعارة المكنية|2|المجاز المرسل|Gök ve yer, ölünün ardından ağlayan kimselere benzetilmiş ve onlara "ağlamak" fiili nispet edilmiştir; helâk olanların hiçbir değeri olmadığını, ardından hiçbir şeyin değişmediğini anlatır.
+44|48|0-6|الاستعارة المكنية|2|الاستعارة التبعية|Azap, baş üstünden dökülen bir sıvıya benzetilmiş ve ona ait "dökmek" (صبوا) fiili zikredilmiştir.
