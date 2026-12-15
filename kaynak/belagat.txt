@@ -410,3 +410,9 @@
 29|41|7-10|التشبيه التمثيلي|1|الاستعارة التصريحية;التشبيه المرسل|Allah'tan başka dostlar edinenlerin hâli, kendine ev edinen örümceğin hâline benzetilmiştir; evlerin en zayıfı örümcek evi olduğu gibi onların dayandıkları da en çürük dayanaktır.
 29|48|7-9|الإطناب|2|الإيجاز|"Sağ elinle yazmazdın" denerek yazının yapıldığı uzuv da zikredilmiştir; bu fazlalık, Peygamber'in yazı yazmadığını daha açık gösterir ve pekiştirir.
 29|69|0-2|الإيجاز|3|الإطناب|"Bizim yolumuzda cihad edenler" sözünde cihadın kime karşı olduğu söylenmemiştir; nefis, şeytan ve din düşmanlarına karşı her türlü çabayı kapsar.
+30|7|0-4|التنكير|2|التعريف|"Dünya hayatından bir görünüş" ifadesinde "zâhir" nekre gelmiştir; bildiklerinin azlığını, dünyanın ancak tek bir dış yüzünü bildiklerini gösterir.
+30|35|3-5|المجاز العقلي|2|الاستعارة المكنية|Konuşmak "delil"e (سلطان) isnat edilmiştir; oysa delil konuşmaz, bir şeye delâlet eder. "Konuşur" sözüyle delilin şirklerine tanıklık ettiği anlatılmıştır.
+30|39|19-21|الالتفات|1||Âyette "siz" diye hitap edilirken "işte onlar katlayanlardır" diye üçüncü şahsa geçilmiştir; zekât verenleri övmek ve yüceltmek içindir.
+30|43|0-3|الجناس|2|التكرار|"Ekim" (أقم) ile "kayyim" (القيم) aynı kökten gelen kelimelerdir; aralarındaki ses ve kök uyumu cinâs kabul edilir.
+30|46|6-8|الاستعارة المكنية|2|المجاز المرسل|Rahmet (yağmur ve bolluk) tadılan bir yiyeceğe benzetilmiş, yiyecek söylenmeyip ona ait "tattırmak" fiiliyle işaret edilmiştir.
+30|55|0-8|الجناس|2|التكرار|"Es-sâ'a" önce kıyamet günü, sonra "kısa bir süre" anlamında kullanılmıştır; yazılışı ve okunuşu aynı, anlamı farklı iki kelime cinâs-ı tâm oluşturur.
