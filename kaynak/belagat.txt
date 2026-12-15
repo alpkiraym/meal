@@ -413,6 +413,12 @@
 30|7|0-4|التنكير|2|التعريف|"Dünya hayatından bir görünüş" ifadesinde "zâhir" nekre gelmiştir; bildiklerinin azlığını, dünyanın ancak tek bir dış yüzünü bildiklerini gösterir.
 30|35|3-5|المجاز العقلي|2|الاستعارة المكنية|Konuşmak "delil"e (سلطان) isnat edilmiştir; oysa delil konuşmaz, bir şeye delâlet eder. "Konuşur" sözüyle delilin şirklerine tanıklık ettiği anlatılmıştır.
 30|39|19-21|الالتفات|1||Âyette "siz" diye hitap edilirken "işte onlar katlayanlardır" diye üçüncü şahsa geçilmiştir; zekât verenleri övmek ve yüceltmek içindir.
-30|43|0-3|الجناس|2|التكرار|"Ekim" (أقم) ile "kayyim" (القيم) aynı kökten gelen kelimelerdir; aralarındaki ses ve kök uyumu cinâs kabul edilir.
+30|43|0-3|الجناس|2|التكرار|"Doğrult" anlamındaki "ekım" (أقم) ile "dosdoğru" anlamındaki "kayyim" (القيم) aynı kökten gelen kelimelerdir; aralarındaki ses ve kök uyumu cinâs kabul edilir.
 30|46|6-8|الاستعارة المكنية|2|المجاز المرسل|Rahmet (yağmur ve bolluk) tadılan bir yiyeceğe benzetilmiş, yiyecek söylenmeyip ona ait "tattırmak" fiiliyle işaret edilmiştir.
 30|55|0-8|الجناس|2|التكرار|"Es-sâ'a" önce kıyamet günü, sonra "kısa bir süre" anlamında kullanılmıştır; yazılışı ve okunuşu aynı, anlamı farklı iki kelime cinâs-ı tâm oluşturur.
+31|2|1-3|المجاز العقلي|2|الاستعارة المكنية|Kitap "hakîm" (hikmetli) diye vasfedilmiştir; oysa hikmet sahibi, onu indiren ya da kitabın kendisinde bulunan hikmettir. Vasıf mecazen kitaba isnat edilmiştir.
+31|16|9-17|التتميم|3|الإطناب|Hardal tanesi ağırlığındaki amelin "bir kayanın içinde, göklerde ya da yerde" olabileceği eklenmiş; bu ek, ne kadar gizli olursa olsun Allah'ın onu getireceği anlamını tamamlar.
+31|19|6-10|الاستعارة التصريحية|2|التشبيه البليغ|Yüksek ve kaba sesler eşek anırmasına benzetilmiş, benzetme edatı söylenmemiştir; maksat sesini yükseltmeyi kötülemektir.
+31|20|15-16|الطباق|1||"Açık" (ظاهرة) ile "gizli" (باطنة) zıt anlamlı iki kelime bir araya getirilmiştir; görünen nimetler ile anlamak için delil gereken nimetler birlikte anılır.
+31|22|7-10|الاستعارة التصريحية|2|التشبيه التمثيلي|Allah'a teslim olan mümin, uçurumda en sağlam ipe tutunan kimseye benzetilmiş, iman "en sağlam kulp" diye anılmıştır. Derviş ve Cedvel bunu temsîl kabul eder.
+31|24|2-6|الاستعارة المكنية|2|المجاز المرسل|Azap, kaçılamayan ağır bir şeye benzetilmiş, ona ait "mecbur bırakmak" ve "kalın, ağır" vasıfları zikredilmiştir.
