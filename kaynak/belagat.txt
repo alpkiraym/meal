@@ -464,3 +464,6 @@
 37|49|0-2|التشبيه المرسل|1|التشبيه البليغ|Cennet kadınları, renklerinin duruluğu ve korunmuşlukları bakımından saklı yumurtalara benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
 37|101|0-2|الإيجاز|3|التنكير|Kısa müjde üç anlamı birden taşır: doğacak olan erkektir, ergenlik çağına erişecektir ve yumuşak huylu (halîm) olacaktır.
 37|177|0-5|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية;المجاز المرسل|Azabın gelişi, uyarıları dinlemeyen bir kavmin yurduna sabah vakti baskın yapan orduya benzetilmiştir; Derviş bunu temsîl sayar, Cedvel mekniyye istiâre der.
+38|12|6-7|الاستعارة التصريحية|2|الاستعارة المكنية|Firavun'un sağlam ve köklü saltanatı, kazıklarla yere iyice çakılmış çadıra benzetilmiş ve ona "kazıklar sahibi" denmiştir; Cedvel mekniyye görüşünü de anar.
+38|18|5-6|الطباق|1||"Akşam" (العشي) ile "kuşluk vakti" (الإشراق) karşı karşıya getirilmiştir; dağların Dâvûd'la birlikte günün iki ucunda tesbih ettiği anlatılır.
+38|45|5-7|الكناية|2|المجاز المرسل|"Eller ve gözler sahibi" sözü, salih amellerde güçlü ve dinde derin kavrayışlı olmaktan kinayedir; amel elle, kavrayış basiretle olur.
