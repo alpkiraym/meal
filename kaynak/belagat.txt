@@ -536,3 +536,7 @@
 52|24|4-6|التشبيه المرسل|1|التشبيه البليغ|Cennetteki hizmetçi gençler, beyazlık ve temizlikte sedefinde saklı inciye benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
 52|30|5-6|الاستعارة التصريحية|2|المجاز المرسل|Zamanın musibetleri, kalıcı olmayan şüpheye benzetilmiş ve onlara "ölümün şüphesi" (ريب المنون) denmiştir.
 52|32|0-3|المجاز العقلي|2|الاستعارة المكنية|Emretme fiili, övündükleri akıllarına (أحلامهم) isnat edilmiştir; o akılların onlara hakkı göstermediğini alaylı bir dille anlatır.
+53|33|2-2|الاستعارة التصريحية|2|الكناية|Sırt çevirip gitmek (تولى), imana girmekten yüz çevirmek için istiâre edilmiştir.
+53|34|2-2|الاستعارة التصريحية|2|التشبيه التمثيلي|Biraz verip sonra elini çeken kimse, kuyu kazarken sert kayaya rastlayıp kazmayı bırakan kimseye benzetilmiş ve "ekdâ" (أكدى) fiili kullanılmıştır.
+53|43|2-3|الطباق|1||"Güldürdü" (أضحك) ile "ağlattı" (أبكى) karşı karşıya getirilmiştir.
+53|45|3-4|الطباق|1|المقابلة|"Erkek" (الذكر) ile "dişi" (الأنثى) karşı karşıya getirilmiştir; Cedvel bu âyetleri mukâbele olarak da anar.
