@@ -394,3 +394,14 @@
 27|48|5-9|التتميم|3|الإطناب|"Islah etmezler" eki, bozguncuların ara sıra da olsa iyilik yapabilecekleri ihtimalini ortadan kaldırarak anlamı tamamlar.
 27|60|9-13|الالتفات|1||Âyette Allah'tan üçüncü şahısla söz edilirken "onunla bahçeler bitirdik" diye birinci şahsa geçilmiştir; tek sudan türlü bahçeleri ancak Yaratıcı'nın bitirebileceğini vurgular.
 27|88|2-7|الطباق|1|التشبيه المرسل|Dağların "donmuş, hareketsiz" (جامدة) sanılması ile "bulutlar gibi geçip gitmesi" karşı karşıya getirilmiştir; durgunluk ile hareket zıtlığı kurulmuştur.
+28|4|11-12|المجاز العقلي|2|المجاز المرسل|Oğulları boğazlamak Firavun'a isnat edilmiştir; oysa bu işi askerleri yapıyordu, Firavun ise emrediyordu. Fiil, emreden sebebe isnat edilmiştir.
+28|7|12-15|الإطناب|2|التكرار|"Korkma" ve "üzülme" ayrı ayrı söylenmiştir; korku gelecekte olacak şey için, hüzün olmuş şey için duyulur. İkisinin birlikte zikri tekrar değil, anneyi tam teskin eden bir itnâbdır.
+28|10|0-4|الكناية|2|المجاز المرسل|"Mûsâ'nın annesinin gönlü boşaldı" sözü, korku ve endişeden aklının başından gitmesinden kinayedir.
+28|24|0-1|الإيجاز|3|الإطناب|"Onlar için suladı" denmiş, neyi suladığı söylenmemiştir; maksat sulamanın yapıldığını bildirmektir, hayvanların türü önemli değildir (meful hazfi).
+28|32|9-13|الكناية|2|الاستعارة المكنية|"Korkudan kanadını kendine çek" sözü, korkunun geçmesinden ve sükûnet bulmaktan kinayedir; korkusu geçen kuş kanatlarını toplar.
+28|35|1-3|المجاز المرسل|2|الاستعارة التصريحية;الكناية;التشبيه التمثيلي|"Pazunu kardeşinle güçlendireceğiz" denip Mûsâ'nın kardeşiyle desteklenmesi kastedilmiştir; pazuyu sağlamlaştırmak kuvvetlenmenin sebebidir, sebep söylenip sonuç kastedilmiştir. Bazıları bunu temsîlî istiâre ya da kinaye sayar.
+28|45|15-17|الجناس|2|التكرار|"Lâkinnâ" (لكنا) ile "kunnâ" (كنا) kelimeleri yazılışta birbirine çok yakındır, harekeleriyle ayrılır (cinâs-ı tahrîf).
+28|58|0-3|المجاز المرسل|2|الإيجاز|"Nice kasabayı helâk ettik" denip kasabanın halkı kastedilmiştir; yer söylenip orada oturanlar kastedilmiştir (mahalliyye alâkası).
+28|73|2-10|المقابلة|2|الطباق|Gece ve gündüz zikredilmiş, ardından aynı sırayla "dinlenesiniz" ve "O'nun lütfundan arayasınız" denmiştir; birinci kısımdaki iki zıt, ikinci kısımdaki iki zıtla karşılaştırılmıştır.
+28|77|6-10|التتميم|3|الإطناب|"Dünyadan nasibini unutma" sözü, ahiret yurdunu aramayı emreden cümleyi tamamlar; dünyayı ahiret için değerlendirmeyenin ahirette payı olmayacağını gösterir.
+28|85|5-7|التنكير|2|التعريف|"Dönülecek yer" (معاد) nekre gelmiştir; bu dönüşün büyüklüğünü ve Peygamber'e mahsus şanını gösterir.
