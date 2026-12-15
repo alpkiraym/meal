@@ -467,3 +467,9 @@
 38|12|6-7|الاستعارة التصريحية|2|الاستعارة المكنية|Firavun'un sağlam ve köklü saltanatı, kazıklarla yere iyice çakılmış çadıra benzetilmiş ve ona "kazıklar sahibi" denmiştir; Cedvel mekniyye görüşünü de anar.
 38|18|5-6|الطباق|1||"Akşam" (العشي) ile "kuşluk vakti" (الإشراق) karşı karşıya getirilmiştir; dağların Dâvûd'la birlikte günün iki ucunda tesbih ettiği anlatılır.
 38|45|5-7|الكناية|2|المجاز المرسل|"Eller ve gözler sahibi" sözü, salih amellerde güçlü ve dinde derin kavrayışlı olmaktan kinayedir; amel elle, kavrayış basiretle olur.
+39|19|5-9|المجاز المرسل|2|الاستعارة المكنية;التشبيه التمثيلي|Sebep zikredilip sonuç kastedilmiştir: kastedilen, Peygamber'in onları imana getirmesidir; bunun sonucu olan ateşten kurtarmak söylenmiştir. Cedvel bunu temsîlî istiâre olarak da açıklar.
+39|24|0-4|الكناية|2|الاستعارة التصريحية;التشبيه التمثيلي|Yüz kimseyi korumaya yaramaz; azaba karşı yüzüyle korunmaya çalışmak, o kimsenin hiçbir korunağı olmadığından kinayedir. Derviş temsîlî mecâz ihtimalini de anar.
+39|28|2-4|الاستعارة التصريحية|2|الكناية|"Eğrilik" (عوج), Kur'an'da bulunmayan şüphe ve karışıklık için istiâre edilmiştir; Kur'an'da hiçbir çelişki ve tutarsızlık yoktur.
+39|39|3-5|الاستعارة التصريحية|2|المجاز المرسل|Kişinin içinde bulunduğu hâl, sıkıca yerleştiği bir mekâna benzetilmiş ve "durumunuz" yerine "yerinizde" (مكانتكم) denmiştir.
+39|53|9-11|الالتفات|1||"Ey kullarım" diye birinci şahısla başlayan söz, "benim rahmetimden" denmeyip "Allah'ın rahmetinden" diye üçüncü şahsa geçer; rahmetin Allah ismine ait olduğunu vurgular.
+39|56|0-2|التنكير|2|التعريف|"Bir nefis" (نفس) nekre gelmiştir; kâfirlerden bazı nefisleri ya da çokluğu ifade eder.
