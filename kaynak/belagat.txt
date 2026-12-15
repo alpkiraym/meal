@@ -515,3 +515,9 @@
 48|3|2-3|المجاز العقلي|2||"Aziz (güçlü, şerefli) bir zafer" denerek güç ve şeref zafere nispet edilmiştir; oysa aziz olan, zafere erişendir.
 48|16|0-3|التكرار|2|الإطناب|Savaştan geri kalanlar (المخلفين) önceki âyetlerden sonra burada da aynı adla anılmıştır; tekrar onları kınamayı pekiştirir.
 48|29|31-34|التشبيه التمثيلي|1|التشبيه المرسل|Müminlerin azdan çoğalıp güçlenmesi; filizini çıkaran, sonra onu destekleyip kalınlaşan ve gövdesi üzerine dikilen ekin hâline benzetilmiştir.
+49|2|0-3|التكرار|2|الإطناب|"Ey iman edenler" nidası birinci âyetten hemen sonra tekrar edilmiştir; tekrar, muhataplara içten bir ilgiyi gösterir ve dikkatlerini çeker.
+49|4|3-5|الكناية|2|المجاز المرسل|"Odaların arkasından" sözü, Peygamber'in hanımlarıyla bulunduğu özel hayatından edepli bir kinayedir.
+49|6|6-6|التنكير|2|التعريف|"Bir fâsık" (فاسق) şart cümlesinde nekre gelmiştir; hüküm belli bir kişiyle sınırlı kalmaz, haber getiren her fâsığı kapsar.
+49|7|1-4|التقديم|2|القصر|Haber (فيكم) öne alınarak "aranızda Allah'ın Resûlü vardır" denmiştir; Peygamber'in aralarında oluşunu vurgular ve onun görüşünü öne geçirmeyenleri uyarır.
+49|10|0-2|التشبيه البليغ|2|القصر|Müminler, iman bağıyla birbirlerine bağlı oldukları için kardeşlere benzetilmiştir; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
+49|12|18-24|الاستعارة التصريحية|2|التشبيه التمثيلي|Gıybet, ölmüş kardeşinin etini yemeye benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar ve tiksindirici bir tablo ile gıybetten nefret ettirir.
