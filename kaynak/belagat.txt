@@ -506,3 +506,8 @@
 45|29|0-4|الاستعارة المكنية|2|المجاز العقلي|Amel defteri, hakkı söyleyen bir şahide benzetilmiş, şahit zikredilmeyip ona ait "konuşmak" (ينطق) fiili bırakılmıştır.
 45|35|9-12|الالتفات|1||"Siz Allah'ın âyetlerini alaya aldınız" diye ikinci şahısla hitap edilirken "Artık bugün oradan çıkarılmazlar" diye üçüncü şahsa geçilmiştir; onları hitaba layık görmeyip küçümser.
 46|15|10-10|المجاز المرسل|2|الكناية|"Sütten kesilme" (فصال) kelimesiyle, ona varan bütün emzirme süresi kastedilmiştir; süre, sonundaki sütten kesilme ile anılmıştır (mücâvere alakası).
+47|4|4-5|المجاز المرسل|2|الكناية|"Boyunları vurmak" ile öldürmek kastedilmiştir; öldürme çoğunlukla boyna vurmakla olduğu için parça anılıp bütün kastedilmiştir.
+47|4|16-19|الاستعارة التصريحية|2|الاستعارة المكنية;المجاز العقلي|Savaşta kullanılan silah ve teçhizat "yükler" (أوزار) diye anılmış, savaşın bitmesi de savaşın yüklerini indirmesi diye anlatılmıştır.
+47|22|0-3|الالتفات|1||Münafıklardan üçüncü şahısla söz edilirken "Yüz çevirirseniz..." diye onlara doğrudan hitap edilmiştir; azarı daha sert kılar.
+47|24|5-5|التنكير|2|التعريف|"Kalpler" (قلوب) nekre gelmiştir; ya o kalplerin katılığını ve bilgisizliğini büyütmek ya da belli bir grubun, münafıkların kalplerini kastetmek içindir.
+47|29|3-5|الاستعارة التصريحية|2|التشبيه البليغ|Kalplerdeki nifak ve kin, bedeni bozan hastalığa benzetilmiş ve ona "hastalık" (مرض) denmiştir.
