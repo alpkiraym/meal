@@ -262,3 +262,11 @@
 10|67|7-8|المجاز العقلي|2|الاستعارة المكنية|Görmek gündüze isnat edilmiştir; oysa gündüzde gören insanlardır. Fiil zamanına isnat edildiği için mecâz-ı aklîdir.
 10|71|11-13|المجاز العقلي|2|المجاز المرسل|Ağır gelmek Nûh'un "durduğu yer"e isnat edilmiştir; kastedilen onun kendisi ve davetidir. Yer, orada bulunanı gerektirdiği için ona isnat edilmiştir.
 10|103|5-9|التشبيه التمثيلي|1|التشبيه المرسل|Müminlerin kurtarılması, önceki ümmetlerin müminlerinin kurtarılmasına benzetilmiştir; "işte böyle" edatıyla bütün bir olay bir olaya benzetilmiştir.
+11|9|1-4|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Rahmet tadılan bir yiyeceğe benzetilmiş, yiyecek zikredilmeyip ona ait "tattırmak" fiiliyle işaret edilmiştir; nimetin azlığına ve çabuk geçişine de dikkat çeker.
+11|10|2-4|الطباق|1||"Nimet ve bolluk" (نعماء) ile "darlık ve sıkıntı" (ضراء) zıt anlamlı iki kelime bir araya getirilmiştir.
+11|24|0-5|التشبيه التمثيلي|1|التشبيه المرسل|Kâfirler topluluğu kör ve sağıra, müminler topluluğu gören ve işitene benzetilmiştir; iki grubun bütün hâli iki grubun hâline benzetildiği için temsîlîdir.
+11|28|14-15|المجاز العقلي|2|الاستعارة التبعية|Körlük delile isnat edilmiştir; oysa kör olan, delili görmeyen kimselerdir. Delilin onlara gizli kalması, delil kör olmuş gibi anlatılmıştır.
+11|44|1-6|الطباق|1||"Ey yer" ile "ey gök" karşı karşıya getirilmiştir; yer ile gök zıt iki kavramdır.
+11|44|3-7|الجناس|2|التكرار|"İbleî" (yut) ile "aklıî" (dur) kelimeleri birbirine yakın ses taşır; aralarında yalnızca bazı harflerde fark vardır (cinâs-ı nâkıs).
+11|85|2-4|التكرار|2|الإطناب|Önceki âyette ölçü ve tartıyı eksik yapmak yasaklanmış, burada aynı konu "tam yapın" emriyle yeniden söylenmiştir; tekrar, bu kötü âdetin ne kadar yerleştiğini ve emrin önemini gösterir.
+11|112|0-0|الإيجاز|3|الإطناب|"Dosdoğru ol" tek kelimesi, inanç, ibadet, ahlâk ve muamelenin tamamında doğruluğu içine alır; az sözle çok anlam ifade edilmiştir.
