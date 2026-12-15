@@ -473,3 +473,8 @@
 39|39|3-5|الاستعارة التصريحية|2|المجاز المرسل|Kişinin içinde bulunduğu hâl, sıkıca yerleştiği bir mekâna benzetilmiş ve "durumunuz" yerine "yerinizde" (مكانتكم) denmiştir.
 39|53|9-11|الالتفات|1||"Ey kullarım" diye birinci şahısla başlayan söz, "benim rahmetimden" denmeyip "Allah'ın rahmetinden" diye üçüncü şahsa geçer; rahmetin Allah ismine ait olduğunu vurgular.
 39|56|0-2|التنكير|2|التعريف|"Bir nefis" (نفس) nekre gelmiştir; kâfirlerden bazı nefisleri ya da çokluğu ifade eder.
+40|11|2-3|المجاز المرسل|2|الطباق|Yaratılmadan önceki yokluk hâline de "ölüm" denmiş, böylece "iki kez öldürdün" buyrulmuştur; yokluk, önceki hâle itibarla ölüm diye adlandırılmıştır.
+40|13|8-8|المجاز المرسل|2|الاستعارة التصريحية|Gökten indirilen yağmura "rızık" denmiştir; yağmur rızkın sebebi olduğu için sebep yerine sonuç anılmıştır (sebebiyye alakası).
+40|18|3-7|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Kalplerin gırtlaklara dayanması, o günün dehşetinden insanların düştüğü son derece sıkıntılı hâli tasvir eder; Derviş bunu temsîl, Cedvel kinaye sayar.
+40|41|0-1|التكرار|2|الإطناب|Mü'min adam sözlerinde "Ey kavmim" nidasını tekrar tekrar kullanmıştır; tekrar, kavmini gafletten uyandırma isteğini ve uyarının ciddiyetini gösterir.
+40|61|7-8|المجاز العقلي|2|الاستعارة المكنية|"Gören" sıfatı gündüze isnat edilmiştir; oysa gören, gündüzde bulunan insanlardır; gündüz görmenin zamanı olduğu için ona nispet edilmiştir.
