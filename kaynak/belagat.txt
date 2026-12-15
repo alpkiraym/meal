@@ -330,3 +330,9 @@
 18|77|13-16|الاستعارة المكنية|2|المجاز العقلي|Duvar, irade sahibi bir varlığa benzetilmiş ve ona ait "istemek" fiili verilmiştir; "yıkılmak istiyordu" ile yıkılmak üzere olduğu anlatılır.
 18|79|7-9|التقديم|2|الإيجاز|Hızır gemiyi kusurlu yapmak istediğini, sebebi olan "her gemiyi gasp eden kral"dan önce söylemiştir; maksadın önemini öne çıkarmak için sonuç sebepten önce getirilmiştir.
 18|104|7-9|الجناس|2|التكرار|"Sanırlar" (يحسبون) ile "iyi yaparlar" (يحسنون) yazılışta yalnızca noktalarla ayrılır; buna cinâs-ı tashîf denir.
+19|4|6-8|الاستعارة المكنية|2|الاستعارة التبعية;الاستعارة التصريحية|Saçtaki beyazlığın yayılması, hızla yayılıp durdurulamayan ateşe benzetilmiş; ateş söylenmeyip ona ait "tutuşmak" fiiliyle işaret edilmiştir.
+19|23|2-4|التعريف|2|التنكير|"Hurma ağacı" lâmlı (belirli) gelmiştir; bilinen belli bir hurma ağacına ya da Meryem'in o hâline en uygun ağaç türüne işaret eder.
+19|38|8-10|المجاز المرسل|2|الاستعارة التصريحية|"Apaçık bir sapıklık içindeler" denip sapıklığın götürdüğü yer (cehennem) kastedilmiştir; hâl söylenip o hâlin bulunduğu yer kastedilmiştir (hâliyye alâkası).
+19|50|6-8|المجاز المرسل|2|الكناية|"Yüce bir doğruluk dili" denip onlar hakkında söylenen güzel söz ve iyi ün kastedilmiştir; dil sözün aleti olduğu için alet söylenip ondan doğan şey kastedilmiştir.
+19|78|0-1|الاستعارة المكنية|2|الاستعارة التصريحية|Gayb, tırmanılması imkânsız yüce bir dağa benzetilmiş; dağ söylenmeyip ona ait "tepesine çıkıp bakmak" (اطّلع) fiiliyle işaret edilmiştir. Gaybı bildiğini iddia edenle alay edilir.
+19|89|0-3|الالتفات|1||Önceki âyette "Rahmân çocuk edindi dediler" diye üçüncü şahısla söz edilirken "andolsun, çok çirkin bir şey ortaya attınız" diye doğrudan onlara hitap edilmiştir.
