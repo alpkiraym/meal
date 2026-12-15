@@ -422,3 +422,9 @@
 31|20|15-16|الطباق|1||"Açık" (ظاهرة) ile "gizli" (باطنة) zıt anlamlı iki kelime bir araya getirilmiştir; görünen nimetler ile anlamak için delil gereken nimetler birlikte anılır.
 31|22|7-10|الاستعارة التصريحية|2|التشبيه التمثيلي|Allah'a teslim olan mümin, uçurumda en sağlam ipe tutunan kimseye benzetilmiş, iman "en sağlam kulp" diye anılmıştır. Derviş ve Cedvel bunu temsîl kabul eder.
 31|24|2-6|الاستعارة المكنية|2|المجاز المرسل|Azap, kaçılamayan ağır bir şeye benzetilmiş, ona ait "mecbur bırakmak" ve "kalın, ağır" vasıfları zikredilmiştir.
+33|6|5-6|التشبيه البليغ|2|الاستعارة التصريحية|Peygamber'in hanımları, saygı gösterilmesi ve evlenilmesinin haram olması bakımından müminlerin annelerine benzetilmiştir; edat söylenmediği için teşbîh-i belîğdir.
+33|7|15-16|الاستعارة المكنية|2|التشبيه البليغ|Söz (misak), elle tutulur kalın bir şeye benzetilmiş ve ona ait "kalın" (غليظ) vasfı verilmiştir; ahdin ağırlığını ve önemini gösterir.
+33|19|18-20|الاستعارة المكنية|2|الاستعارة التصريحية|Diller kılıca benzetilmiş, kılıç söylenmeyip ona ait "keskin" vasfı ve "vurup yaralamak" (سلق) fiili zikredilmiştir; ağır sözle saldırmayı anlatır.
+33|49|4-6|المجاز المرسل|2|الكناية|"Nikâh" kelimesiyle evlilik akdi kastedilmiştir; akid birleşmenin sebebi olduğu için sebep-müsebbeb ilgisiyle böyle anılmıştır.
+33|49|9-12|الكناية|2|المجاز المرسل|"Onlara dokunmadan önce" sözü cinsel birleşmeden kinayedir; Kur'an bu tür konuları edepli bir dille anlatır.
+33|50|34-38|الالتفات|1||Âyette Peygamber'e "sen" diye hitap edilirken "Peygamber onunla evlenmek isterse" diye üçüncü şahsa geçilmiştir; bu imtiyazın ona mahsus bir ikram olduğunu gösterir.
