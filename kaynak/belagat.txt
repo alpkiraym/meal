@@ -597,3 +597,6 @@
 73|7|4-5|الاستعارة التصريحية|2|التشبيه البليغ|Gündüzün geçim için koşturup dağınık işlerle uğraşmak, suda yüzmeye (سبح) benzetilmiştir.
 73|9|1-2|الطباق|1||"Doğu" (المشرق) ile "batı" (المغرب) karşı karşıya getirilmiştir.
 73|17|4-7|المجاز العقلي|2|الكناية|Çocukların saçını ağartma fiili güne isnat edilmiştir; o günün dehşetinin ne kadar büyük olduğunu anlatır.
+74|4|0-1|الكناية|2|المجاز المرسل|"Elbiseni temizle" sözü, nefsi kötü huylardan ve çirkin işlerden arındırmaktan kinayedir; Derviş ve Cedvel bunu böyle açıklar.
+74|5|0-1|المجاز المرسل|2|الكناية|"Rücz" aslında azap demektir; burada azaba götüren puta tapma ve günah kastedilmiş, sebep yerine sonucu anılmıştır.
+74|50|0-2|التشبيه المرسل|1|التشبيه التمثيلي|Kur'an'dan yüz çevirenler, aslandan kaçan ürkmüş yaban eşeklerine benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir ve onların akılsızlığını gösterir.
