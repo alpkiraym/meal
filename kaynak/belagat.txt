@@ -618,3 +618,4 @@
 81|18|0-2|الاستعارة المكنية|2|الاستعارة التصريحية|Sabah, nefes alan bir canlıya benzetilmiş ve ona "nefes aldı" (تنفس) fiili nispet edilmiştir; Cedvel ise sabah melteminin nefese benzetildiği tasrîhî istiâre görüşünü anar.
 84|2|0-1|الاستعارة المكنية|2|المجاز المرسل|Gök, emre kulak verip hemen boyun eğen bir kimseye benzetilmiş ve ona "kulak verdi" (أذنت) fiili nispet edilmiştir.
 84|4|0-2|الاستعارة المكنية|2|التشبيه التمثيلي|Yer, karnındakini atıp boşalan gebe kadına benzetilmiş ve ona "içindekini attı" fiili nispet edilmiştir.
+85|19|3-4|المجاز المرسل|2|الاستعارة التصريحية|"Yalanlama içindedirler" denmiş, yalanlama, içine girilen bir yer gibi gösterilmiştir; onların yalanlamaya tamamen gömüldüklerini anlatır.
