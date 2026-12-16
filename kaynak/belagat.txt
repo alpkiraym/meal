@@ -592,3 +592,4 @@
 71|7|9-10|الكناية|2|المجاز المرسل|"Elbiselerine büründüler" sözü, Nûh'u ne görmek ne de duymak istemeyip davetinden tamamen yüz çevirmelerinden kinayedir.
 71|11|1-1|المجاز المرسل|2|الاستعارة التصريحية|"Gök" (السماء) denmiş, ondan inen yağmur kastedilmiştir; yağmur gökten indiği için yer anılıp oradan gelen şey kastedilmiştir.
 71|27|8-9|المجاز المرسل|2||Henüz doğmamış çocuklar "günahkâr ve nankör" diye nitelenmiştir; doğduklarında değil, ileride varacakları hâle itibarla böyle anılmışlardır.
+72|8|1-2|المجاز المرسل|2|الاستعارة التصريحية|"Göğe dokunduk" (لمسنا السماء) sözüyle göğe ulaşmaya, haber çalmak için oraya erişmeye çalışmak kastedilmiştir; dokunma, ulaşma anlamında kullanılmıştır.
