@@ -593,3 +593,7 @@
 71|11|1-1|المجاز المرسل|2|الاستعارة التصريحية|"Gök" (السماء) denmiş, ondan inen yağmur kastedilmiştir; yağmur gökten indiği için yer anılıp oradan gelen şey kastedilmiştir.
 71|27|8-9|المجاز المرسل|2||Henüz doğmamış çocuklar "günahkâr ve nankör" diye nitelenmiştir; doğduklarında değil, ileride varacakları hâle itibarla böyle anılmışlardır.
 72|8|1-2|المجاز المرسل|2|الاستعارة التصريحية|"Göğe dokunduk" (لمسنا السماء) sözüyle göğe ulaşmaya, haber çalmak için oraya erişmeye çalışmak kastedilmiştir; dokunma, ulaşma anlamında kullanılmıştır.
+73|2|0-0|المجاز المرسل|2|الكناية|"Kalk" (قم) denmiş, namaz kılmak kastedilmiştir; kıyam namazın bir parçası olduğu için parça anılıp bütün kastedilmiştir.
+73|7|4-5|الاستعارة التصريحية|2|التشبيه البليغ|Gündüzün geçim için koşturup dağınık işlerle uğraşmak, suda yüzmeye (سبح) benzetilmiştir.
+73|9|1-2|الطباق|1||"Doğu" (المشرق) ile "batı" (المغرب) karşı karşıya getirilmiştir.
+73|17|4-7|المجاز العقلي|2|الكناية|Çocukların saçını ağartma fiili güne isnat edilmiştir; o günün dehşetinin ne kadar büyük olduğunu anlatır.
