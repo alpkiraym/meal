@@ -636,3 +636,4 @@
 108|2|0-2|الالتفات|1||"Biz sana Kevser'i verdik" diye birinci şahısla başlayan söz, "Rabbin için namaz kıl" diye üçüncü şahsa geçer; ibadetin, terbiye eden Rab'be yapılması gerektiğini hatırlatır.
 109|5|0-4|التكرار|2|الإطناب|"Siz de benim kulluk ettiğime kulluk edecek değilsiniz" sözü tekrar edilmiştir; tekrar, inkârcıların ümidini kesin olarak keser ve reddi pekiştirir.
 110|1|1-4|الاستعارة المكنية|2|الاستعارة التبعية|Takdir edilmiş zafer ve fetih, vakti gelince yürüyüp gelen canlı bir varlığa benzetilmiş ve onlara "geldi" (جاء) fiili nispet edilmiştir.
+112|4|2-3|التقديم|2|القصر|"Ona" (له) öne alınmıştır; Allah'ın hiçbir dengi ve benzeri olmadığını en güçlü biçimde vurgular.
