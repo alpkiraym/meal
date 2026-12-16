@@ -630,3 +630,5 @@
 99|2|0-2|المجاز العقلي|2|الاستعارة المكنية|Ağırlıklarını dışarı çıkarma fiili yere isnat edilmiştir; asıl çıkaran Allah'tır, yer ise sadece bunun olduğu mekândır.
 100|2|0-1|الاستعارة التصريحية|2|الكناية|Savaş, çakmak taşından çıkan kıvılcımla tutuşan ateşe benzetilmiş, savaş zikredilmeyip "kıvılcım çakanlar" (الموريات) denmiştir.
 100|11|1-2|الجناس|2|التكرار|"Rabbleri" (ربهم) ile "onlarla" (بهم) arasında, yalnızca baştaki harfle ayrılan bir ses benzerliği (cinâs) vardır.
+101|4|3-4|التشبيه المرسل|1|التشبيه البليغ|O gün insanlar, kalabalık, dağınıklık ve şaşkınlıkta yayılmış pervanelere benzetilmiştir; edat (كَ) var, benzetme yönü söylenmemiştir (mürsel mücmel).
+101|7|1-3|المجاز المرسل|2|المجاز العقلي|"Hoşnut olunan hayat" (عيشة راضية) denmiş; hoşnutluk hayata nispet edilmiştir, aslında hoşnut olan o hayatı yaşayan kişidir.
