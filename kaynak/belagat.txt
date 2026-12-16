@@ -600,3 +600,4 @@
 74|4|0-1|الكناية|2|المجاز المرسل|"Elbiseni temizle" sözü, nefsi kötü huylardan ve çirkin işlerden arındırmaktan kinayedir; Derviş ve Cedvel bunu böyle açıklar.
 74|5|0-1|المجاز المرسل|2|الكناية|"Rücz" aslında azap demektir; burada azaba götüren puta tapma ve günah kastedilmiş, sebep yerine sonucu anılmıştır.
 74|50|0-2|التشبيه المرسل|1|التشبيه التمثيلي|Kur'an'dan yüz çevirenler, aslandan kaçan ürkmüş yaban eşeklerine benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir ve onların akılsızlığını gösterir.
+75|29|0-2|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Ölüm anında dünyadan ayrılış sıkıntısı ile âhirete gidişin sıkıntısının birbirine eklenmesi, bacağın bacağa dolanmasına benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar.
