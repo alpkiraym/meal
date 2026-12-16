@@ -614,3 +614,5 @@
 79|12|1-4|المجاز العقلي|2|الاستعارة المكنية|Zarar ve hüsran "dönüşe" (كرة) isnat edilmiştir; aslında zarara uğrayan, o dönüşte bulunan kimselerdir.
 79|31|3-3|المجاز المرسل|2|الكناية|"Otlak" (مرعى) kelimesiyle hem insanların hem hayvanların yiyeceği her şey kastedilmiştir.
 79|42|3-4|الاستعارة التصريحية|2|الاستعارة المكنية|Kıyametin gelip gerçekleşmesi, geminin limana demir atmasına benzetilmiş ve "demir atması" (مرساها) kelimesi kullanılmıştır; bu kelime aslında ağır şeyler için söylenir.
+81|14|1-1|التنكير|2|التعريف|"Bir nefis" (نفس) nekre gelmiştir; şart bağlamında nekre umum ifade eder: her nefis ne hazırladığını bilecektir.
+81|18|0-2|الاستعارة المكنية|2|الاستعارة التصريحية|Sabah, nefes alan bir canlıya benzetilmiş ve ona "nefes aldı" (تنفس) fiili nispet edilmiştir; Cedvel ise sabah melteminin nefese benzetildiği tasrîhî istiâre görüşünü anar.
