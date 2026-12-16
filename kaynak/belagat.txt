@@ -633,3 +633,4 @@
 101|4|3-4|التشبيه المرسل|1|التشبيه البليغ|O gün insanlar, kalabalık, dağınıklık ve şaşkınlıkta yayılmış pervanelere benzetilmiştir; edat (كَ) var, benzetme yönü söylenmemiştir (mürsel mücmel).
 101|7|1-3|المجاز المرسل|2|المجاز العقلي|"Hoşnut olunan hayat" (عيشة راضية) denmiş; hoşnutluk hayata nispet edilmiştir, aslında hoşnut olan o hayatı yaşayan kişidir.
 102|4|0-3|التكرار|2|الإطناب|"Hayır, yakında bileceksiniz" sözü "sonra" (ثم) ile tekrar edilmiştir; ikinci uyarı birincisinden daha şiddetlidir.
+108|2|0-2|الالتفات|1||"Biz sana Kevser'i verdik" diye birinci şahısla başlayan söz, "Rabbin için namaz kıl" diye üçüncü şahsa geçer; ibadetin, terbiye eden Rab'be yapılması gerektiğini hatırlatır.
