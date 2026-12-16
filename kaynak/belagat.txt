@@ -575,3 +575,6 @@
 65|8|1-3|المجاز المرسل|2|المجاز العقلي|"Rabbinin emrinden başını çeviren nice kasaba" denmiş, kasabanın halkı kastedilmiştir; yer anılıp orada oturanlar kastedilmiştir (mahalliyye alakası).
 65|11|11-14|الاستعارة التصريحية|2|الطباق|Küfür karanlıklara, iman nura benzetilmiş, benzetilenler zikredilmeyip "karanlıklar" ve "nur" kelimeleri kullanılmıştır.
 66|8|7-8|المجاز العقلي|2|الاستعارة المكنية|"Samimi, öğüt veren tövbe" (توبة نصوحا) denerek samimiyet tövbeye isnat edilmiştir; aslında samimi olan, tövbe eden kişidir.
+67|5|4-4|الاستعارة التصريحية|2|التشبيه البليغ|Yıldızlar, gökyüzünü aydınlatıp süsledikleri için "kandiller" (مصابيح) diye anılmış, benzetilen yıldızlar zikredilmemiştir.
+67|22|0-5|الاستعارة التصريحية|2|التشبيه التمثيلي|Kâfir, yüzüstü sürünerek yolunu göremeyen kimseye; mümin dosdoğru yolda dimdik yürüyen kimseye benzetilmiştir. Derviş ve Cedvel bunu temsîl sayar.
+67|29|5-6|التقديم|2|القصر|"Ona tevekkül ettik" sözünde mecrur (عليه) öne alınmıştır; tevekkülün yalnız Allah'a olduğunu bildirir. "Ona iman ettik" sözünde ise öne alınmamıştır.
