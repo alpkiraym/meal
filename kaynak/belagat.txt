@@ -589,3 +589,6 @@
 69|31|0-2|التقديم|2|القصر|"Cehennem" (الجحيم) mefûl olduğu hâlde fiilden önce gelmiştir: "Sonra onu ancak cehenneme sokun." Yanmanın yalnız cehennemde olacağını bildirir.
 70|8|3-3|التشبيه المرسل|1|التشبيه البليغ|Gök, renk değiştirmesi bakımından erimiş madene (ya da zeytinyağı tortusuna) benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
 70|34|0-4|التكرار|2|الإطناب|Müminlerin vasıfları namazla başlayıp yine namazla bitmiştir; tekrar, namazın önemini ve diğer ibadetlerden üstünlüğünü vurgular.
+71|7|9-10|الكناية|2|المجاز المرسل|"Elbiselerine büründüler" sözü, Nûh'u ne görmek ne de duymak istemeyip davetinden tamamen yüz çevirmelerinden kinayedir.
+71|11|1-1|المجاز المرسل|2|الاستعارة التصريحية|"Gök" (السماء) denmiş, ondan inen yağmur kastedilmiştir; yağmur gökten indiği için yer anılıp oradan gelen şey kastedilmiştir.
+71|27|8-9|المجاز المرسل|2||Henüz doğmamış çocuklar "günahkâr ve nankör" diye nitelenmiştir; doğduklarında değil, ileride varacakları hâle itibarla böyle anılmışlardır.
