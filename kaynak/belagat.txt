@@ -623,3 +623,4 @@
 88|7|3-5|التتميم|3|الإطناب|"Ne besler" dendikten sonra "ne de açlığı giderir" eklenmiştir; bu ek, o yiyeceğin hiçbir faydası olmadığını tamamlar.
 88|25|0-2|التقديم|2|القصر|"Bize" (إلينا) öne alınmıştır; dönüşlerinin yalnız Allah'a olduğunu bildirir ve tehdidi güçlendirir.
 90|10|1-1|الاستعارة التصريحية|2|التشبيه البليغ|Hayır ve şer yolları, yüksek ve belirgin iki yola benzetilmiş, benzetilenler zikredilmeyip "iki yüksek yol" (النجدين) denmiştir.
+93|2|0-2|المجاز العقلي|2|الاستعارة المكنية|Sükûnet geceye isnat edilmiştir: "sükûna erdiği zaman gece". Aslında sükûna eren, gecenin içindeki insanlardır.
