@@ -583,3 +583,7 @@
 68|19|2-2|التنكير|2|التعريف|"Bir dolaşan" (طائف) nekre gelmiştir; bahçeye gelen afeti belirsiz bırakarak dehşetini büyütür.
 68|43|0-1|المجاز العقلي|2|الكناية|Huşû gözlere isnat edilmiştir; aslında huşû kalptedir, gözlerde belirdiği için onlara nispet edilmiştir.
 68|49|8-9|المجاز المرسل|2||"Kınanmış" (مذموم) kelimesiyle kınanmayı gerektiren hâl de anlatılır; sebep ile sonuç arasındaki ilişkiye dayanır.
+69|7|6-6|المجاز المرسل|2|الاستعارة التبعية|"Husûm" (حسوما) aslında hastalığı dağlamak için ardı ardına yapılan kızgın demir basmadır; burada sadece kesintisiz art arda gelme anlamında kullanılmıştır.
+69|7|11-14|التشبيه المرسل|1|التشبيه البليغ|Yere serilen Âd kavmi, uzun boyları yüzünden içi boş hurma kütüklerine benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
+69|11|2-3|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|Suyun sınırını aşıp yükselmesi, haddini aşan zorbanın azgınlığına benzetilmiş ve "azdı" (طغى) fiili kullanılmıştır; Derviş bunu temsîl sayar.
+69|31|0-2|التقديم|2|القصر|"Cehennem" (الجحيم) mefûl olduğu hâlde fiilden önce gelmiştir: "Sonra onu ancak cehenneme sokun." Yanmanın yalnız cehennemde olacağını bildirir.
