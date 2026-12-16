@@ -616,3 +616,5 @@
 79|42|3-4|الاستعارة التصريحية|2|الاستعارة المكنية|Kıyametin gelip gerçekleşmesi, geminin limana demir atmasına benzetilmiş ve "demir atması" (مرساها) kelimesi kullanılmıştır; bu kelime aslında ağır şeyler için söylenir.
 81|14|1-1|التنكير|2|التعريف|"Bir nefis" (نفس) nekre gelmiştir; şart bağlamında nekre umum ifade eder: her nefis ne hazırladığını bilecektir.
 81|18|0-2|الاستعارة المكنية|2|الاستعارة التصريحية|Sabah, nefes alan bir canlıya benzetilmiş ve ona "nefes aldı" (تنفس) fiili nispet edilmiştir; Cedvel ise sabah melteminin nefese benzetildiği tasrîhî istiâre görüşünü anar.
+84|2|0-1|الاستعارة المكنية|2|المجاز المرسل|Gök, emre kulak verip hemen boyun eğen bir kimseye benzetilmiş ve ona "kulak verdi" (أذنت) fiili nispet edilmiştir.
+84|4|0-2|الاستعارة المكنية|2|التشبيه التمثيلي|Yer, karnındakini atıp boşalan gebe kadına benzetilmiş ve ona "içindekini attı" fiili nispet edilmiştir.
