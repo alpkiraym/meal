@@ -625,3 +625,5 @@
 90|10|1-1|الاستعارة التصريحية|2|التشبيه البليغ|Hayır ve şer yolları, yüksek ve belirgin iki yola benzetilmiş, benzetilenler zikredilmeyip "iki yüksek yol" (النجدين) denmiştir.
 93|2|0-2|المجاز العقلي|2|الاستعارة المكنية|Sükûnet geceye isnat edilmiştir: "sükûna erdiği zaman gece". Aslında sükûna eren, gecenin içindeki insanlardır.
 95|7|0-3|الالتفات|1||İnsandan üçüncü şahısla söz edilirken "Bundan sonra sana dini yalanlatan nedir?" diye doğrudan hitaba geçilmiştir; kınamayı şiddetlendirir.
+96|16|0-2|المجاز العقلي|2|المجاز المرسل|Yalancılık ve günahkârlık alın perçemine (ناصية) isnat edilmiştir; aslında yalancı ve günahkâr olan kişinin kendisidir.
+96|17|0-1|المجاز المرسل|2|المجاز العقلي|"Meclisini çağırsın" (فليدع ناديه) denmiş, meclisteki adamları kastedilmiştir; yer anılıp orada toplananlar kastedilmiştir.
