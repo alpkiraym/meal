@@ -587,3 +587,5 @@
 69|7|11-14|التشبيه المرسل|1|التشبيه البليغ|Yere serilen Âd kavmi, uzun boyları yüzünden içi boş hurma kütüklerine benzetilmiştir; edat (كأن) zikredildiği için mürsel teşbihtir.
 69|11|2-3|الاستعارة التصريحية|2|التشبيه التمثيلي;الاستعارة المكنية|Suyun sınırını aşıp yükselmesi, haddini aşan zorbanın azgınlığına benzetilmiş ve "azdı" (طغى) fiili kullanılmıştır; Derviş bunu temsîl sayar.
 69|31|0-2|التقديم|2|القصر|"Cehennem" (الجحيم) mefûl olduğu hâlde fiilden önce gelmiştir: "Sonra onu ancak cehenneme sokun." Yanmanın yalnız cehennemde olacağını bildirir.
+70|8|3-3|التشبيه المرسل|1|التشبيه البليغ|Gök, renk değiştirmesi bakımından erimiş madene (ya da zeytinyağı tortusuna) benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
+70|34|0-4|التكرار|2|الإطناب|Müminlerin vasıfları namazla başlayıp yine namazla bitmiştir; tekrar, namazın önemini ve diğer ibadetlerden üstünlüğünü vurgular.
