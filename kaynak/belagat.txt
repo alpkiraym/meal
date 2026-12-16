@@ -603,3 +603,8 @@
 75|29|0-2|الاستعارة التصريحية|2|التشبيه التمثيلي;الكناية|Ölüm anında dünyadan ayrılış sıkıntısı ile âhirete gidişin sıkıntısının birbirine eklenmesi, bacağın bacağa dolanmasına benzetilmiştir; Derviş ve Cedvel bunu temsîl sayar.
 76|10|4-6|المجاز العقلي|2|الاستعارة المكنية|Gün "asık suratlı ve çetin" (عبوسا قمطريرا) diye nitelenmiştir; aslında yüzleri asılan, o günde bulunan insanlardır. Cedvel bunu benzetme yoluyla da açıklar.
 76|27|6-7|الاستعارة التصريحية|2|الكناية|Kıyamet gününün şiddeti ve dehşeti, taşınması zor ağır bir yüke benzetilmiş ve ona "ağır gün" (يوما ثقيلا) denmiştir.
+77|15|0-2|التكرار|2|الإطناب|"O gün vay hâline yalanlayanların!" sözü sûrede on kez tekrar edilmiştir; her yeni ibretten sonra tehdidi yeniler ve pekiştirir.
+77|26|0-1|التنكير|2|التعريف|"Diriler ve ölüler" (أحياء وأمواتا) nekre gelmiştir; sayılamayacak kadar çok olduklarını anlatır.
+77|32|3-3|التشبيه المرسل|1|التشبيه البليغ|Cehennemin attığı kıvılcımlar büyüklükte saraya (ya da kalın kütüklere) benzetilmiştir; edat (كَ) zikredildiği için mürsel teşbihtir.
+77|41|2-4|المجاز المرسل|2|الكناية|"Gölgeler ve pınarlar" denmiş, bunların bulunduğu cennet kastedilmiştir; içindeki şeyler anılıp yerin kendisi kastedilmiştir.
+77|48|3-3|المجاز المرسل|2|الكناية|"Rükû edin" denmiş, namazın tamamı kastedilmiştir; rükû namazın bir parçası olduğu için parça anılıp bütün kastedilmiştir.
