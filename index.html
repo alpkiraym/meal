@@ -91,6 +91,8 @@ h1{font-family:var(--serif);color:var(--green);font-size:1.55rem;margin:6px 0 2p
 .etk{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px}
 .etk span{font-size:.75rem;color:var(--muted);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
 .etk .sec{color:#6b4f17;background:var(--gold-soft);border-color:#e6d6ae}
+.etk .okb{width:34px;height:26px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--green);font-size:1.05rem;font-weight:700;line-height:1;cursor:pointer;padding:0}
+.etk .okb:disabled{opacity:.35;cursor:default}
 .ml{padding:12px 14px;margin-top:10px}
 .ml h3{margin:0 0 4px;font-size:.78rem;letter-spacing:.03em;text-transform:uppercase;color:var(--green);font-family:var(--sans)}
 .ml p{margin:0;font-size:1.02rem}
@@ -751,6 +753,30 @@ details.cel summary small{font-weight:400;color:var(--muted);font-size:.8rem}
     };
   }
 
+  /* Tek âyet ekranında: sağa-sola kaydırma ve ok tuşları ile önceki/sonraki âyet */
+  (function(){
+    function btn(id){ var b=document.getElementById(id); return (b && !b.disabled) ? b : null; }
+    var tx=0, ty=0, t0=0, ok=false;
+    document.addEventListener('touchstart', function(e){
+      if(e.touches.length!==1 || !document.getElementById('snr')){ ok=false; return; }
+      if(e.target.closest('select,input,textarea,.chips,a,button')){ ok=false; return; }
+      ok=true; tx=e.touches[0].clientX; ty=e.touches[0].clientY; t0=Date.now();
+    }, {passive:true});
+    document.addEventListener('touchend', function(e){
+      if(!ok) return; ok=false;
+      var t=e.changedTouches[0], dx=t.clientX-tx, dy=t.clientY-ty;
+      if(Math.abs(dx)<60 || Math.abs(dy)>Math.abs(dx)*0.6 || Date.now()-t0>700) return;
+      if(getSelection && String(getSelection()).length) return;
+      var b=btn(dx<0?'snr':'onc'); if(b) b.click();
+    }, {passive:true});
+    document.addEventListener('keydown', function(e){
+      if(e.altKey||e.ctrlKey||e.metaKey) return;
+      if(e.target.closest && e.target.closest('select,input,textarea')) return;
+      var b = e.key==='ArrowLeft' ? btn('onc') : e.key==='ArrowRight' ? btn('snr') : null;
+      if(b){ e.preventDefault(); b.click(); }
+    });
+  })();
+
   /* ---- Tek âyet ---- */
   function ayet(s,a){
     var x=S[s-1];
@@ -764,7 +790,7 @@ details.cel summary small{font-weight:400;color:var(--muted);font-size:.8rem}
       var i=a-1, h='';
       h+=kipHtml(o);
       if(a===1 && s!==1 && s!==9) h+='<p class="besm">'+BESMELE+'</p>';
-      h+='<div class="card arb"><div class="arm">'+arHtml(o,i)+' <span class="ayno">﴿'+arNo(a)+'﴾</span></div><div class="etk"><span>'+esc(x[0])+' · '+a+'</span>'+(o.s.indexOf(a)>=0?'<span class="sec">Secde âyeti</span>':'')+bld(s,a,o)+'</div></div>';
+      h+='<div class="card arb"><div class="arm">'+arHtml(o,i)+' <span class="ayno">﴿'+arNo(a)+'﴾</span></div><div class="etk"><button type="button" class="okb" id="onc2" aria-label="Önceki âyet"'+((a>1||s>1)?'':' disabled')+'>‹</button><span>'+esc(x[0])+' · '+a+'</span><button type="button" class="okb" id="snr2" aria-label="Sonraki âyet"'+((a<x[2]||s<114)?'':' disabled')+'>›</button>'+(o.s.indexOf(a)>=0?'<span class="sec">Secde âyeti</span>':'')+bld(s,a,o)+'</div></div>';
       MEAL.forEach(function(m){ if(secili.indexOf(m.k)<0) return; if(m.bel){ var bn=blNot(o,i); if(bn) h+='<div class="card ml mlb"><h3>Belâgat</h3>'+bn+'</div>'; return; } h+='<div class="card ml'+(m.ar?' mlc':'')+'"><h3>'+esc(m.ad)+'</h3><p'+(m.ar?' dir="rtl" lang="ar"':'')+'>'+(m.ar?celHtml(o[m.k][i]):esc(o[m.k][i]))+'</p></div>'; });
       h+='<div class="irab"><a href="https://tafsir.app/aljadwal/'+s+'/'+a+'" target="_blank" rel="noopener"><span><b>İ\'râb ↗</b><small>el-Cedvel</small></span></a><a href="https://tafsir.app/iraab-aldarweesh/'+s+'/'+a+'" target="_blank" rel="noopener"><span><b>İ\'râb ↗</b><small>Derviş</small></span></a></div>';
       var onc = a>1 || s>1, snr = a<x[2] || s<114;
@@ -772,6 +798,8 @@ details.cel summary small{font-weight:400;color:var(--muted);font-size:.8rem}
       var ic=document.getElementById('ic'); ic.innerHTML=h; ic.classList.toggle('kanl', !!o.k);
       document.getElementById('onc').onclick=function(){ if(a>1) git('#/'+s+'/'+(a-1), true); else if(s>1) git('#/'+(s-1)+'/'+S[s-2][2], true); scrollTo(0,0); };
       document.getElementById('snr').onclick=function(){ if(a<x[2]) git('#/'+s+'/'+(a+1), true); else if(s<114) git('#/'+(s+1)+'/1', true); scrollTo(0,0); };
+      document.getElementById('onc2').onclick=function(){ document.getElementById('onc').click(); };
+      document.getElementById('snr2').onclick=function(){ document.getElementById('snr').click(); };
     }).catch(function(){ document.getElementById('ic').innerHTML='<p class="bos">Metin yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.</p>'; });
   }
 
