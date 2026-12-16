@@ -628,3 +628,5 @@
 96|16|0-2|المجاز العقلي|2|المجاز المرسل|Yalancılık ve günahkârlık alın perçemine (ناصية) isnat edilmiştir; aslında yalancı ve günahkâr olan kişinin kendisidir.
 96|17|0-1|المجاز المرسل|2|المجاز العقلي|"Meclisini çağırsın" (فليدع ناديه) denmiş, meclisteki adamları kastedilmiştir; yer anılıp orada toplananlar kastedilmiştir.
 99|2|0-2|المجاز العقلي|2|الاستعارة المكنية|Ağırlıklarını dışarı çıkarma fiili yere isnat edilmiştir; asıl çıkaran Allah'tır, yer ise sadece bunun olduğu mekândır.
+100|2|0-1|الاستعارة التصريحية|2|الكناية|Savaş, çakmak taşından çıkan kıvılcımla tutuşan ateşe benzetilmiş, savaş zikredilmeyip "kıvılcım çakanlar" (الموريات) denmiştir.
+100|11|1-2|الجناس|2|التكرار|"Rabbleri" (ربهم) ile "onlarla" (بهم) arasında, yalnızca baştaki harfle ayrılan bir ses benzerliği (cinâs) vardır.
