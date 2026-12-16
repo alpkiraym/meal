@@ -610,3 +610,7 @@
 77|48|3-3|المجاز المرسل|2|الكناية|"Rükû edin" denmiş, namazın tamamı kastedilmiştir; rükû namazın bir parçası olduğu için parça anılıp bütün kastedilmiştir.
 78|10|0-2|التشبيه البليغ|2|الاستعارة التصريحية|Gece, örttüğü ve gizlediği için elbiseye benzetilmiştir; edat ve benzetme yönü söylenmediği için belîğ teşbihtir.
 78|20|2-3|التشبيه البليغ|2|الاستعارة التصريحية|Yürütülen dağlar seraba benzetilmiştir: sağlam bir şey gibi görünür ama hakikatte öyle değildir. Edat ve benzetme yönü söylenmemiştir.
+79|6|0-2|المجاز العقلي|2||Sarsılma fiili "sarsan" (الراجفة) olan ilk sûra isnat edilmiştir; aslında sarsılan yer ve dağlardır, sûr bunun sebebidir.
+79|12|1-4|المجاز العقلي|2|الاستعارة المكنية|Zarar ve hüsran "dönüşe" (كرة) isnat edilmiştir; aslında zarara uğrayan, o dönüşte bulunan kimselerdir.
+79|31|3-3|المجاز المرسل|2|الكناية|"Otlak" (مرعى) kelimesiyle hem insanların hem hayvanların yiyeceği her şey kastedilmiştir.
+79|42|3-4|الاستعارة التصريحية|2|الاستعارة المكنية|Kıyametin gelip gerçekleşmesi, geminin limana demir atmasına benzetilmiş ve "demir atması" (مرساها) kelimesi kullanılmıştır; bu kelime aslında ağır şeyler için söylenir.
