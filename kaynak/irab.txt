@@ -418,3 +418,34 @@
 7|6|0-3|جواب القسم لا محل لها|5|cumle|لنسألن الذين cümlesi takdir edilen bir yeminin (والله) cevabıdır; yemin cevabının i'râbta mahalli olmaz.
 7|6|إليهم|نائب فاعل|5|isim|Cedvel'e göre أرسل meçhul fiilinin nâib-i fâili bu câr-mecrûrdur (mahallen merfû): "kendilerine elçi gönderilenler."
 7|7|بعلم|بمحذوف حال|5|muteallak|Cedvel'e göre hâldir; hazfedilmiş bir hâle bağlanır: "bilerek anlatacağız."
+7|8|يومئذ|باسم مذكور|6|muteallak|Cedvel'e göre يوم zaman zarfıdır ve fiile değil الوزن masdarına bağlıdır: "O günkü tartı haktır." Cedvel, zarfın hazfedilmiş habere bağlanıp الحق'ın hazfedilmiş هو'nun haberi olabileceğini de söyler; o yüzden o şık konmadı.|بمحذوف خبر
+7|8|فمن|استئنافية|5|fa|Cedvel'e göre istînâfiyyedir; şart cümlesi öncekine sebep-sonuç bağıyla eklenir ama i'râbta ona bağlanmaz.
+7|8|6-8|في محل جزم جواب الشرط|4|cumle|فأولئك هم المفلحون cümlesi من şartının cevabıdır ve ف ile başladığı için mahallen meczûmdur. هم, Cedvel'e göre zamîr-i fasldır.
+7|9|1-2|في محل رفع خبر|6|cumle|Cedvel'e göre şart ismi من mübtedâdır ve خفت موازينه şart cümlesi onun haberidir. Cedvel haberin şart ve cevap cümlelerinin ikisi birden olabileceğini de anar.
+7|9|بما|مصدرية|4|ma|ما masdar harfidir: بما كانوا يظلمون = بظلمهم ("zulmetmeleri sebebiyle"); başındaki bâ sebebiyye.
+7|9|بآياتنا|بالفعل المذكور|6|muteallak|Cedvel'e göre يظلمون fiiline bağlıdır; fiil burada "yalanlamak, inkâr etmek" (يكذبون/يجحدون) anlamını tazammun ettiği için bâ ile geçişli olmuştur.
+7|10|1-3|جواب القسم لا محل لها|4|cumle|ولقد مكناكم في الأرض: لام, takdir edilen yeminin lâmıdır; cümle o yeminin cevabıdır, mahalli yoktur. Yemin cümlesi ise istînâfiyyedir.|استئنافية لا محل لها
+7|10|فيها|بمحذوف حال|6|muteallak|Cedvel'e göre معايش'in sıfatıdır; nekreden önce geldiği için hâle dönüşmüştür ve hazfedilmiş hâle bağlanır. جعلنا "yarattık" anlamında alınırsa fiile bağlanabileceğini de söyler.|بالفعل المذكور
+7|11|12-15|استئنافية لا محل لها|6|cumle|Cedvel'e göre لم يكن من الساجدين istisnâyı pekiştiren beyânî bir istînâftır. إبليس'ten hâl olarak mahallen mansûb olması da caizdir; o yüzden hâl şıkkı konmadı.|في محل نصب حال
+7|12|ما|استفهامية|4|ma|Soru ismidir; Cedvel'e göre mahallen merfû mübtedâdır, haberi منعك cümlesidir: "Seni secde etmekten ne alıkoydu?"
+7|12|ألا|زائدة|5|la|Cedvel'e göre ألا'daki لا zâiddir (أن + لا). Anlam "secde etmekten seni ne alıkoydu"dur; لا olumsuzluk katmaz, pekiştirir.
+7|12|3-4|مفعول به ثان|6|isim|أن تسجد masdar-ı müevveli Cedvel'e göre منع'in ikinci mef'ûlü olarak mahallen mansûbdur. Takdir edilen من ile mecrûr olup منع'e bağlanması da caizdir.|جار ومجرور
+7|12|إذ|بالفعل المذكور|5|muteallak|Cedvel'e göre geçmiş zaman zarfı إذ, تسجد fiiline bağlıdır: "sana emrettiğim zaman secde etmekten."
+7|12|منه|باسم مذكور|5|muteallak|منه, ism-i tafdîl olan خير'e bağlıdır: "Ben ondan hayırlıyım."
+7|12|11-13|تعليلية لا محل لها|6|cumle|Cedvel'e göre خلقتني من نار cümlesi "Ben ondan hayırlıyım" iddiasının gerekçesidir (ta'lîliyye); beyânî istînâf olduğu da söylenir. İkisinde de mahalli yoktur.|استئنافية لا محل لها
+7|13|فاهبط|رابطة لجواب الشرط|6|fa|Cedvel'e göre takdir edilen bir şartın cevabını bağlar: "(Eğer itaatten kaçındıysan) in oradan." Şart ve cevabı birlikte mekûl-i kavldir.
+7|13|فما|تعليلية|6|fa|Cedvel'e göre bu ف ta'lîliyyedir: inme emrinin gerekçesini verir ("çünkü orada büyüklenmek sana yaraşmaz").
+7|13|6-7|فاعل|6|isim|Cedvel'e göre يكون burada tâmdır ("yaraşır, uygun olur" anlamında); أن تتكبر masdar-ı müevveli onun fâili olarak mahallen merfûdur.|اسم كان
+7|13|فيها|بمحذوف حال|6|muteallak|Cedvel'e göre تتكبر'in fâilinden hâldir. Doğrudan تتكبر fiiline bağlanması da caizdir; o yüzden o şık konmadı.|بالفعل المذكور
+7|13|10-12|تعليلية لا محل لها|6|cumle|Cedvel'e göre إنك من الصاغرين cümlesi çıkma emrinin gerekçesidir; dipnotta ta'lîl anlamı taşıyan istînâf olduğu da söylenir.|استئنافية لا محل لها
+7|14|4-4|في محل جر مضاف إليه|4|cumle|يبعثون cümlesi يوم'a izâfe edilmiştir; zaman isimlerinden sonra gelen cümle muzâfun ileyhtir.
+7|16|لأقعدن|واقعة في جواب القسم|4|lam|Bu lâm yeminin cevabında gelir; fiil de te'kîd nûnu alır. Yemin, Cedvel'e göre بما أغويتني'deki bâ ile yapılmıştır.
+7|16|صراطك|ظرف|6|isim|Cedvel'e göre mekân zarfıdır ve أقعدن'e bağlıdır. Cedvel, nez'-i hâfızla (على صراطك) mansûb olmasını da anar.
+7|16|لهم|بالفعل المذكور|5|muteallak|Cedvel'e göre أقعدن fiiline bağlıdır; fiil "karşılarına dikilmek" (أتصدّى) anlamını tazammun ettiği için lâm ile geçişli olmuştur.
+7|17|شاكرين|حال|6|isim|Cedvel'e göre hâldir (تجد burada "bulmak" anlamında). تجد "bilmek" anlamında alınırsa ikinci mef'ûl olur; o yüzden o şık konmadı.|مفعول به ثان
+7|17|11-14|معطوفة لا محل لها|6|cumle|Cedvel'e göre ولا تجد أكثرهم شاكرين cümlesi yemin cevabına atfedilmiştir; istînâf olarak kesilmesi de caizdir.|استئنافية لا محل لها
+7|18|مذءوما|حال|4|isim|اخرج'in fâilinden hâldir; ardından gelen مدحورا ikinci hâldir.
+7|18|لمن|موطئة للقسم|6|lam|Cedvel'e göre lâm-ı muvatti'edir: hazfedilmiş bir yemini haber verir, cevap da لأملأن'dir. من mevsûl sayılırsa bu lâm ibtidâ lâmı olur.|لام الابتداء
+7|18|منهم|بمحذوف حال|5|muteallak|Cedvel'e göre تبعك'teki gizli fâilden (من'e dönen) hâldir: "onlardan sana uyan."
+7|18|أجمعين|توكيد|5|isim|Cedvel'e göre منكم'deki zamirin te'kîdidir; ona uyarak mecrûrdur, cer alameti yâdır.
+7|18|8-11|جواب القسم لا محل لها|5|cumle|لأملأن جهنم منكم أجمعين yemin cevabıdır, mahalli yoktur. Şartın cevabı hazfedilmiştir; yemin cevabı ona delâlet eder.|جواب الشرط لا محل لها
