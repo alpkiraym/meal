@@ -449,3 +449,21 @@
 7|18|منهم|بمحذوف حال|5|muteallak|Cedvel'e göre تبعك'teki gizli fâilden (من'e dönen) hâldir: "onlardan sana uyan."
 7|18|أجمعين|توكيد|5|isim|Cedvel'e göre منكم'deki zamirin te'kîdidir; ona uyarak mecrûrdur, cer alameti yâdır.
 7|18|8-11|جواب القسم لا محل لها|5|cumle|لأملأن جهنم منكم أجمعين yemin cevabıdır, mahalli yoktur. Şartın cevabı hazfedilmiştir; yemin cevabı ona delâlet eder.|جواب الشرط لا محل لها
+7|19|أنت|توكيد|5|isim|Cedvel'e göre اسكن'deki gizli fâil zamirinin (أنت) te'kîdidir, mahallen merfûdur. Gizli zamire atıf yapabilmek için önce ayrık zamirle pekiştirilir.
+7|19|وزوجك|معطوف|6|isim|Cedvel'e göre اسكن'deki gizli fâil zamirine atfedilmiştir; bu yüzden merfûdur. Gizli merfû zamire atıf, araya giren te'kîd (أنت) sayesinde olmuştur.
+7|19|7-8|بالفعل المذكور|5|muteallak|من حيث, Cedvel'e göre كلا fiiline bağlıdır; حيث zamme üzere mebnî olup mahallen mecrûrdur. Takdir: "oradan (meyvelerinden) dilediğiniz yerden yiyin."
+7|19|الشجرة|بدل|5|isim|Cedvel'e göre işaret ismi هذه'den bedeldir (atf-ı beyân olduğu da söylenir) ve ona uyarak mansûbdur.
+7|19|فتكونا|سببية|5|fa|Nehiyden sonra gelen sebebiyye ف'sidir; fiil ondan sonra gizli أنْ ile mansûbdur (فتكونا: nûnun düşmesiyle).
+7|20|ليبدي|لام العاقبة|6|lam|Cedvel'e göre âkıbet lâmıdır: vesvesenin sonucu (Şeytan'ın asıl maksadı değil, işin varacağı yer) avret yerlerinin açılması oldu. Ta'lîl ve âkıbet birlikte olduğu da söylenir; o yüzden ta'lîl şık yapılmadı.|لام التعليل
+7|20|8-9|بمحذوف حال|5|muteallak|Cedvel'e göre من سوءاتهما, ووري'deki gizli nâib-i fâilden (ما'ya dönen zamir) hâl olan hazfedilmiş kelimeye bağlıdır.
+7|20|11|نافية|4|ma|ما nâfiyedir; ardından إلا ile hasr gelir: "Rabbiniz sizi bu ağaçtan ancak … diye yasakladı."
+7|20|18-20|مفعول لأجله|6|isim|Cedvel'e göre أن تكونا ملكين masdar-ı müevveli, muzâf hazfedilerek (خشية أن تكونا) mef'ûl leh olarak mahallen mansûbdur: "melek olursunuz diye (bundan çekinerek)."
+7|21|لكما|باسم مذكور|6|muteallak|Cedvel'e göre لكما, الناصحين ism-i fâiline bağlıdır; ma'mûlü âmilinden önce gelmiştir: "Ben size öğüt verenlerdenim."
+7|21|1-4|جواب القسم لا محل لها|5|cumle|قاسمهما (yemin etti) fiilinden sonra gelen إني لكما لمن الناصحين cümlesi yeminin cevabıdır; mahalli yoktur.
+7|22|بغرور|بمحذوف حال|5|muteallak|Cedvel'e göre mef'ûl zamirinden (هما) hâldir: "onları aldanmış hâlde sarkıttı." Fâilden hâl olması da caizdir (aldatarak).
+7|22|فلما|بالفعل المذكور|6|muteallak|Cedvel'e göre لمّا "-dığı zaman" anlamında, şart manası taşıyan bir zarftır; mahallen mansûbdur ve cevaptaki بدت fiiline bağlıdır.
+7|22|3-4|في محل جر مضاف إليه|5|cumle|ذاقا الشجرة cümlesi zarf olan لمّا'ya izâfe edilmiştir; mahallen mecrûrdur.
+7|22|5-7|جواب الشرط لا محل لها|4|cumle|بدت لهما سوءاتهما, cezmetmeyen şart edatı لمّا'nın cevabıdır; böyle cevabın mahalli yoktur.
+7|22|9-13|في محل نصب خبر كان|5|cumle|يخصفان… cümlesi, başlama fiili طفق'ın haberidir. طفق kâne gibi amel eder (elif ismidir); bu yüzden "kâne'nin haberi" olarak mahallen mansûbdur.
+7|22|11-12|بمحذوف نعت|6|muteallak|Cedvel'e göre من ورق الجنة, takdir edilen mef'ûlün (شيئا) sıfatına bağlıdır: "üzerlerine cennet yaprağından bir şey yapıştırıyorlardı."
+7|22|16-20|تفسيرية لا محل لها|6|cumle|Cedvel'e göre ألم أنهكما… cümlesi nidânın ne olduğunu açıklar (tefsîriyye). Takdir edilen bir "dedi"nin mekûl-i kavli olarak mahallen mansûb olması da söylenir; o yüzden o şık konmadı.|في محل نصب مفعول به
