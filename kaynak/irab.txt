@@ -603,3 +603,39 @@
 7|64|والذين#1|معطوف|5|isim|Cedvel'e göre أنجيناه'deki mef'ûl zamirine atfedilmiştir, mahallen mansûbdur; sılası hazfedilmiştir (معه في الفلك ona bağlanır).
 7|64|3|بمحذوف صلة|6|muteallak|Cedvel'e göre mekân zarfı مع, hazfedilmiş sılaya bağlıdır: "onunla beraber (olanlar)."
 7|64|10-13|تعليلية لا محل لها|5|cumle|إنهم كانوا قوما عمين cümlesi boğulmanın gerekçesidir; Cedvel ta'lîliyye der.
+7|65|0-1|بفعل محذوف|5|muteallak|Cedvel'e göre وإلى عاد, takdir edilen أرسلنا fiiline bağlıdır (59. âyetteki لقد أرسلنا'ya dayanarak): "Âd'a da kardeşleri Hûd'u (gönderdik)."
+7|65|هودا|بدل|5|isim|Cedvel'e göre أخاهم'dan bedeldir (atf-ı beyân da denir), mansûbdur.
+7|65|4|في محل نصب حال|6|cumle|Cedvel'e göre قال cümlesi takdir edilen قد ile hâldir; beyânî istînâf olması da söylenir.|استئنافية لا محل لها
+7|66|الذين|نعت|5|isim|Cedvel'e göre ism-i mevsûl الذين, الملأ'nın sıfatı olarak mahallen merfûdur.
+7|66|12-13|مفعول به ثان|6|isim|Cedvel'e göre من الكاذبين câr-mecrûru نظنك fiilinin ikinci mef'ûlü yerindedir; birincisi كاف zamiridir.
+7|68|3-6|في محل نصب حال|6|cumle|Cedvel'e göre وأنا لكم ناصح أمين cümlesi hâldir (vâv hâliyye). لكني رسول cümlesine atfedilmesi de söylenir.|معطوفة لا محل لها
+7|68|أمين|خبر|5|isim|Cedvel'e göre أنا mübtedâsının ikinci haberidir; ilk haber ناصح'tir.
+7|68|لكم|باسم مذكور|5|muteallak|Cedvel'e göre لكم, haber olan ناصح ism-i fâiline bağlıdır.
+7|69|إذ|مفعول به|6|isim|Cedvel'e göre إذ burada zarf değil, اذكروا fiilinin mef'ûlüdür (mahallen mansûb): "…kıldığı zamanı hatırlayın." Saf zarf alınıp takdir edilen نعمة'ye bağlanması da söylenir; o yüzden zarf şık yapılmadı.|ظرف
+7|69|14-17|بمحذوف نعت|5|muteallak|Cedvel'e göre من بعد قوم نوح, خلفاء'nın sıfatına bağlıdır.
+7|69|بسطة|مفعول به ثان|5|isim|Cedvel'e göre زاد fiilinin ikinci mef'ûlüdür; birincisi كم zamiridir.
+7|69|22-24|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فاذكروا آلاء الله cümlesi takdir edilen bir şartın cevabıdır: "Allah'ın size lütfunu bildiyseniz, nimetlerini anın."
+7|70|وحده|حال|5|isim|Cedvel'e göre lafza-i celâlden hâldir ve mansûbdur: "yalnız Allah'a."
+7|70|8-9|في محل نصب خبر كان|5|cumle|Cedvel'e göre يعبد آباؤنا cümlesi كان'ın haberidir; كان'ın ismi آباء'ya dönen gizli zamirdir (iki fiil آباء'yı paylaşır). آباؤنا'nın كان'ın ismi olması da caizdir.
+7|70|10-12|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فأتنا بما تعدنا cümlesi takdir edilen bir şartın cevabıdır (إن كنت صادقا بما تقول فأتنا). Sonraki إن كنت من الصادقين şartının cevabı ise hazfedilmiştir.
+7|71|4-5|بالفعل المذكور|6|muteallak|Cedvel'e göre من ربكم, وقع fiiline bağlıdır; fiil "vâcib oldu" anlamını tazammun eder. رجس'ten hâl olması (nekreden önce gelen sıfat) da söylenir.|بمحذوف حال
+7|71|أنتم|توكيد|5|isim|Cedvel'e göre سميتموها'daki fâil zamirinin te'kîdidir; ardından آباؤكم o zamire atfedilir.
+7|71|11-13|في محل جر نعت|5|cumle|Cedvel'e göre سميتموها أنتم وآباؤكم cümlesi nekre olan أسماء'nın sıfatıdır.
+7|71|سلطان|مفعول به|6|isim|Cedvel'e göre من zâiddir; سلطان lafzen mecrûr, mahallen mansûb mef'ûl bihtir (نزّل'in mef'ûlü).
+7|71|22|باسم مذكور|6|muteallak|Cedvel'e göre mekân zarfı مع, المنتظرين ism-i fâiline bağlıdır: "sizinle beraber bekleyenlerdenim."
+7|72|4|بمحذوف نعت|5|muteallak|Cedvel'e göre منا, رحمة'nin sıfatı olan hazfedilmiş kelimeye bağlıdır.
+7|72|10-12|معطوفة لا محل لها|6|cumle|Cedvel'e göre وما كانوا مؤمنين cümlesi sıla cümlesine (كذبوا بآياتنا) atfedilmiştir; mahalli yoktur.
+7|73|ناقة|خبر|6|isim|Cedvel'e göre هذه mübtedâsının haberidir. Bedel ya da atf-ı beyân olup haberin لكم olması da caizdir; o yüzden bedel şık yapılmadı.|بدل
+7|73|آية|حال|6|isim|Cedvel'e göre ناقة'den hâldir; âmili işaret isminin taşıdığı fiil anlamıdır.
+7|73|22|بمحذوف حال|6|muteallak|Cedvel'e göre لكم, آية'nin sıfatıdır; ondan önce geldiği için hâle dönüşmüştür. İşaret isminin ikinci haberi olması da caizdir.|بمحذوف خبر
+7|73|فيأخذكم|سببية|5|fa|Nehiyden sonra gelen sebebiyye ف'sidir; fiil gizli أن ile mansûbdur.
+7|74|10-13|في محل نصب حال|5|cumle|Cedvel'e göre تتخذون من سهولها قصورا cümlesi بوأكم'deki mef'ûl zamirinden hâldir.
+7|74|بيوتا|حال|6|isim|Cedvel'e göre hâl-i mukadderedir (oyulurken henüz ev değildi), müştak anlamında te'vil edilir. تنحتون "edinirsiniz" anlamını tazammun ederse ikinci mef'ûl olur; o yüzden o şık konmadı.|مفعول به ثان
+7|74|مفسدين|حال|5|isim|Cedvel'e göre fâil zamirinden hâl-i müekkidedir: fiilin anlamını pekiştirir (تعثوا zaten bozgunculuk anlamı taşır).
+7|75|لمن|بدل|6|isim|Cedvel'e göre لمن آمن منهم, للذين استضعفوا'dan cer harfi tekrar edilerek yapılmış bedeldir.
+7|75|10|بمحذوف حال|5|muteallak|Cedvel'e göre منهم, آمن'deki gizli fâilden hâldir.
+7|75|12-16|مفعول به|6|isim|Cedvel'e göre أن صالحا مرسل من ربه masdar-ı müevveli تعلمون'un iki mef'ûlünün yerini tutar (sedde meseddel-mef'ûleyn).
+7|75|بما|باسم مذكور|5|muteallak|Cedvel'e göre بما, haber olan مؤمنون ism-i fâiline bağlıdır; ma'mûl öne alınmıştır.
+7|77|صالح|منادى|4|isim|Müfred alem münâdâdır; zamme üzere mebnî, mahallen mansûbdur.
+7|78|جاثمين|خبر كان|6|isim|Cedvel'e göre أصبح'in haberidir. أصبح tâm sayılırsa (sabaha girdiler) hâl olur; o yüzden hâl şık yapılmadı.|حال
+7|79|5-8|جواب القسم لا محل لها|5|cumle|Cedvel'e göre لقد أبلغتكم رسالة ربي takdir edilen yeminin cevabıdır; yemin cümlesi de nidânın cevabıdır.
