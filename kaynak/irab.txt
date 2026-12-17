@@ -886,3 +886,41 @@
 7|169|32|بمحذوف صلة|5|muteallak|Cedvel'e göre فيه, ism-i mevsûl ما'nın sılasına bağlıdır.
 7|169|36|باسم مذكور|5|muteallak|Cedvel'e göre للذين, ism-i tafdîl خير'e bağlıdır.
 7|170|5-9|في محل رفع خبر|6|cumle|Cedvel'e göre إنا لا نضيع أجر المصلحين cümlesi والذين يمسكون mübtedâsının haberidir; râbıt zamir yerine zahir isim (المصلحين) konmuştur.
+7|171|فوقهم|بالفعل المذكور|6|muteallak|Cedvel'e göre mekân zarfı فوق, نتقنا fiiline bağlıdır; fiil "kaldırdık" (رفعنا) anlamını tazammun eder.
+7|171|4-5|في محل نصب حال|5|cumle|Cedvel'e göre كأنه ظلة cümlesi الجبل'den hâldir: "bir gölgelik gibi."
+7|171|7-9|مفعول به|6|isim|Cedvel'e göre أنه واقع بهم masdar-ı müevveli ظنوا'nun iki mef'ûlünün yerini tutar.
+7|171|10-12|في محل نصب مفعول به|6|cumle|Cedvel'e göre خذوا ما آتيناكم cümlesi takdir edilen bir "dedik"in mekûl-i kavlidir; o kavil cümlesi نتقنا'ya atfedilir.
+7|171|بقوة|بمحذوف حال|5|muteallak|Cedvel'e göre muhatap zamirinden hâldir: "ciddiyetle, gayretle."
+7|172|6-7|بالفعل المذكور|6|muteallak|Cedvel'e göre من ظهورهم, cer harfi tekrar edilerek من بني آدم'den bedeldir ve aynı أخذ fiiline bağlıdır.
+7|172|بربكم|خبر كان|6|isim|Cedvel'e göre bâ zâiddir; ربكم lafzen mecrûr, mahallen mansûb olarak ليس'in haberidir. (Havuzda ليس için "kâne'nin haberi" kullanılır.)
+7|172|17-18|مفعول لأجله|6|isim|Cedvel'e göre أن تقولوا masdar-ı müevveli, muzâf hazfedilerek (خشية أن تقولوا) mef'ûl leh olarak mahallen mansûbdur.
+7|173|9-10|بمحذوف نعت|5|muteallak|Cedvel'e göre من بعدهم, ذرية'nin sıfatına bağlıdır.
+7|173|أفتهلكنا|رابطة لجواب الشرط|6|fa|Cedvel'e göre takdir edilen bir şartın cevabını bağlayan ف'dir; istifham hemzesinin sadâret hakkı yüzünden ondan sonra gelmiştir: "(Onlardan sonra yanıldıysak) bizi helak mi edeceksin?"
+7|175|آياتنا|مفعول به ثان|5|isim|آتى iki mef'ûl alır: ه birincisi, آياتنا ikincisidir.
+7|176|بها|بالفعل المذكور|4|muteallak|بها, رفعناه fiiline bağlıdır.
+7|176|كمثل|بمحذوف خبر|6|muteallak|Cedvel'e göre كاف cer harfidir ve فمثله mübtedâsının hazfedilmiş haberine bağlıdır. Kâf zâid olup مثل'in haber olması da söylenir.
+7|176|10-19|في محل رفع خبر إنّ|6|cumle|Cedvel'e göre (Zemahşerî'ye uyarak) فمثله كمثل الكلب cümlesi أخلد'e atfedilmiştir, o da لكنّ'nin haberidir; bu yüzden mahallen merfûdur.
+7|176|13-16|استئنافية لا محل لها|6|cumle|Cedvel'e göre إن تحمل عليه يلهث şart cümlesi köpeğin hâlini açıklayan beyânî istînâftır.
+7|176|28-29|في محل نصب حال|6|cumle|Cedvel'e göre لعلهم يتفكرون cümlesi اقصص'in fâilinden hâldir (tefekkürlerini umarak); ta'lîl hükmünde mahalsiz olması da söylenir.|تعليلية لا محل لها
+7|177|مثلا|تمييز|5|isim|Cedvel'e göre ساء'nın gizli fâilini açıklayan temyîzdir (zem fiili).
+7|177|القوم|خبر|6|isim|Cedvel'e göre muzâf hazfedilerek (مثل القوم) vücûben hazfedilmiş هو'nun haberidir (makhsûs bi'z-zem). Muahhar mübtedâ olması da söylenir.|مبتدأ
+7|177|وأنفسهم|مفعول به|5|isim|Cedvel'e göre يظلمون'un öne geçmiş mef'ûlüdür; hasr ifade eder.
+7|179|لجهنم|بالفعل المذكور|5|muteallak|Cedvel'e göre لجهنم, ذرأنا fiiline bağlıdır; gayr-i munsarif olduğu için cer alameti fethadır.
+7|179|7-8|في محل نصب حال|6|cumle|Cedvel'e göre لهم قلوب cümlesi كثيرا'dan hâldir; nekre sıfat aldığı için ondan hâl gelebilmiştir. İkinci sıfat olması da caizdir.|في محل نصب نعت
+7|179|9-11|في محل رفع نعت|5|cumle|Cedvel'e göre لا يفقهون بها cümlesi قلوب'un sıfatıdır.
+7|179|كالأنعام|بمحذوف خبر|5|muteallak|Cedvel'e göre كالأنعام, أولئك mübtedâsının hazfedilmiş haberine bağlıdır.
+7|181|0|بمحذوف خبر|6|muteallak|Cedvel'e göre وممن (من + ism-i mevsûl من) öne geçmiş hazfedilmiş habere bağlıdır; muahhar mübtedâ أمة'dir. من'in nekre-i mevsûfe olması da söylenir.
+7|184|ما|نافية|6|ma|Cedvel'e göre nefy harfidir; ما بصاحبهم من جنة cümlesi, nefy yüzünden lafzen amelden alıkonan (ta'lîk) يتفكروا'nun mef'ûlüdür. Soru ismi olması da söylenir.|استفهامية
+7|184|2-5|في محل نصب مفعول به|6|cumle|Cedvel'e göre ما بصاحبهم من جنة cümlesi, ta'lîk edilmiş يتفكروا fiilinin mef'ûlü olarak mahallen mansûbdur.
+7|184|5|مبتدأ|5|isim|Cedvel'e göre من zâiddir; جنة lafzen mecrûr, mahallen merfû muahhar mübtedâdır.
+7|184|6|نافية|5|in|إنْ nefy harfidir; ardından إلا gelir: "O ancak apaçık bir uyarıcıdır."
+7|185|وما|معطوف|5|isim|Cedvel'e göre ism-i mevsûl ما, ملكوت'a atfedilmiş olarak mahallen mecrûrdur.
+7|185|9-10|تمييز|6|isim|Cedvel'e göre من شيء, ما'nın temyîzidir; hazfedilmiş âidden hâl olması da söylenir.|حال
+7|185|11|مخففة من الثقيلة|6|in|Cedvel'e göre hafifletilmiş أنّ'dir; ismi zamîr-i şe'n hazfedilmiştir, haberi عسى… cümlesidir. Masdar-ı müevvel ملكوت'a atfedilir.
+7|185|13-17|فاعل|6|isim|Cedvel'e göre عسى burada tâmdır; أن يكون… masdar-ı müevveli onun fâilidir.
+7|185|18-19|بالفعل المذكور|6|muteallak|Cedvel'e göre بأي حديث, يؤمنون fiiline bağlıdır.
+7|187|أيان|بمحذوف خبر|6|muteallak|Cedvel'e göre أيان zaman zarfı olan soru ismidir; öne geçmiş hazfedilmiş habere bağlıdır, muahhar mübtedâ مرساها'dır.
+7|187|بغتة|حال|6|isim|Cedvel'e göre hâl yerinde masdardır (ansızın). تأتيكم "ansızın basar" anlamında olduğundan mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+7|187|24-26|في محل نصب حال|6|cumle|Cedvel'e göre كأنك حفي عنها cümlesi يسألونك'deki mef'ûl zamirinden hâldir.
+7|187|عنها|باسم مذكور|6|muteallak|Cedvel'e göre عنها, müştak olan حفي kelimesine bağlıdır.
+7|187|هو|فاعل|5|isim|Cedvel'e göre ayrık zamir هو, يجليها fiilinin fâilidir (إلا hasrından sonra).
