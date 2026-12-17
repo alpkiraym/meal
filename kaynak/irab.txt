@@ -592,3 +592,30 @@
 9|92|حزنا|مفعول لأجله|6|isim|Cedvel'e göre mef'ûl lehdir; hâl yerinde masdar ya da hazfedilmiş fiilin mef'ûl-i mutlakı olması da söylenir.|حال;مفعول مطلق
 9|92|19-22|مفعول لأجله|6|isim|Cedvel'e göre ألا يجدوا ما ينفقون masdar-ı müevveli حزنا'nın (ya da تفيض'in) mef'ûl lehidir.
 9|92|14-18|في محل نصب حال|5|cumle|Cedvel'e göre وأعينهم تفيض… cümlesi تولوا'nun fâilinden hâldir.
+9|94|14-15|بمحذوف نعت|5|muteallak|Cedvel'e göre من أخباركم, نبّأنا fiilinin takdir edilen ikinci mef'ûlünün sıfatıdır: "طرفا من أخباركم" (haberlerinizden bir kısmını).
+9|95|8|رابطة لجواب الشرط|5|fa|Cedvel'e göre فأعرضوا'daki fâ, takdir edilen bir şartın cevabını bağlar: "إن حلفوا لكم فأعرضوا عنهم"; bu yüzden cümle mahallen meczûmdur.
+9|95|14|مفعول لأجله|5|isim|Cedvel'e göre جزاء mef'ûl lehdir; مأواهم جهنم ifadesindeki istikrar (yerleşme) mânasına bağlanır. Hazfedilmiş bir fiilin mef'ûl-i mutlakı olması da söylenir.|مفعول مطلق
+9|96|4-6|استئنافية لا محل لها|6|cumle|Cedvel'e göre فإن ترضوا عنهم şart cümlesi istînâfiyyedir; cevabı hazfedilmiştir ("rızanız onlara fayda vermez"), فإن الله لا يرضى… da bu mahzûf cevabın gerekçesidir.|ابتدائية لا محل لها
+9|97|5-6|باسم مذكور|6|muteallak|Cedvel'e göre ألا يعلموا masdar-ı müevveli, hazfedilmiş bir bâ ile mecrûrdur (nez'-i hâfız: بألا يعلموا) ve أجدر ism-i tafdîline müteallıktır.
+9|98|10-12|اعتراضية لا محل لها|5|cumle|Cedvel'e göre عليهم دائرة السوء cümlesi araya giren bir beddua cümlesidir (i'tirâziyye du'âiyye); mahalli yoktur.
+9|99|11|بالفعل المذكور|6|muteallak|Cedvel'e göre عند zarfı يتخذ fiiline müteallıktır; قربات'e müteallık olması ya da قربات'ın sıfatı olması da söylenir.|باسم مذكور;بمحذوف نعت
+9|100|1|نعت|5|isim|Cedvel'e göre الأولون, mübtedâ olan السابقون'un sıfatıdır ve haber رضي الله عنهم cümlesidir; الأولون'un haber olması (السابقون هم الأولون) da söylenir, o zaman رضي الله cümlesi istînâf olur.|خبر
+9|101|1|بمحذوف صلة|5|muteallak|Cedvel'e göre حولكم zarfı, ممّن'deki مَن ism-i mevsûlünün mahzûf sılasına müteallıktır; câr-mecrûr (ممن) ise mukaddem haberdir.
+9|101|11-12|في محل نصب حال|6|cumle|Cedvel'e göre لا تعلمهم cümlesi مردوا'nun fâilinden hâldir; منافقون'un sıfatı olması da söylenir.|في محل رفع نعت
+9|102|3-7|في محل رفع نعت|6|cumle|Cedvel'e göre خلطوا… cümlesi آخرون'un ikinci sıfatıdır (birincisi اعترفوا); آخرون mübtedâ alınırsa bu cümlenin haber olması da söylenir.|في محل رفع خبر
+9|107|3|مفعول لأجله|6|isim|Cedvel'e göre ضرارا mef'ûl lehdir; hâl yerinde masdar, اتخذوا'nun ikinci mef'ûlü ya da mahzûf bir fiilin (يضارّون) mef'ûl-i mutlakı olması da söylenir.|حال;مفعول به ثان;مفعول مطلق
+9|107|16-19|جواب القسم لا محل لها|6|cumle|Cedvel'e göre إن أردنا إلا الحسنى cümlesi, ليحلفنّ ile ifade edilen yeminin cevabıdır; burada إنْ nâfiyedir.
+9|107|22-23|في محل نصب مفعول به|6|cumle|Cedvel'e göre إنهم لكاذبون cümlesi يشهد fiilinin mef'ûlüdür; haberindeki lâm yüzünden إنّ'nin hemzesi kesreli okunur.
+9|110|5|خبر كان|5|isim|Cedvel'e göre ريبة, لا يزال'in haberidir ve muzâf hazfedilmiştir: "sebebu rîbe" (şüphe sebebi).
+9|110|9-11|مستثنى|6|isim|Cedvel'e göre أن تقطع قلوبهم masdar-ı müevveli müstesnâdır; muzâf mahzûftur: "ancak kalplerinin parçalandığı hâl/vakit hariç". Müstesnâ minh (bütün hâller ya da vakitler) hazfedilmiştir.
+9|111|28-32|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فاستبشروا cümlesi takdir edilen bir şartın cevabıdır: "إن بايعتم… فاستبشروا"; emir (inşâ) olduğu için hâl olamaz.|في محل نصب حال
+9|112|0|خبر|6|isim|Cedvel'e göre التائبون, vücûben hazfedilmiş هم mübtedâsının haberidir (medih için kat'). Mübtedâ olup sonrakilerin haber olması ya da يقاتلون'daki zamirden bedel olması da söylenir.|مبتدأ;بدل
+9|113|8|حالية|5|vav|Cedvel'e göre ولو'daki vav hâliyyedir: ولو كانوا أولي قربى cümlesi müşriklerden hâldir; لو'nun cevabı öncesinin delâletiyle hazfedilmiştir.
+9|114|6-7|بمحذوف خبر|6|muteallak|Cedvel'e göre عن موعدة, كان'ın mahzûf haberine müteallıktır (istisnâ müferrağ): "ancak bir vaadden doğmuş olarak".
+9|116|10-12|بمحذوف حال|6|muteallak|Cedvel'e göre من دون الله, ولي'den hâldir (öne geçmiş sıfat hâl olur); لكم'in müteallık olduğu mahzûf habere bağlanması da söylenir.|بمحذوف خبر
+9|118|15|مخففة من الثقيلة|5|in|Cedvel'e göre أن لا ملجأ'daki أنْ, şeddeli أنّ'den hafifletilmiştir; ismi mahzûf zamîr-i şe'n, haberi لا ملجأ… cümlesidir; masdar-ı müevvel ظنّوا'nun iki mef'ûlünün yerini tutar.
+9|120|13|زائدة|6|la|Cedvel'e göre ولا يرغبوا'daki lâ, nefyi pekiştiren zâidedir; fiilin nâhiye lâ ile meczûm olması da söylenir.|ناهية
+9|120|32|مفعول به|6|isim|Cedvel'e göre موطئا mef'ûlün bihtir (mekân ismi ya da masdar); mef'ûl-i mutlak olması (يدوسون دوسا) da söylenir.|مفعول مطلق
+9|120|41-45|في محل نصب حال|6|cumle|Cedvel'e göre إلا كتب لهم به عمل صالح cümlesi (istisnâ müferrağdan sonra) hâldir; bâ sebebiyye bildirir: beş şeyin her biri sebebiyle.
+9|124|16-17|في محل نصب حال|5|cumle|Cedvel'e göre وهم يستبشرون cümlesi زادتهم'deki hâ zamirinden hâldir.
+9|127|8-11|في محل نصب مفعول به|6|cumle|Cedvel'e göre هل يراكم من أحد cümlesi mahzûf bir kavlin mekûlüdür; bu mahzûf kavl (يقولون) de نظر'ın fâilinden hâldir.
