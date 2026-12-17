@@ -570,3 +570,36 @@
 7|53|شفعاء|مبتدأ|5|isim|Cedvel'e göre من zâiddir; شفعاء lafzen mecrûr, mahallen merfû muahhar mübtedâdır. Haber öne geçmiş لنا'dır.
 7|53|فيشفعوا|سببية|5|fa|İstifhamdan sonra gelen sebebiyye ف'sidir; fiil gizli أنْ ile mansûbdur (nûnun düşmesi). Masdar شفعاء'ya atfedilir.
 7|53|35|موصولة|6|ma|Cedvel'e göre ism-i mevsûldür, ضلّ fiilinin fâili olarak mahallen merfûdur; âid zamir hazfedilmiştir. Masdar harfi olması da söylenir.|مصدرية
+7|54|17|في محل نصب حال|5|cumle|Cedvel'e göre يطلبه cümlesi ya الليل'den ya da النهار'dan hâldir: "onu hızla kovalarken."
+7|54|حثيثا|مفعول مطلق|6|isim|Cedvel'e göre hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlaktır (طلبا حثيثا). Fâilden (hızlıca kovalayarak) ya da mef'ûlden (kovalanarak) hâl olması da caizdir; o yüzden hâl şık yapılmadı.|حال
+7|54|مسخرات|حال|5|isim|Cedvel'e göre الشمس, القمر ve النجوم'dan hâldir; nasb alameti kesradır (cem-i müennes sâlim).
+7|54|بأمره|باسم مذكور|5|muteallak|Cedvel'e göre بأمره, ism-i mef'ûl olan مسخرات'a bağlıdır.
+7|55|تضرعا|حال|6|isim|Cedvel'e göre hâl yerinde masdardır (yalvararak). Mef'ûl leh ya da duanın türünü bildiren mef'ûl-i mutlak olması da söylenir; o yüzden o şıklar konmadı.|مفعول لأجله;مفعول مطلق
+7|55|4-7|تعليلية لا محل لها|5|cumle|Cedvel'e göre إنه لا يحب المعتدين cümlesi, dua emrinin gerekçesini veren ta'lîlî bir istînâftır; mahalli yoktur.|استئنافية لا محل لها
+7|56|بعد|ظرف|4|isim|Zaman zarfıdır, تفسدوا fiiline bağlıdır: "ıslahından sonra."
+7|56|13-14|باسم مذكور|5|muteallak|Cedvel'e göre من المحسنين, خبر إنّ olan قريب kelimesine bağlıdır.
+7|57|بشرا|حال|5|isim|Cedvel'e göre الرياح'tan hâldir: "rahmetinin önünde müjdeci olarak."
+7|57|بين|باسم مذكور|6|muteallak|Cedvel'e göre بين mekân zarfıdır ve hâl olan بشرا kelimesine bağlıdır.
+7|57|10-12|في محل جر مضاف إليه|5|cumle|أقلت سحابا ثقالا cümlesi şart anlamlı zarf إذا'ya izâfe edilmiştir; mahallen mecrûrdur.
+7|57|13-15|جواب الشرط لا محل لها|5|cumle|Cedvel'e göre سقناه لبلد ميت cümlesi cezmetmeyen şart (إذا) cevabıdır; mahalli yoktur. إذا da bu cevaptaki fiile bağlıdır.
+7|57|ثقالا|نعت|6|isim|Cedvel'e göre سحابا'nın sıfatıdır; سحاب ism-i cins-i cem'î olduğu için sıfat anlamına uyularak çoğul gelmiştir, zamir (سقناه) ise lafza uyularak tekildir.
+7|57|27-28|تعليلية لا محل لها|6|cumle|Cedvel'e göre لعلكم تذكرون cümlesi ta'lîliyyedir; beyânî istînâf olması da söylenir.|استئنافية لا محل لها
+7|58|4-5|بمحذوف حال|6|muteallak|Cedvel'e göre بإذن ربه, نبات'tan hâl olan hazfedilmiş kelimeye bağlıdır. Bâ sebebiyye sayılırsa يخرج fiiline bağlanır; o yüzden o şık konmadı.|بالفعل المذكور
+7|58|نكدا|حال|6|isim|Cedvel'e göre hâldir (إلا hasr harfi). Hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlak (خروجا نكدا) olması da caizdir.|مفعول مطلق
+7|58|8-11|في محل رفع خبر|5|cumle|Cedvel'e göre لا يخرج إلا نكدا cümlesi, mübtedâ olan ism-i mevsûl والذي'nin haberidir.
+7|59|غيره|نعت|6|isim|Cedvel'e göre إله'in sıfatıdır; إله lafzen mecrûr, mahallen merfû olduğu için غير da mahalle uyarak merfû olmuştur.
+7|59|10-14|استئنافية لا محل لها|6|cumle|Cedvel'e göre ما لكم من إله غيره cümlesi ibadet emrinin gerekçesini açıklayan beyânî bir istînâftır.
+7|59|15-20|تعليلية لا محل لها|5|cumle|Cedvel'e göre إني أخاف عليكم… cümlesi ta'lîliyyedir; mahalli yoktur.
+7|60|لنراك|اللام المزحلقة|5|lam|Cedvel'e göre bu lâm müzahlakadır: aslında ibtidâ lâmıdır, إنّ ile yan yana gelmemesi için habere kaydırılmıştır.|لام الابتداء
+7|60|2-3|بمحذوف حال|5|muteallak|Cedvel'e göre من قومه, الملأ'dan hâl olan hazfedilmiş kelimeye bağlıdır.
+7|61|بي|بمحذوف خبر|5|muteallak|Cedvel'e göre بي, ليس'in öne geçmiş haberine bağlıdır; ismi muahhar ضلالة'dir.
+7|61|8-10|بمحذوف نعت|5|muteallak|Cedvel'e göre من رب العالمين, رسول'ün sıfatına bağlıdır.
+7|62|0-2|في محل رفع نعت|6|cumle|Cedvel'e göre أبلغكم رسالات ربي cümlesi رسول'ün ikinci sıfatıdır. Sıfatlı nekreden hâl ya da istînâf olması da caizdir; o yüzden o şıklar konmadı.|في محل نصب حال;استئنافية لا محل لها
+7|62|رسالات|مفعول به ثان|5|isim|أبلغ iki mef'ûl alır: كم birincisi, رسالات ikincisidir; nasb alameti kesradır.
+7|62|6-7|بالفعل المذكور|6|muteallak|Cedvel'e göre من الله, أعلم fiiline bağlıdır. ما'dan ya da hazfedilmiş âidden hâl olması da caizdir; o yüzden hâl şıkkı konmadı.|بمحذوف حال
+7|63|6-7|بمحذوف نعت|6|muteallak|Cedvel'e göre على رجل, ذكر'in ikinci sıfatına bağlıdır (ilk sıfat من ربكم).
+7|63|1-3|جار ومجرور|6|isim|Cedvel'e göre أن جاءكم… masdar-ı müevveli hazfedilmiş من ile mecrûrdur (nez'-i hâfız: من أن جاءكم) ve عجبتم fiiline bağlıdır.
+7|63|لينذركم|لام التعليل|4|lam|Ta'lîl lâmıdır; fiil gizli أنْ ile mansûbdur, masdar جاءكم fiiline bağlıdır.
+7|64|والذين#1|معطوف|5|isim|Cedvel'e göre أنجيناه'deki mef'ûl zamirine atfedilmiştir, mahallen mansûbdur; sılası hazfedilmiştir (معه في الفلك ona bağlanır).
+7|64|3|بمحذوف صلة|6|muteallak|Cedvel'e göre mekân zarfı مع, hazfedilmiş sılaya bağlıdır: "onunla beraber (olanlar)."
+7|64|10-13|تعليلية لا محل لها|5|cumle|إنهم كانوا قوما عمين cümlesi boğulmanın gerekçesidir; Cedvel ta'lîliyye der.
