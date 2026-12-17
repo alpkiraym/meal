@@ -818,3 +818,71 @@
 7|150|23-24|منادى|6|isim|Cedvel'e göre ابن أم, خمسة عشر gibi fetha üzere mebnî birleşik isme benzer; münâdâdır, mahallen mansûbdur.
 7|150|28-29|في محل رفع خبر إنّ|6|cumle|Cedvel'e göre وكادوا يقتلونني cümlesi استضعفوني'ye atfedilmiştir, o da إنّ'nin haberidir; bu yüzden mahallen merfûdur.
 7|150|36|بالفعل المذكور|6|muteallak|Cedvel'e göre mekân zarfı مع, تجعل fiiline bağlıdır.
+7|151|8-10|في محل نصب حال|5|cumle|Cedvel'e göre وأنت أرحم الراحمين cümlesi hâldir (vâv hâliyye).
+7|152|4-11|في محل رفع خبر إنّ|5|cumle|Cedvel'e göre سينالهم غضب… cümlesi إنّ'nin haberidir; ismi الذين'dir.
+7|152|6-7|بالفعل المذكور|6|muteallak|Cedvel'e göre من ربهم, ينال fiiline bağlıdır. غضب'in sıfatı olması da caizdir.|بمحذوف نعت
+7|152|9-11|بمحذوف نعت|6|muteallak|Cedvel'e göre في الحياة الدنيا, ذلة'nin sıfatına bağlıdır. Hem غضب'e hem ذلة'ye bağlanması da caizdir.
+7|153|8-13|في محل رفع خبر|6|cumle|Cedvel'e göre إن ربك من بعدها لغفور رحيم cümlesi, والذين عملوا السيئات mübtedâsının haberidir; râbıt hazfedilmiştir (غفور لهم).
+7|153|10-11|باسم مذكور|5|muteallak|Cedvel'e göre من بعدها, haber olan غفور kelimesine bağlıdır.
+7|154|7-10|في محل نصب حال|6|cumle|Cedvel'e göre وفي نسختها هدى ورحمة cümlesi hâldir (vâv hâliyye).
+7|154|لربهم|مفعول به|6|isim|Cedvel'e göre buradaki lâm takviye için zâiddir: ربهم lafzen mecrûr, mahallen mansûb olarak يرهبون'un öne geçmiş mef'ûlüdür. Lâm asıl (ta'lîl) olup mef'ûlün hazfedilmesi de söylenir.|جار ومجرور
+7|155|قومه|مفعول به|6|isim|Cedvel'e göre قوم nez'-i hâfızla (من قومه) mansûbdur; asıl mef'ûl سبعين'dir. (Ukberî zayıf bir görüşle سبعين'i قومه'den bedel sayar.)
+7|155|رجلا|تمييز|4|isim|سبعين sayısının temyîzidir; mansûb tekil gelir.
+7|155|وإياي|معطوف|6|isim|Cedvel'e göre ayrık zamir إياي, أهلكتهم'deki gâib mef'ûl zamirine atfedilmiştir; mahallen mansûbdur.
+7|155|21|بمحذوف حال|5|muteallak|Cedvel'e göre منا, السفهاء'dan hâldir.
+7|155|35-37|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فاغفر لنا وارحمنا cümlesi takdir edilen bir şartın cevabıdır (إن أذنبنا فاغفر).
+7|156|5|مفعول به|5|isim|حسنة, اكتب'in mef'ûlüdür. Cedvel'e göre وفي الآخرة'den sonra ikinci bir حسنة takdir edilir; o, zahir fiilin açıkladığı hazfedilmiş fiile bağlıdır.
+7|156|6-7|بفعل محذوف|6|muteallak|Cedvel'e göre وفي الآخرة, zahir اكتب'in açıkladığı hazfedilmiş bir fiile bağlıdır (واكتب لنا في الآخرة حسنة).
+7|156|8-10|تعليلية لا محل لها|5|cumle|Cedvel'e göre إنا هدنا إليك cümlesi önceki duanın gerekçesidir.
+7|157|الذين#1|بدل|6|isim|Cedvel'e göre önceki âyetteki الذين يتقون'dan bedeldir (mecrûr). Medih için kat' edilip hazfedilmiş هم'in haberi ya da takdir edilen أمدح'in mef'ûlü olması da söylenir.|خبر;مفعول به
+7|157|النبي|بدل|5|isim|Cedvel'e göre الرسول'den bedeldir; sıfat olması da söylenir.|نعت
+7|157|مكتوبا|حال|5|isim|Cedvel'e göre يجدونه'deki gâib zamirinden hâldir.
+7|157|12-13|في محل نصب حال|6|cumle|Cedvel'e göre يأمرهم بالمعروف cümlesi الرسول'den hâldir; ardından gelen fiil cümleleri ona atfedilir.
+7|157|39|بالفعل المذكور|6|muteallak|Cedvel'e göre mekân zarfı مع, meçhul fiil أنزل'e bağlıdır.
+7|157|40-42|في محل رفع خبر|6|cumle|Cedvel'e göre أولئك هم المفلحون cümlesi فالذين آمنوا mübtedâsının haberidir; هم zamîr-i fasldır.
+7|158|الناس|بدل|5|isim|Cedvel'e göre münâdâ أيّ'den bedeldir (atf-ı beyân da denir); lafzına uyarak merfûdur.
+7|158|جميعا|حال|5|isim|Cedvel'e göre إليكم'deki zamirden hâldir.
+7|158|20-22|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فآمنوا بالله ورسوله cümlesi takdir edilen bir şartın cevabıdır; ف'nin sebep-sonuç bağlayıp cümleyi nidâ cevabına atfetmesi de caizdir.
+7|158|النبي|بدل|5|isim|Cedvel'e göre رسوله'den bedeldir ve mecrûrdur.
+7|159|5|بمحذوف حال|5|muteallak|Cedvel'e göre بالحق, يهدون'un fâilinden hâldir: "hakla (hakka bağlı olarak) yol gösterirler."
+7|159|4-5|في محل رفع نعت|5|cumle|Cedvel'e göre يهدون بالحق cümlesi muahhar mübtedâ أمة'nin sıfatıdır.
+7|159|وبه|بالفعل المذكور|4|muteallak|به, يعدلون fiiline bağlıdır; hasr ifade etmek için öne alınmıştır.
+7|160|1-2|حال|6|isim|Cedvel'e göre اثنتي عشرة, قطعناهم'deki mef'ûl zamirinden hâldir. قطعنا "kıldık" (صيرنا) anlamını tazammun ederse ikinci mef'ûl olur. عشرة'nin te'nîsi hazfedilmiş müennes temyîz (فرقة) yüzündendir.|مفعول به ثان
+7|160|أسباطا|بدل|6|isim|Cedvel'e göre اثنتي عشرة'den bedeldir; temyîz değildir (çoğul olduğu için). أمما da أسباطا'dan bedel ya da sıfattır.|تمييز
+7|160|إذ|ظرف|5|isim|Cedvel'e göre geçmiş zaman zarfıdır, أوحينا fiiline bağlıdır.
+7|160|أن|تفسيرية|5|in|Cedvel'e göre tefsîr harfidir; masdar harfi olup masdarın bâ ile أوحينا'ya bağlanması da caizdir.|مصدرية
+7|160|عينا|تمييز|4|isim|اثنتا عشرة sayısının temyîzidir.
+7|160|20-24|في محل رفع نعت|6|cumle|Cedvel'e göre قد علم كل أناس مشربهم cümlesi اثنتا عشرة عينا'nın sıfatıdır (râbıt hazfedilmiş: منها). Râbıt takdir edilmezse istînâf olur.|استئنافية لا محل لها
+7|160|32-36|في محل نصب مفعول به|6|cumle|Cedvel'e göre كلوا من طيبات ما رزقناكم cümlesi takdir edilen قلنا'nın mekûl-i kavlidir.
+7|160|أنفسهم|مفعول به|5|isim|Cedvel'e göre يظلمون'un öne geçmiş mef'ûlüdür; hasr ifade eder.
+7|161|وإذ|مفعول به|6|isim|Cedvel'e göre takdir edilen اذكر fiilinin mef'ûlü olarak mahallen mansûbdur.
+7|161|3-5|نائب فاعل|6|isim|Cedvel'e göre اسكنوا هذه القرية cümlesi meçhul قيل fiilinin nâib-i fâili olarak mahallen merfûdur (mekûl-i kavl). Diğer i'râbçılar nâib-i fâili takdir edilmiş bir masdar sayar.
+7|161|حطة|خبر|6|isim|Cedvel'e göre hazfedilmiş bir mübtedânın (مسألتنا ya da أمرنا) haberidir: "dileğimiz bağışlanmadır."
+7|161|سجدا|حال|4|isim|ادخلوا'nın fâilinden hâldir.
+7|161|15-17|جواب الشرط لا محل لها|6|cumle|Cedvel'e göre نغفر لكم خطيئاتكم, takdir edilen şartın (إن تدخلوا) cevabıdır; ف almadığı için mahalli yoktur. Fiil talep cevabı olarak meczûmdur.
+7|162|3|بمحذوف حال|5|muteallak|Cedvel'e göre منهم, ظلموا'nun fâilinden hâldir.
+7|162|غير|نعت|5|isim|Cedvel'e göre قولا'nın sıfatıdır; بدّل'in ikinci mef'ûlü (بالذي قيل لهم) hazfedilmiştir.
+7|163|حاضرة|خبر كان|5|isim|كانت'in haberidir; ismi القرية'ye dönen gizli zamirdir (âid).
+7|163|إذ#1|باسم مذكور|6|muteallak|Cedvel'e göre birinci إذ, müştak olan حاضرة kelimesine bağlıdır.
+7|163|إذ#2|بالفعل المذكور|6|muteallak|Cedvel'e göre ikinci إذ, يعدون fiiline bağlıdır.
+7|163|شرعا|حال|5|isim|Cedvel'e göre حيتان'dan hâldir: "su yüzüne çıkmış olarak."
+7|163|18-19|في محل جر مضاف إليه|5|cumle|لا يسبتون cümlesi zaman zarfı يوم'e izâfe edilmiştir.
+7|164|4|استفهامية|5|ma|لِمَ'deki ما soru ismidir (lâm ile birleşince elifi düşer); mahallen mecrûr olup تعظون'a bağlıdır.
+7|164|7-10|في محل نصب نعت|6|cumle|Cedvel'e göre الله مهلكهم… isim cümlesi nekre olan قوما'nın sıfatıdır.
+7|164|عذابا|مفعول مطلق|5|isim|Cedvel'e göre âmili ism-i fâil معذب olan mef'ûl-i mutlaktır.
+7|164|معذرة|مفعول مطلق|6|isim|Cedvel'e göre hazfedilmiş bir fiilin (نعتذر) mef'ûl-i mutlakıdır. Mef'ûl leh (özür için öğüt verdik) ya da takdir edilen نطلب'in mef'ûlü olması da söylenir.|مفعول لأجله;مفعول به
+7|165|بعذاب|بالفعل المذكور|5|muteallak|Cedvel'e göre بعذاب, أخذنا fiiline bağlıdır; bâ ta'diye içindir.
+7|166|2-3|بالفعل المذكور|6|muteallak|Cedvel'e göre عن ما, عتوا fiiline bağlıdır; fiil "büyüklendiler" (تكبروا) anlamını tazammun eder.
+7|166|خاسئين|خبر كان|6|isim|Cedvel'e göre كونوا'nın ikinci haberidir. قردة'nin sıfatı ya da كان'ın isminden hâl olması da söylenir.|نعت;حال
+7|167|ليبعثن|واقعة في جواب القسم|6|lam|Cedvel'e göre yemin lâmıdır; تأذن ("ilan etti") fiili yemin yerine geçmiştir. Yemin ve cevabı, تأذن'in mef'ûlünün yerini tutar.
+7|167|من|مفعول به|5|isim|Cedvel'e göre ism-i mevsûl من, يبعثن'in mef'ûlüdür; nekre-i mevsûfe olması da söylenir.
+7|168|أمما|حال|6|isim|Cedvel'e göre قطعناهم'deki mef'ûl zamirinden hâldir. قطعنا "kıldık" anlamını tazammun ederse ikinci mef'ûl olur.|مفعول به ثان
+7|168|4-5|في محل نصب نعت|6|cumle|Cedvel'e göre منهم الصالحون cümlesi أمما'nın sıfatıdır.
+7|168|دون|نعت|6|isim|Cedvel'e göre zarf olan دون, hazfedilmiş muahhar mübtedânın (ناس) sıfatıdır: "onlardan bir kısmı da bundan aşağıdır."
+7|169|4-5|في محل رفع نعت|5|cumle|Cedvel'e göre ورثوا الكتاب cümlesi nekre olan خلف'in sıfatıdır.
+7|169|6-9|في محل نصب حال|6|cumle|Cedvel'e göre يأخذون عرض هذا الأدنى cümlesi ورثوا'nun fâilinden hâldir; istînâf olması da caizdir.|استئنافية لا محل لها
+7|169|الأدنى|بدل|5|isim|Cedvel'e göre işaret ismi هذا'dan bedel ya da atf-ı beyândır; mecrûrdur.
+7|169|23-29|بدل|6|isim|Cedvel'e göre أن لا يقولوا… masdar-ı müevveli ميثاق'tan bedel (ya da atf-ı beyân) olarak mahallen merfûdur.
+7|169|32|بمحذوف صلة|5|muteallak|Cedvel'e göre فيه, ism-i mevsûl ما'nın sılasına bağlıdır.
+7|169|36|باسم مذكور|5|muteallak|Cedvel'e göre للذين, ism-i tafdîl خير'e bağlıdır.
+7|170|5-9|في محل رفع خبر|6|cumle|Cedvel'e göre إنا لا نضيع أجر المصلحين cümlesi والذين يمسكون mübtedâsının haberidir; râbıt zamir yerine zahir isim (المصلحين) konmuştur.
