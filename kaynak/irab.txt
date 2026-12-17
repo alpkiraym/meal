@@ -639,3 +639,44 @@
 7|77|صالح|منادى|4|isim|Müfred alem münâdâdır; zamme üzere mebnî, mahallen mansûbdur.
 7|78|جاثمين|خبر كان|6|isim|Cedvel'e göre أصبح'in haberidir. أصبح tâm sayılırsa (sabaha girdiler) hâl olur; o yüzden hâl şık yapılmadı.|حال
 7|79|5-8|جواب القسم لا محل لها|5|cumle|Cedvel'e göre لقد أبلغتكم رسالة ربي takdir edilen yeminin cevabıdır; yemin cümlesi de nidânın cevabıdır.
+7|80|ولوطا|مفعول به|6|isim|Cedvel'e göre takdir edilen اذكر fiilinin mef'ûlüdür. Burada أرسلنا takdir edilmez: إذ قال zarfı, gönderilişin o sözü söylediği vakitte olmadığını gösterir.
+7|80|إذ|بدل|6|isim|Cedvel'e göre zaman bildiren إذ, لوطا'dan bedeldir (bedel-i iştimâl) ve mahallen mansûbdur.
+7|80|أحد|فاعل|5|isim|Cedvel'e göre من zâiddir; أحد lafzen mecrûr, mahallen merfû olarak سبق fiilinin fâilidir.
+7|80|6-12|في محل نصب حال|6|cumle|Cedvel'e göre ما سبقكم بها من أحد… cümlesi ya تأتون'un fâilinden (onu ilk siz yaparak), ya الفاحشة'den (sizden önce yapılmamış hâlde) hâldir. İstînâf olması da caizdir.|استئنافية لا محل لها
+7|80|بها|بمحذوف حال|6|muteallak|Cedvel'e göre بها, أحد'dan hâl olan hazfedilmiş kelimeye bağlıdır: "onu işleyerek (size kimse öncü olmadı)."
+7|81|شهوة|مفعول لأجله|6|isim|Cedvel'e göre mef'ûl lehdir (şehvet için). Hâl yerinde masdar (şehvetle) ya da تأتون "arzularsınız" anlamında alınırsa mef'ûl-i mutlak olması da söylenir.|حال;مفعول مطلق
+7|81|4-6|بمحذوف حال|5|muteallak|Cedvel'e göre من دون النساء hâldir: ya الرجال'den ya fâilden ("kadınları bırakarak").
+7|82|جواب|خبر كان|6|isim|Cedvel'e göre كان'ın öne geçmiş haberidir (mansûb); ismi إلا'dan sonraki masdar-ı müevvel أن قالوا'dır (muahhar). 5. âyetteki دعواهم'in tersine burada haber öne alınmıştır.|اسم كان
+7|82|5-6|اسم كان|6|isim|Cedvel'e göre أن قالوا masdar-ı müevveli كان'ın muahhar ismi olarak mahallen merfûdur; haber öne geçmiş جواب'tır.
+7|82|12|في محل رفع نعت|5|cumle|يتطهرون cümlesi nekre olan أناس'ın sıfatıdır.
+7|83|امرأته|مستثنى|4|isim|إلا ile istisnâ edilmiş müstesnâdır; tam ve müsbet kelâmda mansûbdur.
+7|83|4-6|استئنافية لا محل لها|6|cumle|Cedvel'e göre كانت من الغابرين cümlesi beyânî bir istînâftır: karısının neden kurtulmadığını açıklar.
+7|84|وأمطرنا|حالية|6|vav|Cedvel'e göre bu vâv hâliyyedir (takdir edilen قد ile): yağmur kurtuluştan önce gelmiştir. İstînâf olması da caizdir.|استئنافية
+7|84|1|بالفعل المذكور|6|muteallak|Cedvel'e göre عليهم, أمطرنا fiiline bağlıdır; fiil "gönderdik" (أرسلنا) anlamını tazammun eder.
+7|84|كيف|خبر كان|6|isim|Cedvel'e göre soru ismi كيف, كان'ın öne geçmiş haberi olarak mahallen mansûbdur; ismi عاقبة'dir.
+7|84|5-7|في محل نصب مفعول به|6|cumle|Cedvel'e göre كان عاقبة المجرمين cümlesi انظر fiilinin mef'ûlüdür; fiil istifham (كيف) yüzünden lafzen amelden alıkonmuştur (ta'lîk).
+7|85|19-21|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فأوفوا الكيل والميزان cümlesi takdir edilen bir şartın cevabıdır (إن آمنتم بالبينة فأوفوا). ف'nin sebebi sonuca bağlayıp emri haber cümlesine atfetmesi de caizdir.
+7|85|أشياءهم|مفعول به ثان|5|isim|بخس iki mef'ûl alır: الناس birincisi, أشياءهم ikincisidir.
+7|85|32-34|تعليلية لا محل لها|6|cumle|Cedvel'e göre ذلكم خير لكم cümlesi ta'lîliyyedir; şartın (إن كنتم مؤمنين) cevabı hazfedilmiştir. Ma'tûflar arasına giren i'tirâziyye olması da caizdir.|اعتراضية لا محل لها
+7|86|بكل|بالفعل المذكور|6|muteallak|Cedvel'e göre بكل صراط, تقعدوا fiiline bağlıdır (bâ ilsâk ya da zarfiyye). Bâ beraberlik anlamında alınırsa fâilden hâl olur; o yüzden o şık konmadı.|بمحذوف حال
+7|86|4|في محل نصب حال|5|cumle|Cedvel'e göre توعدون cümlesi تقعدوا'nun fâilinden hâldir: "tehdit ederek oturmayın."
+7|86|من|مفعول به|5|isim|Cedvel'e göre ism-i mevsûl من, تصدون fiilinin mef'ûlüdür; mahallen mansûbdur.
+7|86|إذ|ظرف|6|isim|Cedvel'e göre إذ zarftır ve اذكروا'nın hazfedilmiş mef'ûlüne (نعمة الله) bağlıdır. Doğrudan اذكروا'nın mef'ûlü olması da caizdir; o yüzden mef'ûl bih şık yapılmadı.|مفعول به
+7|87|3|بمحذوف نعت|5|muteallak|Cedvel'e göre منكم, طائفة'nin sıfatına bağlıdır; ikinci طائفة'nin sıfatı buna delâletle hazfedilmiştir.
+7|87|4-7|في محل نصب خبر كان|5|cumle|Cedvel'e göre آمنوا بالذي أرسلت به cümlesi كان'ın haberidir; ismi طائفة'dir.
+7|87|11|في محل جزم جواب الشرط|5|cumle|فاصبروا cümlesi إن şartının cevabıdır ve ف ile geldiği için mahallen meczûmdur.
+7|87|16-18|في محل نصب حال|6|cumle|Cedvel'e göre وهو خير الحاكمين cümlesi hâldir (vâv hâliyye); beyânî istînâf olması da caizdir.|استئنافية لا محل لها
+7|88|7-8|اعتراضية لا محل لها|6|cumle|Cedvel'e göre يا شعيب nidâsı, yemin cevabı ile ma'tûfu arasına tehdit için girmiş i'tirâziyyedir.
+7|88|والذين|معطوف|5|isim|Cedvel'e göre نخرجنك'teki mef'ûl zamirine (ك) atfedilmiştir, mahallen mansûbdur.
+7|88|16-17|بمحذوف حال|6|muteallak|Cedvel'e göre تعود tâm alınırsa في ملتنا fâilden hâldir. Nâkıs (تصيرن) alınırsa haberin yerini tutar; o yüzden o şık konmadı.|بمحذوف خبر
+7|88|19|حالية|6|vav|Cedvel (Zemahşerî'ye uyarak) bu vâvı hâliyye sayar: "istemesek de mi (döneceğiz)?" Ebû Hayyân ise hazfedilmiş bir hâle atfeden âtıfe vâvı der; o yüzden âtıfe şık yapılmadı.|عاطفة
+7|89|4|مفعول به|6|isim|Cedvel'e göre افترينا'nın mef'ûlüdür. افترى "yalan söyledi" anlamını tazammun ederse mef'ûl-i mutlak olur.|مفعول مطلق
+7|89|5-8|استئنافية لا محل لها|6|cumle|Cedvel'e göre إن عدنا في ملتكم şart cümlesi beyânî istînâftır; şartın cevabı hazfedilmiştir, önceki قد افترينا ona delâlet eder.
+7|89|17-18|فاعل|6|isim|Cedvel'e göre يكون burada tâmdır ("yaraşır"); أن نعود masdar-ı müevveli onun fâilidir.|اسم كان
+7|89|علما|تمييز|5|isim|Cedvel'e göre fâilden çevrilmiş (muhavvel) temyîzdir: "Rabbimizin ilmi her şeyi kuşattı."
+7|89|38|بالفعل المذكور|6|muteallak|Cedvel'e göre بالحق, افتح fiiline bağlıdır; fiil "hükmet" (احكم) anlamını tazammun eder.
+7|90|لئن|موطئة للقسم|5|lam|Lâm-ı muvatti'edir: hazfedilmiş yemini haber verir. Şart ile yemin bir araya geldiği için cevap yeminindir (إنكم… لخاسرون); şartın cevabı hazfedilmiştir.
+7|90|9-11|جواب القسم لا محل لها|5|cumle|Cedvel'e göre إنكم إذا لخاسرون yemin cevabıdır; şartın cevabı hazfedilmiştir ve yemin cevabı ona delâlet eder.|جواب الشرط لا محل لها
+7|92|3-6|في محل رفع خبر|6|cumle|Cedvel'e göre كأن لم يغنوا فيها cümlesi الذين mübtedâsının haberidir. كأنْ hafifletilmiştir; ismi (كأنهم) hazfedilmiş, لم يغنوا onun haberidir.
+7|93|11|حال|6|isim|Cedvel'e göre soru ismi كيف, آسى fiilinin fâilinden hâl olarak mahallen mansûbdur.
+7|93|11-15|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فكيف آسى… cümlesi takdir edilen şartın cevabıdır: "(İman etmediyseniz) nasıl üzüleyim?"
