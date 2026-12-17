@@ -498,3 +498,43 @@
 7|30|وفريقا|مفعول به|6|isim|Cedvel'e göre hazfedilmiş bir fiilin (أضلّ) mef'ûlüdür; ardından gelen حق عليهم الضلالة bu takdiri açıklar.
 7|30|6-9|تعليلية لا محل لها|5|cumle|Cedvel'e göre إنهم اتخذوا الشياطين أولياء cümlesi, sapıklığın onlara hak olmasının gerekçesidir.
 7|30|10-11|بمحذوف نعت|5|muteallak|Cedvel'e göre من دون الله, أولياء'nın sıfatı olan hazfedilmiş kelimeye bağlıdır.
+7|32|خالصة|حال|6|isim|Cedvel'e göre hazfedilmiş haberde gizli olan zamirden hâldir: "O nimetler kıyamet günü (yalnız onlara) has olarak onlarındır."
+7|32|15-16|بالفعل المذكور|6|muteallak|Cedvel'e göre في الحياة, آمنوا fiiline bağlıdır. للذين'in bağlandığı hazfedilmiş habere bağlanması da caizdir; o yüzden o şık konmadı.|بمحذوف خبر
+7|32|25|في محل جر نعت|4|cumle|يعلمون cümlesi nekre olan قوم'in sıfatıdır; mevsûf mecrûr olduğu için mahallen mecrûrdur.
+7|33|إنما|كافة|4|ma|إنما'daki ما kâffedir: إنّ'yi amelden alıkoyar ve hasr anlamı katar; ardından fiil cümlesi gelebilir.
+7|33|ما#1|موصولة|5|ma|Cedvel'e göre ism-i mevsûldür ve الفواحش'ten bedel olarak mahallen mansûbdur; sılası ظهر منها'dır.
+7|33|14-15|معطوف|6|isim|Cedvel'e göre وأن تشركوا masdar-ı müevveli البغي'ye atfedilmiş olarak mahallen mansûbdur. Hazfedilmiş bir حرّم fiilinin mef'ûlü olması da söylenir; o yüzden mef'ûl bih şık yapılmadı.|مفعول به
+7|33|12-13|بمحذوف حال|5|muteallak|Cedvel'e göre بغير الحق, البغي'den hâl olan hazfedilmiş kelimeye bağlıdır: "haksız yere saldırı."
+7|34|ساعة|ظرف|4|isim|Zaman zarfıdır, يستأخرون fiiline bağlıdır: "bir an bile geri kalamazlar."
+7|35|إما|زائدة|5|ma|إمّا = إنْ (şart) + ما (zâide). Zâid ما şartı pekiştirir; bu yüzden fiil te'kîd nûnu almıştır (يأتينّكم).
+7|35|7-9|في محل رفع نعت|6|cumle|Cedvel'e göre يقصون عليكم آياتي cümlesi رسل'in ikinci sıfatıdır. Nekre sıfatla belirginleştiği için hâl olması da caizdir; o yüzden hâl şık yapılmadı.|في محل نصب حال
+7|35|10-18|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فمن اتقى… şart cümlesi bütünüyle إمّا'daki إنْ şartının cevabıdır ve ف ile geldiği için mahallen meczûmdur. İçinde ikinci bir şart (من) ve onun cevabı vardır.
+7|35|فلا|نافية|6|la|Cedvel'e göre amelsiz (mühmel) nefy harfidir; خوف mübtedâ, عليهم haberdir. Leyse gibi amel ettiği de söylenir; o yüzden o şık konmadı.|عاملة عمل ليس
+7|36|أولئك|مبتدأ|6|isim|Cedvel'e göre ikinci bir mübtedâdır; أولئك أصحاب النار cümlesi الذين'in haberidir. الذين'den bedel olması da caizdir; o zaman haber أصحاب olur.|بدل
+7|36|8-10|في محل نصب حال|6|cumle|Cedvel'e göre هم فيها خالدون cümlesi أصحاب'tan hâldir; hâlin âmili işaret isminin taşıdığı fiil anlamıdır.
+7|37|ممن|باسم مذكور|6|muteallak|من حرف-i cerri ve mevsûl من, ism-i tafdîl olan أظلم'e bağlıdır: "…kimseden daha zalim."
+7|37|كذبا|مفعول به|6|isim|Cedvel'e göre افترى'nın mef'ûlüdür. افتراء ile كذب eş anlamlı olduğundan mef'ûl-i mutlak olması, ya da hâl yerinde masdar olması da söylenir.|مفعول مطلق;حال
+7|37|13-14|بمحذوف حال|5|muteallak|Cedvel'e göre من الكتاب, نصيب'ten hâl olan hazfedilmiş kelimeye bağlıdır: "yazılmış (takdir edilmiş) olandan payları."
+7|37|19|في محل نصب حال|5|cumle|Cedvel'e göre يتوفونهم cümlesi رسلنا'dan hâldir: "canlarını alırlarken elçilerimiz gelince."
+7|37|أين|بمحذوف خبر|5|muteallak|Cedvel'e göre أين mekân zarfı olan soru ismidir, mahallen mansûbdur ve öne geçmiş hazfedilmiş habere bağlıdır; muahhar mübtedâ ism-i mevsûl ما'dır.
+7|38|2-3|بالفعل المذكور|6|muteallak|Cedvel'e göre في أمم, ادخلوا fiiline bağlıdır; burada في "beraberlik" anlamındadır (ümmetlerle birlikte). Bu yüzden في النار da aynı fiile bağlanabilmiştir.
+7|38|4-7|في محل جر نعت|5|cumle|Cedvel'e göre قد خلت من قبلكم cümlesi nekre olan أمم'in sıfatıdır; mahallen mecrûrdur.
+7|38|8-9|بمحذوف نعت|5|muteallak|Cedvel'e göre من الجن, أمم'in sıfatı olan hazfedilmiş kelimeye bağlıdır.
+7|38|كلما|بالفعل المذكور|6|muteallak|Cedvel'e göre كلّما şart anlamı taşıyan bir zaman zarfıdır ("her ne zaman") ve cevaptaki لعنت fiiline bağlıdır.
+7|38|32-33|بمحذوف نعت|6|muteallak|Cedvel'e göre من النار, عذابا'nın ikinci sıfatına bağlıdır. عذابا sıfat aldığı için ondan hâl olması da caizdir; o yüzden hâl şık yapılmadı.|بمحذوف حال
+7|38|فآتهم|عاطفة|6|fa|Cedvel'e göre bu ف sebebi sonuca bağlar ve فآتهم cümlesi nidâ cevabına atfedilir. Takdir edilen bir şartın cevabı (إن كانوا يستحقون فآتهم) olması da caizdir; o yüzden o şık konmadı.|رابطة لجواب الشرط
+7|39|8|اسم كان|6|isim|Cedvel'e göre من zâiddir; فضل lafzen mecrûr, mahallen merfû olarak كان'ın muahhar ismidir. Haber öne geçmiş لكم'dir.
+7|39|علينا|باسم مذكور|6|muteallak|Cedvel'e göre علينا, فضل kelimesine bağlıdır: "bize karşı hiçbir üstünlüğünüz yoktu."
+7|40|6-10|في محل رفع خبر إنّ|4|cumle|لا تفتح لهم أبواب السماء cümlesi إنّ'nin haberidir; ismi الذين'dir.
+7|40|وكذلك|استئنافية|6|vav|Cedvel'e göre bu و istînâfiyyedir; i'tirâziyye olduğu da söylenir.|اعتراضية
+7|41|1-2|بمحذوف حال|6|muteallak|Cedvel'e göre من جهنم aslında مهاد'ın sıfatıdır; nekreden önce geldiği için hâle dönüşmüştür.|بمحذوف نعت
+7|41|4-5|بمحذوف خبر|4|muteallak|ومن فوقهم öne geçmiş haberin bağlandığı hazfedilmiş kelimeye müteallıktır; muahhar mübtedâ غواش'tır.
+7|41|0-3|استئنافية لا محل لها|6|cumle|Cedvel'e göre لهم من جهنم مهاد cümlesi istînâfiyyedir. المجرمين'den hâl olması da caizdir; o yüzden hâl şık yapılmadı.|في محل نصب حال
+7|42|4-8|اعتراضية لا محل لها|6|cumle|Cedvel'e göre لا نكلف نفسا إلا وسعها cümlesi, mübtedâ (الذين آمنوا) ile haberi (أولئك أصحاب الجنة) arasına giren i'tirâziyyedir. Âid zamir takdir edilerek haber olması da caizdir; o yüzden haber şıkkı konmadı.|في محل رفع خبر
+7|42|وسعها|مفعول به ثان|5|isim|Cedvel'e göre نكلف fiilinin ikinci mef'ûlüdür; birincisi نفسا'dır. إلا hasr harfidir, istisnâ amel etmez.
+7|43|2-3|بمحذوف صلة|5|muteallak|Cedvel'e göre في صدورهم, ism-i mevsûl ما'nın sılası olan hazfedilmiş kelimeye bağlıdır.
+7|43|6-9|في محل نصب حال|5|cumle|Cedvel'e göre تجري من تحتهم الأنهار cümlesi صدورهم'deki zamirden hâldir.
+7|43|لنهتدي|لام الجحود|5|lam|Olumsuz كان'dan (ما كنا) sonra gelen cuhûd lâmıdır; fiil gizli أنْ ile mansûbdur ve masdar, كان'ın hazfedilmiş haberine bağlanır.
+7|43|20-22|مبتدأ|6|isim|Cedvel'e göre لولا'dan sonra gelen أن هدانا الله masdar-ı müevveli mahallen merfû mübtedâdır; haberi vücûben hazfedilmiştir (موجودة).
+7|43|29|تفسيرية|6|in|Cedvel'e göre tefsîr harfidir: nidânın içeriğini açıklar. Hafifletilmiş أنّ olup isminin zamîr-i şe'n olması da söylenir; o yüzden o şık konmadı.|مخففة من الثقيلة
+7|43|الجنة|بدل|6|isim|Cedvel'e göre işaret ismi تلكم'den bedel (ya da atf-ı beyân) olup merfûdur; haber أورثتموها cümlesidir. الجنة'nin haber, sonraki cümlenin hâl olması da caizdir; o yüzden haber şık yapılmadı.|خبر
