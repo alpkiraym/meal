@@ -670,3 +670,52 @@
 11|2|0|مصدرية|6|in|Cedvel'e göre ألا تعبدوا'daki أنْ masdariyyedir; masdar-ı müevvel hazfedilmiş bir harfle (بألا / لئلا) فصّلت'e müteallıktır. Şe'n zamirli muhaffefe (lâ nâhiye ile) ya da Ebû Hayyân'ın tercihiyle tefsîriyye olması da söylenir.|مخففة من الثقيلة;تفسيرية
 11|3|6-8|جواب الشرط لا محل لها|6|cumle|Cedvel'e göre يمتعكم… cümlesi, fâ almamış olarak takdir edilen bir şartın cevabıdır (إن تتوبوا يمتعكم); bu yüzden fiil meczûmdur.
 11|4|3|عاطفة|5|vav|Cedvel'e göre وهو على كل شيء قدير'deki vav âtıfedir; hâliyye olup cümlenin (âmili istikrar olmak üzere) lafza-i celâlden hâl olması da söylenir.|حالية
+11|6|2|مبتدأ|5|isim|Cedvel'e göre دابة, zâid من ile lafzen mecrûr, mahallen merfû' mübtedâdır; haberi على الله رزقها cümlesidir (nekre olduğu hâlde nefy siyakında umum ifade eder).
+11|7|13-15|في محل نصب مفعول به|6|cumle|Cedvel'e göre أيكم أحسن عملا cümlesi, ilim anlamı taşıyan يبلو fiilinin istifhâmla amelden alıkonmuş (ta'lîk) ikinci mef'ûlü yerindedir (Zemahşerî, Ebû Hayyân). İbn Hişâm bu tahrici reddeder; ona göre cümle istînâfiyyedir.|استئنافية لا محل لها
+11|7|15|تمييز|4|isim|Cedvel'e göre عملا, أحسن ism-i tafdîlinden sonra gelen temyîzdir.
+11|7|16|موطئة للقسم|4|lam|Cedvel'e göre ولئن قلت'teki lâm, kasem için zemin hazırlayan muvatti'e lâmdır; ليقولن cümlesi kasemin cevabıdır, şartın cevabı buna delâletle hazfedilmiştir.
+11|10|10-12|في محل نصب حال|6|cumle|Cedvel'e göre إنه لفرح فخور cümlesi, mecrûr zamirden (عنّي) önceki cümlenin anlamını pekiştiren hâl-i müekkidedir; istînâfiyye olması da söylenir.|استئنافية لا محل لها
+11|11|1|مستثنى|5|isim|Cedvel'e göre الذين, önceki âyetteki cins ifade eden الإنسان'dan muttasıl istisnâ ile mansûb müstesnâdır; insanla belirli bir kişi kastedilirse istisnâ munkatı' olur, إلا لكن anlamında da olabilir.|مبتدأ
+11|13|8|نعت|5|isim|Cedvel'e göre مفتريات, عشر'in sıfatıdır (mecrûr); izafetle tahsis edilmiş nekre olan عشر'den mansûb hâl olarak da okunabilir.|حال
+11|14|13-15|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فهل أنتم مسلمون cümlesi mukadder bir şartın cevabıdır: "Kur'ân Allah'ın ilmiyle indirildiyse artık müslüman olur musunuz?" Şart ve cevabın birlikte haber olması da söylenir.
+11|16|9|مصدرية|5|ma|Cedvel'e göre وحبط ما صنعوا'daki mâ masdariyyedir, masdar-ı müevvel حبط'ın fâilidir; ism-i mevsûl (fâil, âid mahzûf) olması da söylenir.|موصولة
+11|17|0|مبتدأ|5|isim|Cedvel'e göre أفمن'deki من ism-i mevsûl mübtedâdır; haberi hazfedilmiştir: "Rabbinden bir delil üzere olan kimse, öyle olmayan gibi midir?"
+11|17|11|معطوف|5|isim|Cedvel'e göre كتاب موسى araya câr girmesine rağmen شاهد'e atfedilmiştir; ومن قبله'nin haber olduğu müstakil bir isim cümlesinin mübtedâsı olması da caizdir.|مبتدأ
+11|18|6|مفعول به|5|isim|Cedvel'e göre كذبا, افترى'nın mef'ûlüdür; كذب, iftirâ ile eş anlamlı olduğu için masdar yerine geçmiş mef'ûl-i mutlak olması (mef'ûl ise mahzûf) da söylenir.|مفعول مطلق
+11|19|0|نعت|6|isim|Cedvel'e göre âyetin başındaki الذين, önceki âyetteki الظالمين'in sıfatıdır. Öncekinden bedel, zem için mahzûf هم'in haberi ya da mahzûf أذمّ'nin mef'ûlü olması da söylenir.|بدل;خبر;مفعول به
+11|19|6|حال|4|isim|Cedvel'e göre عوجا hâl yerinde kullanılmış bir masdardır.
+11|20|17|نافية|5|ma|Cedvel'e göre ما كانوا يستطيعون'daki mâ nâfiyedir, cümle ta'lîliyyedir; Ukberî mâ'nın masdariyye-zarfiyye olmasını da caiz görür ("işitebildikleri müddetçe").|مصدرية ظرفية
+11|21|5|بالفعل المذكور|6|muteallak|Cedvel'e göre عنهم, "kayboldu, gaib oldu" anlamını tazammun eden ضلّ fiiline müteallıktır.
+11|22|1|اسم لا|6|isim|Cedvel cumhurun i'râbını tercih eder: لا nâfiye-i cinsiye, جرم onun ismidir; أنهم… masdar-ı müevveli hazfedilmiş في/من harfiyle lâ'nın haberine müteallıktır. جرم'in "sabit oldu" anlamında mâzî fiil ya da لا جرم'in "hakkan" anlamında mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+11|23|11-13|في محل نصب حال|5|cumle|Cedvel'e göre هم فيها خالدون cümlesi أصحاب'tan hâldir; أولئك'in ikinci haberi olması da söylenir.|في محل رفع خبر
+11|26|0|تفسيرية|5|in|Cedvel'e göre أن لا تعبدوا'daki أنْ tefsîriyyedir; ondan önce harfleri olmasa da söz anlamı taşıyan bir ifade (إني لكم نذير مبين: "sizi uyarırım") vardır.
+11|27|9|مفعول به ثان|5|isim|Cedvel'e göre بشرا, ilmî rü'yet fiili نرى'nın ikinci mef'ûlüdür; rü'yet basarî sayılırsa hâl olur.|حال
+11|27|18|ظرف|6|isim|Cedvel'e göre بادي الرأي, اتبعك'e müteallık zaman zarfıdır; نراك'e müteallık olması da söylenir. Lisânü'l-Arab'a göre "zâhir görüşte" anlamında nez'-i hâfızla (في بادي الرأي) mansûb sayılabilir.
+11|28|16|في محل نصب مفعول به|6|cumle|Cedvel'e göre أنلزمكموها cümlesi, "bana haber verin" anlamındaki أرأيتم'in ikinci mef'ûlü yerindedir; ilk mef'ûl (البيّنة) mahzûftur ve araya giren şart cümlesi i'tirâziyyedir.
+11|28|17|حالية|4|vav|Cedvel'e göre وأنتم لها كارهون'daki vav hâliyyedir; cümle mef'ûl olan muhatap zamirinden hâldir.
+11|30|4-5|بالفعل المذكور|6|muteallak|Cedvel'e göre من الله, "korur, men eder" anlamını tazammun eden ينصر fiiline müteallıktır.
+11|32|10-13|تفسيرية لا محل لها|6|cumle|Cedvel'e göre إن كنت من الصادقين cümlesi, cevabı فأتنا olan mukadder şartı açıklayan tefsîr cümlesidir; cevabı öncekinin delâletiyle hazfedilmiş istînâfî bir şart cümlesi olması da söylenir.|استئنافية لا محل لها
+11|35|10-11|باسم مذكور|5|muteallak|Cedvel'e göre مما تجرمون'daki masdar-ı müevvel من ile mecrûr olup بريء'e müteallıktır.
+11|36|12|رابطة لجواب الشرط|5|fa|Cedvel'e göre فلا تبتئس'teki fâ, mukadder bir şartın cevabına bağlayan fâdır: "Mü'minler az olunca üzülme."
+11|38|2|استئنافية|5|vav|Cedvel'e göre وكلما'daki vav istînâfiyyedir; hâliyye olup cümlenin hâl olması da söylenir. كلما ise şart anlamı taşıyan ve سخروا'ya müteallık zaman zarfıdır.|حالية
+11|39|2|مفعول به|6|isim|Cedvel'e göre من يأتيه'deki من, تعلمون'un mef'ûlü olan ism-i mevsûldür; istifhâm ismi olarak mübtedâ olması, istifhâm cümlesinin de تعلمون'un iki mef'ûlünün yerini tutması (sedde mesedd) da söylenir.|مبتدأ
+11|40|9-10|بمحذوف حال|5|muteallak|Cedvel'e göre من كل, زوجين'den hâldir (öne geçmiş sıfat); doğrudan احمل'e müteallık olması da söylenir.|بالفعل المذكور
+11|40|15|مستثنى|4|isim|Cedvel'e göre إلا من سبق عليه القول'deki من, وأهلك'ten istisnâ ile mansûb müstesnâdır.
+11|41|2|بالفعل المذكور|6|muteallak|Cedvel'e göre فيها, "girin" anlamını tazammun eden اركبوا fiiline müteallıktır.
+11|41|3-4|بمحذوف خبر|6|muteallak|Cedvel'e göre بسم الله, muahhar mübtedâ مجراها'nın mahzûf mukaddem haberine müteallıktır; cümle فيها'daki zamirden hâldir. Câr-mecrûrun اركبوا'nun fâilinden hâl olması ("Allah'ın adını anarak"), مجراها'nın da zaman/mekân zarfı ya da hâl olması da söylenir.|بمحذوف حال
+11|42|9|اعتراضية|6|vav|Cedvel'e göre وكان في معزل'deki vav i'tirâziyyedir, cümle nidâ ile ondan önceki arasına girmiştir; hâliyye olması da söylenir.|حالية
+11|42|12-13|في محل نصب مفعول به|6|cumle|Cedvel'e göre يا بنيّ cümlesi, mahzûf bir sözün (نادى يقول) mekûlü olarak mef'ûl yerindedir; نادى'deki nidâyı açıklayan tefsîr cümlesi olması da söylenir.|تفسيرية لا محل لها
+11|43|10|بمحذوف حال|6|muteallak|Cedvel'e göre اليوم, من أمر الله'tan hâle müteallıktır. عاصم'e bağlanamaz, çünkü o zaman (şibh-i muzâf olacağından) tenvînli gelmesi gerekirdi; لا'nın haberine bağlanması da caiz görülmüş, Ukberî bunu reddetmiştir.|بمحذوف خبر
+11|43|4-6|في محل جر نعت|4|cumle|Cedvel'e göre يعصمني من الماء cümlesi, nekre olan جبل'in sıfatıdır.
+11|44|17-18|باسم مذكور|6|muteallak|Cedvel'e göre للقوم, mahzûf fiilin mef'ûl-i mutlakı olan بعدا masdarına müteallıktır (Ebû Hayyân). Bunu kabul etmeyenler قيل'e bağlar; mahzûf bir mübtedânın (الدعاء) haberine müteallık olması da söylenir.|بالفعل المذكور;بمحذوف خبر
+11|44|16|مفعول مطلق|4|isim|Cedvel'e göre بعدا, beddua anlamında mahzûf bir fiilin (بعدوا / أبعدوا) mef'ûl-i mutlakıdır.
+11|49|15|استئنافية|5|fa|Cedvel'e göre فاصبر'deki fâ istînâfiyyedir; mukadder bir şartın cevabına bağlayan fâ olması ("tebliğde eziyet görürsen sabret") da söylenir.|رابطة لجواب الشرط
+11|50|0-1|بفعل محذوف|6|muteallak|Cedvel'e göre وإلى عاد, mukadder أرسلنا fiiline müteallıktır, cümle 25. âyetteki أرسلنا نوحا'ya atfedilmiştir. Câr-mecrûrun oradaki إلى قومه'ye atfı (müfred atfı) da caizdir, ancak ara uzun olduğu için ilki tercih edilir.|بالفعل المذكور
+11|52|7-10|جواب الشرط لا محل لها|5|cumle|Cedvel'e göre يرسل السماء… cümlesi, fâ almamış mukadder bir şartın cevabıdır; bu yüzden fiil meczûmdur.
+11|53|15|خبر كان|5|isim|Cedvel'e göre بمؤمنين, leyse gibi amel eden hicâzî mâ'nın haberidir; zâid bâ ile lafzen mecrûr, mahallen mansûbdur.
+11|53|10-11|بمحذوف حال|5|muteallak|Cedvel'e göre عن قولك, تاركي'deki zamirden hâle müteallıktır: "senin sözünden dolayı (sözüne dayanarak)".
+11|57|2|تعليلية|6|fa|Cedvel'e göre فقد أبلغتكم'deki fâ ta'lîliyyedir; şartın cevabı mahzûftur ("yüz çevirirseniz umursamam, çünkü tebliğ ettim"). Ta'lîl anlamı taşısa da cevaba bağlayan fâ olması da söylenir.|رابطة لجواب الشرط
+11|57|14|مفعول مطلق|5|isim|Cedvel'e göre شيئا, sıfat türünden olduğu için masdarın yerine geçmiş mef'ûl-i mutlaktır: "hiçbir zarar".
+11|58|10-13|استئنافية لا محل لها|6|cumle|Cedvel'e göre ونجيناهم من عذاب غليظ cümlesi istînâfiyyedir; ilk kurtuluş dünyada, ikincisi âhirette olduğundan şarta bağlanmaz ve لمّا'nın cevabına atfedilmez.|معطوفة لا محل لها
+11|60|11|مفعول به|6|isim|Cedvel'e göre ربهم, "inkâr ettiler" anlamını tazammun eden كفروا'nın mef'ûlüdür; önceki âyette de جحدوا, كفروا anlamını tazammun etmiştir.
+11|62|15|حالية|4|vav|Cedvel'e göre وإننا لفي شك'teki vav hâliyyedir; cümle تنهانا'daki mef'ûl zamirinden hâldir.
