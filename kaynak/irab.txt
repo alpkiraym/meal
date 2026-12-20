@@ -858,3 +858,46 @@
 15|84|3|موصولة|5|ma|Cedvel'e göre ما كانوا يكسبون'deki ما ism-i mevsûldür ve أغنى'nin fâilidir, âid mahzûftur. Masdariyye olması (masdar fâil olur) ya da nekre-i mevsûfe olması da söylenir.|مصدرية
 15|93|0|مصدرية|5|ma|Cedvel'e göre عما كانوا يعملون'deki ما masdariyyedir ve masdar-ı müevvel عن ile mecrûrdur; mevsûl olup âidin hazfedildiği de söylenir.|موصولة
 15|94|1|موصولة|6|ma|Cedvel'e göre بما تؤمر'deki ما mevsûldür; âid mahzûftur (تؤمره, cer harfi düşürülerek). Mechûl fiil ile masdar harfinden sarih masdar te'vil edilemeyeceği için masdariyye olması uygun görülmez.
+16|6|3|باسم مذكور|6|muteallak|Cedvel'e göre حين zarfı جمال kelimesine müteallıktır; جمال'in mahzûf sıfatına müteallık olması da söylenir.|بمحذوف نعت
+16|7|4-9|في محل جر نعت|5|cumle|Cedvel'e göre لم تكونوا بالغيه إلا بشق الأنفس cümlesi بلد'in sıfatıdır, mecrûr mahallindedir; بشق ise بالغيه'deki gizli zamirden hâldir.
+16|8|0|مفعول به|6|isim|Cedvel'e göre الخيل, önceki âyetteki الأنعام gibi mahzûf bir fiilin (خلق) mef'ûlüdür; الأنعام'a ma'tûf olarak mansûb olması da caizdir.|معطوف
+16|10|6-8|في محل نصب نعت|5|cumle|Cedvel'e göre لكم منه شراب cümlesi ماء'nın sıfatıdır; suyun faydasını açıklayan beyânî istînâf olması da söylenir.|استئنافية لا محل لها
+16|14|12-15|اعتراضية لا محل لها|6|cumle|Cedvel'e göre وترى الفلك مواخر فيه cümlesi, لتأكلوا ile ولتبتغوا ta'lîlleri arasına girmiş i'tirâziyye cümledir; vav da i'tirâz vav'ıdır.
+16|15|4-5|مفعول لأجله|6|isim|Cedvel'e göre أن تميد masdar-ı müevveli bir muzâfın hazfıyla mef'ûlün lehtir: sizi sarsmasından korunmak için (مخافة أن تميد). ألقى da خلق anlamını tazmin etmiştir.
+16|21|5-6|في محل نصب مفعول به|6|cumle|Cedvel'e göre أيان يبعثون cümlesi, istifhâmla ta'lîk edilmiş يشعرون fiilinin mef'ûlüdür; nez'-i hâfızla mansûb olması da söylenir.
+16|25|13|تمييز|6|isim|Cedvel'e göre ساء zemm fiilidir, fâili gizli zamirdir; ما nekredir ve bu fâil zamirini açıklayan temyîzdir. يزرون cümlesi ما'nın sıfatıdır.
+16|28|0|نعت|6|isim|Cedvel'e göre الذين تتوفاهم…, önceki âyetteki الكافرين'in sıfatıdır. Zem üzere vücûben mahzûf mübtedânın haberi olması ya da Ahfeş'e göre mübtedâ (haberi فألقوا, fâ zâide) olması da söylenir.|خبر,مبتدأ
+16|38|2|مفعول مطلق|6|isim|Cedvel'e göre جهد أيمانهم masdar yerine geçen ve türünü bildiren mef'ûl-i mutlaktır (yeminlerinin en kuvvetlisiyle yemin ettiler).
+16|39|0|بفعل محذوف|6|muteallak|Cedvel'e göre ليبين'deki masdar-ı müevvel, önceki âyetten anlaşılan takdirî يبعثهم fiiline müteallıktır; lâm ta'lîl içindir.
+16|41|11|مفعول به ثان|6|isim|Cedvel'e göre حسنة, نعطينّ anlamı tazmin edilmiş لنبوئنهم fiilinin ikinci mef'ûlüdür. Ebû Hayyân'ın onu masdar yerine geçen mef'ûl-i mutlak (tebvi'e hasene) saydığı da nakledilir.|مفعول مطلق
+16|43|11-14|اعتراضية لا محل لها|6|cumle|Cedvel'e göre إن كنتم لا تعلمون şart cümlesi, sonraki âyetteki بالبينات câr-mecrûru ile müteallakı arasına giren i'tirâziyyedir; cevabı mahzûftur.
+16|44|0|بالفعل المذكور|6|muteallak|Cedvel'e göre بالبينات önceki âyetteki نوحي fiiline müteallıktır. رجالا'nın mahzûf sıfatına, أرسلنا'ya ya da إلا'dan sonra takdir edilen أرسلناهم'e müteallık olması da söylenir.|بمحذوف نعت,بفعل محذوف
+16|53|0|موصولة|6|ma|Cedvel'e göre وما بكم من نعمة'deki ما mevsûldür ve mübtedâdır; fâ'nın girmesi ما'nın şarta benzemesindendir (zâide). Şart ismi sayılmaz, çünkü o zaman bir fiil takdiri gerekir.
+16|55|0|لام العاقبة|5|lam|Cedvel'e göre ليكفروا'daki lâm âkıbet (sayrûret) lâmıdır; masdar-ı müevvel يشركون'a müteallıktır. Ta'lîl lâmı olduğu da söylenir.|لام التعليل
+16|59|0-7|في محل نصب حال|6|cumle|Cedvel'e göre يتوارى من القوم… cümlesi كظيم'deki zamirden hâldir; هو mübtedâsının ikinci haberi ya da beyânî istînâf olması da söylenir.|في محل رفع خبر,استئنافية لا محل لها
+16|62|7-9|بدل|6|isim|Cedvel'e göre أن لهم الحسنى masdar-ı müevveli الكذب'den bedeldir; hazfedilmiş bâ ile mecrûr olup الكذب'e müteallık olması da söylenir.
+16|63|13|باسم مذكور|6|muteallak|Cedvel'e göre اليوم zarfı (geçmiş ya da şimdiki zaman kastedilince) ولي kelimesine müteallıktır; kıyâmet günü kastedilirse وليهم'deki zamirden mahzûf bir hâle müteallık olur.|بمحذوف حال
+16|64|10|مفعول لأجله|6|isim|Cedvel'e göre وهدى, âmili mahzûf olan (أنزلناه) mef'ûlün lehtir; لتبين'deki masdar-ı müevvele atfedilmez.
+16|67|0-1|بمحذوف خبر|6|muteallak|Cedvel'e göre ومن ثمرات, takdir edilen bir mübtedânın (ثمر) haberine müteallıktır; تتخذون cümlesi bu mahzûf mübtedânın sıfatıdır. Ebû Hayyân'ın onu نسقيكم'e bağladığı da nakledilir.|بالفعل المذكور
+16|68|4|تفسيرية|5|in|Cedvel'e göre أن اتخذي'deki أن tefsîriyyedir, çünkü أوحى söz anlamı taşır; masdariyye olması da söylenir.|مصدرية
+16|70|15|مفعول به|6|isim|Cedvel'e göre شيئا, علم masdarının mef'ûlüdür (bilgiden sonra bir şeyi bilmemek için); يعلم'in mef'ûlü ise gizli zamirdir.
+16|73|12|مفعول مطلق|6|isim|Cedvel'e göre شيئا masdar yerine geçen mef'ûl-i mutlaktır (hiçbir surette malik olamazlar). رزقا masdarının mef'ûlü olduğu, Süyûtî'nin ise onu رزقا'dan bedel saydığı da nakledilir.|مفعول به,بدل
+16|75|17|حال|6|isim|Cedvel'e göre سرا hâl yerinde masdardır (gizlice infak eder); masdar yerine geçen mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+16|76|25|عاطفة|6|vav|Cedvel'e göre وهو على صراط مستقيم'deki vav âtıfedir; hâliyye olup cümlenin hâl olması da söylenir.|حالية
+16|82|2-5|تعليلية لا محل لها|6|cumle|Cedvel'e göre فإنما عليك البلاغ المبين cümlesi mahzûf cevabın (sana kınama yoktur) ta'lîlidir; mahalli yoktur.
+16|83|5-6|في محل نصب حال|5|cumle|Cedvel'e göre وأكثرهم الكافرون cümlesi ينكرون'un fâilinden te'kîd ifade eden hâldir; vav hâliyyedir.
+16|85|5-7|في محل رفع خبر|6|cumle|Cedvel'e göre لا يخفف عنهم cümlesi mahzûf bir mübtedânın (هو, yani azap) haberidir; bu isim cümlesi إذا'nın cevabıdır. Muzâri' cevap fâ almadığı için fâ'nın girişi böyle açıklanır.
+16|86|17-18|في محل نصب مفعول به|6|cumle|Cedvel'e göre إنكم لكاذبون cümlesi القول masdarının mekûlüdür, mahallen mansûbtur; القول'ü açıklayan tefsîriyye olması da söylenir.|تفسيرية لا محل لها
+16|89|17|مفعول لأجله|5|isim|Cedvel'e göre تبيانا mef'ûlün lehtir; hâl yerinde masdar (açıklayıcı olarak) olması da söylenir.|حال
+16|92|8|حال|6|isim|Cedvel'e göre أنكاثا, غزلها'dan hâldir. Zeccâc'a göre نقضت ile anlamca örtüştüğü için masdar yerine geçen mef'ûl-i mutlaktır.|مفعول مطلق
+16|92|16-19|في محل نصب خبر كان|6|cumle|Cedvel'e göre هي أربى من أمة isim cümlesi تكون'un haberidir; Basralılar هي'yi burada fasl zamiri saymaz.
+16|97|3-4|حال|6|isim|Cedvel'e göre من ذكر, عمل'in fâilinden hâldir; mevsûl من'i açıklayan temyîz olması da söylenir.|تمييز
+16|102|10|معطوف|6|isim|Cedvel'e göre وهدى, ليثبت'teki masdar-ı müevvele atfedilmiştir ve mahallen mecrûrdur; mahzûf mübtedânın (هو) haberi olması da söylenir.|خبر
+16|103|7-11|استئنافية لا محل لها|6|cumle|Cedvel'e göre لسان الذي يلحدون إليه أعجمي cümlesi Zemahşerî'nin görüşüyle istînâfiyyedir; Ebû Hayyân onu يقولون'un fâilinden hâl sayar.|في محل نصب حال
+16|106|16|تمييز|5|isim|Cedvel'e göre صدرا temyîzdir; شرح fiili طاب anlamını tazmin etmiştir (küfre gönül açan).
+16|109|0|نافية للجنس|5|la|Cedvel'e göre لا جرم'deki لا cinsi nefyeden لا'dır, جرم ismidir; أنهم… masdarı hazfedilmiş في ile mecrûr olup لا'nın haberine müteallıktır.
+16|111|4-6|في محل رفع نعت|6|cumle|Cedvel'e göre تجادل عن نفسها cümlesi كل نفس'in sıfatıdır; hâl olması da söylenir.|في محل نصب حال
+16|112|7-8|في محل نصب خبر كان|6|cumle|Cedvel'e göre يأتيها رزقها cümlesi كانت'in üçüncü haberidir; آمنة'deki zamirden hâl olması da söylenir.|في محل نصب حال
+16|115|16|زائدة|5|la|Cedvel'e göre ولا عاد'daki لا, olumsuzluğu pekiştirmek için gelmiş zâide لا'dır; غير باغ hâldir.
+16|126|7|موطئة للقسم|5|lam|Cedvel'e göre ولئن'deki lâm muvatti'edir (yemine hazırlayan); لهو خير cümlesi yeminin cevabıdır ve şartın cevabı ona delâlet ettiği için hazfedilmiştir.
+16|126|9-11|جواب القسم لا محل لها|6|cumle|Cedvel'e göre لهو خير للصابرين cümlesi takdir edilen yeminin cevabıdır; şartın cevabı buna delâlet ettiği için mahzûftur.
