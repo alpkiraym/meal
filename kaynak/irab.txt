@@ -826,3 +826,35 @@
 14|37|19-20|في محل نصب مفعول به|6|cumle|Cedvel'e göre تهوي إليهم cümlesi اجعل'in ikinci mef'ûlüdür; cümlenin kendisi de takdir edilen şartın cevabıdır (إن تكرمهم فاجعل).
 14|44|22-25|جواب القسم لا محل لها|6|cumle|Cedvel'e göre ما لكم من زوال cümlesi أقسمتم fiilinin cevabıdır; أقسمتم cümlesi ise تكونوا'nun haberidir.
 14|52|3|بفعل محذوف|6|muteallak|Cedvel'e göre ولينذروا'daki masdar-ı müevvel mahzûf bir fiile (أنزل ذلك) müteallıktır ve mukadder bir illete atfedilir. للناس sıfat sayılırsa بلاغ'a müteallık olması da caizdir.|باسم مذكور
+15|2|0|كافة|5|ma|Cedvel'e göre ربما'daki ما kâffedir: رُبَّ harf-i cerrini amelden alıkoyar ve fiil cümlesine girmesini sağlar (kâffe ve mekfûfe).
+15|3|1|جواب الشرط لا محل لها|5|cumle|Cedvel'e göre يأكلوا talebin cevabı olarak meczûmdur; cümlesi takdir edilen şartın (إن تتركهم يأكلوا) fâsız cevabıdır ve mahalli yoktur.
+15|4|5|حالية|5|vav|Cedvel'e göre ولها'daki vav hâliyyedir; لها كتاب معلوم cümlesi قرية'den hâldir. Nekre olan zü'l-hâlden hâl gelmesini vav'ın varlığı mümkün kılar.
+15|8|4|بمحذوف حال|5|muteallak|Cedvel'e göre بالحق mahzûf bir hâle (الملائكة'den, hakla birlikte olarak) müteallıktır. ننزل fiiline müteallık olması (bâ isti'âne için) da söylenir; Zemahşerî ise onu mahzûf bir mef'ûl-i mutlakın sıfatı sayar.|بالفعل المذكور,بمحذوف نعت
+15|10|4-5|بمحذوف نعت|6|muteallak|Cedvel'e göre في شيع takdir edilen mef'ûlün sıfatına müteallıktır: أرسلنا رسلا في شيع الأولين.
+15|15|0-3|جواب الشرط لا محل لها|5|cumle|Cedvel'e göre لقالوا cümlesi bir önceki âyetteki lev'in (ولو فتحنا) cevabıdır; câzim olmayan şartın cevabı olduğu için mahalli yoktur, lâm lev'in cevabına giren lâmdır.
+15|16|6|بمحذوف حال|5|muteallak|Cedvel'e göre للناظرين gâib zamirinden (زيناها'daki ها) mahzûf bir hâle müteallıktır; زينّا fiiline müteallık olması da söylenir.|بالفعل المذكور
+15|18|1|مستثنى|6|isim|Cedvel'e göre من ism-i mevsûldür ve istisnâ üzere mahallen mansûbtur (munkatı' ya da muttasıl). Ukberî'nin, من'in mübtedâ, فأتبعه'nin haber ve fâ'nın zâide olmasına da cevaz verdiği nakledilir.|مبتدأ
+15|19|1|تفسيرية لا محل لها|6|cumle|Cedvel'e göre الأرض, sonrasının tefsir ettiği mahzûf bir fiille (iştigâl) mansûbtur; مددناها cümlesi bu mahzûf fiili açıklayan tefsîriyye cümledir.
+15|20|4|معطوف|6|isim|Cedvel'e göre ومن لستم له برازقين'deki من, معايش'e ma'tûftur. Zeccâc'a göre mahzûf bir fiilin (أعشنا) mef'ûlü, bazılarına göre haberi mahzûf mübtedâdır; Kûfeliler ise لكم'deki zamire atfeder.|مفعول به,مبتدأ
+15|27|0|مفعول به|6|isim|Cedvel'e göre الجان, sonrasındaki خلقناه'nin tefsir ettiği mahzûf bir fiilin mef'ûlüdür (iştigâl); خلقناه cümlesi tefsîriyyedir.
+15|32|5-8|بمحذوف حال|6|muteallak|Cedvel'e göre ألا تكون masdar-ı müevveli hazfedilmiş في harfiyle mecrûrdur ve mahzûf bir hâle müteallıktır: secde edenlerle birlikte olmama hâlinde sana ne oluyor (özrün ne)?
+15|33|3|لام الجحود|5|lam|Cedvel'e göre لأسجد'deki lâm, menfî kâne'den (لم أكن) sonra gelen cuhûd lâmıdır; fiil ondan sonra gizli أن ile mansûbtur ve masdar, أكن'in mahzûf haberine müteallıktır.
+15|34|1|رابطة لجواب الشرط|5|fa|Cedvel'e göre فاخرج'deki fâ, takdir edilen bir şartın cevabına bağlayan fâdır: secdeye razı olmadıysan çık.
+15|34|3|تعليلية|5|fa|Cedvel'e göre فإنك'teki fâ ta'lîl içindir; إنك رجيم cümlesi çıkma emrinin gerekçesini bildiren ta'lîliyye cümledir.
+15|35|3-4|باسم مذكور|6|muteallak|Cedvel'e göre إلى يوم الدين, اللعنة masdarına müteallıktır; haber olan istikrara (عليك'in müteallakına) bağlanması da söylenir.|بمحذوف خبر
+15|37|1-3|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فإنك من المنظرين cümlesi takdir edilen şartın (إن أردت الإنظار) fâ ile bağlanmış cevabıdır ve mahallen meczûmdur.
+15|44|3-7|في محل رفع نعت|5|cumle|Cedvel'e göre لكل باب منهم جزء مقسوم cümlesi سبعة أبواب'ın sıfatıdır; râbıt takdir edilmiştir (لكل باب منها).
+15|46|0-2|في محل نصب مفعول به|6|cumle|Cedvel'e göre ادخلوها cümlesi takdir edilen bir kavlin (meleklerin onlara ادخلوها demesi) mekûlüdür ve mahallen mansûbtur.
+15|47|6|حال|5|isim|Cedvel'e göre إخوانا, صدورهم'deki gâib zamirinden hâldir; Ukberî ادخلوا'nun fâilinden hâl olmasına da cevaz verir. Câmid olduğu hâlde sıfatlandığı için hâl olabilmiştir.
+15|52|0|باسم مذكور|6|muteallak|Cedvel'e göre إذ, önceki âyetteki ضيف kelimesine, masdar olması itibarıyla müteallıktır; mahzûf bir muzâfa (عن خبر ضيف إبراهيم) müteallık olması da söylenir.
+15|54|2-5|بمحذوف حال|6|muteallak|Cedvel'e göre على أن مسني الكبر'deki masdar-ı müevvel على ile mecrûrdur ve mütekellim zamirinden mahzûf bir hâle müteallıktır: ihtiyarken mi beni müjdelediniz?
+15|56|7|بدل|5|isim|Cedvel'e göre الضالون, يقنط'nin gizli fâilinden bedeldir; istifhâm burada nefy anlamındadır.
+15|57|3-4|اعتراضية لا محل لها|6|cumle|Cedvel'e göre أيها المرسلون nidâ cümlesi tezyîl kabilinden bir i'tirâzdır ve mahalli yoktur; فما خطبكم ise takdir edilen şartın cevabıdır.
+15|60|3-5|في محل نصب مفعول به|6|cumle|Cedvel'e göre إنها لمن الغابرين cümlesi علمنا anlamı tazmin edilmiş قدّرنا fiilinin mef'ûlüdür; haberindeki lâm yüzünden hemzesi kesreli إنّ fiili ta'lîk etmiştir.
+15|66|4-7|بدل|6|isim|Cedvel'e göre أن دابر هؤلاء مقطوع masdar-ı müevveli الأمر'den bedeldir; قضينا da أوحينا anlamını tazmin etmiştir.
+15|72|0|لام الابتداء|5|lam|Cedvel'e göre لعمرك'teki lâm ibtidâ lâmıdır; عمر mübtedâdır, haberi vücûben mahzûftur (قسمي). Cümle i'tirâziyyedir, إنهم لفي سكرتهم ise yeminin cevabıdır.
+15|78|0|مخففة من الثقيلة|5|in|Cedvel'e göre وإن كان'daki إنْ ağırdan hafifletilmiştir, ismi mahzûf zamîr-i şe'ndir; لظالمين'deki lâm fârikadır.
+15|82|2-3|بالفعل المذكور|6|muteallak|Cedvel'e göre من الجبال, يتخذون anlamı tazmin edilmiş ينحتون fiiline müteallıktır.
+15|84|3|موصولة|5|ma|Cedvel'e göre ما كانوا يكسبون'deki ما ism-i mevsûldür ve أغنى'nin fâilidir, âid mahzûftur. Masdariyye olması (masdar fâil olur) ya da nekre-i mevsûfe olması da söylenir.|مصدرية
+15|93|0|مصدرية|5|ma|Cedvel'e göre عما كانوا يعملون'deki ما masdariyyedir ve masdar-ı müevvel عن ile mecrûrdur; mevsûl olup âidin hazfedildiği de söylenir.|موصولة
+15|94|1|موصولة|6|ma|Cedvel'e göre بما تؤمر'deki ما mevsûldür; âid mahzûftur (تؤمره, cer harfi düşürülerek). Mechûl fiil ile masdar harfinden sarih masdar te'vil edilemeyeceği için masdariyye olması uygun görülmez.
