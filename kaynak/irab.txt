@@ -1026,3 +1026,34 @@
 19|77|5|واقعة في جواب القسم|5|lam|Cedvel'e göre لأوتين'deki lâm, mukadder bir yeminin cevabındadır; yemin ve cevabı قال'in mekûlüdür.|موطئة للقسم
 19|78|0-1|في محل نصب مفعول به|6|cumle|Cedvel'e göre أطلع الغيب cümlesi, "bana haber ver" anlamındaki أفرأيت'in ikinci mef'ûlüdür.
 19|98|5-13|استئنافية لا محل لها|6|cumle|Cedvel'e göre هل تحس منهم من أحد cümlesi beyânî istînâftır. Anlamca haber cümlesi olduğu için قرن'e sıfat olup cer mahallinde bulunması da caizdir.|في محل جر نعت
+20|10|10|خبر إنّ|6|isim|Cedvel'e göre آتيكم, لعلّ'nin haberi olan ism-i fâildir ve كم zamiri muzâfun ileyhtir. Muzâri fiil olup كم'in mef'ûl, cümlenin لعلّ'nin haberi olması da caizdir.
+20|17|2|بمحذوف حال|5|muteallak|Cedvel'e göre بيمينك, mahzûf bir hâle müteallıktır; hâlin âmili işaret ismindeki (تلك) işaret anlamıdır.
+20|18|3-4|استئنافية لا محل لها|5|cumle|Cedvel'e göre أتوكأ عليها cümlesi beyânî istînâftır. هي'nin ikinci haberi olması da caizdir; Ukberî عصا'dan hâl olmasına da cevaz verir, ancak âmil zayıftır.|في محل رفع خبر;في محل نصب حال
+20|22|4-8|جواب الشرط لا محل لها|5|cumle|Cedvel'e göre تخرج بيضاء cümlesi, emrin (اضمم) ardından gelen mukadder şartın fâsız cevabıdır: "Bastırırsan çıkar."
+20|30|0|بدل|5|isim|Cedvel'e göre هارون, وزيرا'dan bedeldir. هارون'un اجعل'in birinci, وزيرا'nın ikinci mef'ûlü olması da caizdir.|مفعول به
+20|39|7|لام الأمر|5|lam|Cedvel'e göre فليلقه'deki lâm emir lâmıdır; cümle lafızca talebî, anlamca haberdir.
+20|42|2|معطوف|5|isim|Cedvel'e göre أخوك, اذهب'teki müstetir fâile atfedilmiştir; أنت bu zamirin te'kîdidir ve atfı mümkün kılar.
+20|45|1|اعتراضية لا محل لها|5|cumle|Cedvel'e göre ربنا nidâ cümlesi, istirhâm için araya giren i'tirâziyyedir.
+20|58|11|معطوف|6|isim|Cedvel'e göre أنت, نخلفه'deki müstetir fâile atfedilmiştir; نحن o zamirin te'kîdidir. İbn Mâlik'e göre ise أنت, takdiri تخلفه olan mahzûf fiilin fâilidir.|فاعل
+20|58|12|بدل|6|isim|Cedvel'e göre مكانا, ism-i mekân olan موعدا'dan bedeldir. اجعل'in ikinci mef'ûlü ya da zarf olması da söylenir; nez'-i hâfızla mansûb olduğu görüşü reddedilir.|مفعول به ثان;ظرف
+20|61|3|مفعول مطلق|6|isim|Cedvel'e göre ويلكم, kullanılmayan bir fiilin mef'ûl-i mutlakıdır. Zamire muzâf olduğu için mef'ûl bih olamaz; mef'ûl bih ancak muzâf olmayan ويلا için caizdir.|مفعول به
+20|63|1|مخففة من الثقيلة|6|in|Cedvel'e göre إن hafifletilmiş إنّ'dir, ismi mahzûf zamîr-i şe'ndir. Mühmel olup لـ'nin fârika lâm olması da caizdir; إن'in nâfiye, lâmın إلا anlamında olduğu görüşü uzak bulunur.|نافية
+20|66|10-11|نائب فاعل|6|isim|Cedvel'e göre أنها تسعى'den çıkan masdar-ı müevvel يخيل'in nâib-i fâilidir. Nâib-i fâili ipler ve değneklere dönen zamir sayanlara göre masdar bu zamirden bedel-i iştimâldir.|بدل
+20|68|4|توكيد|5|isim|Cedvel'e göre أنت, إنّ'nin ismi olan kâf zamirini te'kîd için nasb mahalline iğreti alınmış munfasıl zamirdir. Mübtedâ olup الأعلى ile birlikte إنّ'nin haberi olması da caizdir.|مبتدأ
+20|69|7|موصولة|5|ma|Cedvel'e göre إنما صنعوا'daki ما mevsûldür ve إنّ'nin ismidir; mushafta bitişik yazılmıştır. Masdariyye olması da caizdir.|مصدرية
+20|71|8|اللام المزحلقة|5|lam|Cedvel'e göre لكبيركم'deki lâm, te'kîd için إنّ'nin haberine kaydırılmış (müzahlaka) lâmdır.
+20|71|15-16|بمحذوف حال|5|muteallak|Cedvel'e göre من خلاف, الأيدي ve الأرجل'den mahzûf bir hâle müteallıktır (çaprazlama olarak).
+20|72|8|عاطفة|6|vav|Cedvel'e göre والذي فطرنا'daki vav âtıfedir, الذي ise ما'ya ma'tûftur. Yemin vavı olup الذي'nin takdiri نقسم olan fiile müteallık olması da caizdir.|واو القسم
+20|74|0|اسم إنّ|5|isim|Cedvel'e göre إنه'deki hâ zamîr-i şe'ndir ve إنّ'nin ismidir; من يأت ربه مجرما şart cümlesi haberidir.
+20|74|8-12|في محل نصب حال|5|cumle|Cedvel'e göre لا يموت فيها ولا يحيا cümlesi له'deki zamirden hâldir; âmili te'kîd anlamıdır. جهنم'in sıfatı olması da caizdir.|في محل نصب نعت
+20|80|8|مفعول به ثان|6|isim|Cedvel'e göre جانب, muzâf hazfıyla (إتيان جانب الطور) واعدناكم'in ikinci mef'ûlüdür. واعدناكم'e müteallık zarf olup ikinci mef'ûlün mahzûf olması da caizdir.|ظرف
+20|88|4-5|في محل نصب نعت|5|cumle|Cedvel'e göre له خوار cümlesi عجلا'nın ikinci sıfatıdır; عجل vasıflandığı için ondan hâl olması da caizdir.|في محل نصب حال
+20|91|5-6|باسم مذكور|5|muteallak|Cedvel'e göre حتى يرجع'deki masdar-ı müevvel حتى ile mecrûrdur ve ism-i fâil عاكفين'e müteallıktır.
+20|93|0|زائدة|6|la|Cedvel'e göre ألا تتبعن'deki لا zâiddir (beni izlemekten seni ne alıkoydu). Nâfiye olması ya da منعك'e حملك anlamının tazmin edilmesi de caizdir.|نافية
+20|97|13-14|في محل نصب نعت|5|cumle|Cedvel'e göre لن تخلفه cümlesi موعدا'nın sıfatıdır.
+20|101|6|تمييز|5|isim|Cedvel'e göre حملا, ساء'daki müstetir zamiri açıklayan temyîzdir; zemmedilen (مخصوص بالذم) mahzûftur: وزرهم.
+20|112|6-10|في محل رفع خبر|6|cumle|Cedvel'e göre لا يخاف ظلما ولا هضما cümlesi takdiri هو olan mahzûf mübtedânın haberidir; bu isim cümlesi fâ ile gelen şart cevabıdır. لا ile nefyedilen muzâri cevap olunca fâ alabilir.
+20|127|8|لام الابتداء|4|lam|Cedvel'e göre ولعذاب الآخرة'deki lâm te'kîd için ibtidâ lâmıdır.
+20|133|6-12|معطوفة لا محل لها|5|cumle|Cedvel'e göre أولم تأتهم بينة cümlesi, mukadder istînâf bir cümleye ma'tûftur: "Diğer âyetler gelmedi mi de apaçık delil gelmedi mi?"
+20|134|1-2|فاعل|6|isim|Cedvel'e göre لو'dan sonraki أنا أهلكناهم masdar-ı müevveli, takdiri ثبت olan mahzûf fiilin fâilidir.
+20|134|12|سببية|5|fa|Cedvel'e göre فنتبع'deki fâ sebebiyye fâsıdır; fiil gizli أن ile mansûbdur ve masdar, tahdîzden çıkarılan bir masdara ma'tûftur.
