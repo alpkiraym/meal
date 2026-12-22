@@ -981,3 +981,48 @@
 18|73|3|مصدرية|5|ma|Cedvel'e göre بما نسيت'teki ما masdariyyedir (unutmamdan dolayı). Mevsûl ya da nekre-i mevsûfe olup âidin mahzûf olması da caizdir.|موصولة
 18|73|9|مفعول به ثان|6|isim|Cedvel'e göre عسرا, ترهقني'nin ikinci mef'ûlüdür; fiil تكلّف anlamını tazmin ettiği için iki mef'ûle geçmiştir.
 18|74|10-11|بمحذوف حال|6|muteallak|Cedvel'e göre بغير نفس, قتلت'in fâilinden (zâlim olarak) ya da mef'ûlünden (mazlum olarak) mahzûf bir hâle müteallıktır; doğrudan قتلت'e müteallık olması da caizdir.|بالفعل المذكور
+18|77|6-7|جواب الشرط لا محل لها|6|cumle|Cedvel'e göre استطعما أهلها cümlesi şartsız إذا'nın cevabıdır. İbn Hişâm ise onu قرية'nin sıfatı sayar ve cevabın قال لو شئت cümlesi olduğunu söyler.|في محل جر نعت
+18|79|16|مفعول مطلق|5|isim|Cedvel'e göre غصبا, masdarın yerini tutan ve türünü bildiren mef'ûl-i mutlaktır. "Gasbederek" anlamında hâl ya da mef'ûlün leh olması da söylenir.|حال;مفعول لأجله
+18|79|10-15|في محل نصب حال|6|cumle|Cedvel'e göre وكان وراءهم ملك cümlesi takdirî قد ile hâldir; ta'lîl hükmünde i'tirâziyye olması da caizdir.|اعتراضية لا محل لها
+18|81|8|تمييز|5|isim|Cedvel'e göre رحما, خيرا'ya atfedilen ism-i tafdîl أقرب'in temyîzidir; منه tekrar edilmediği için takdir edilir.
+18|84|6-8|بالفعل المذكور|5|muteallak|Cedvel'e göre من كل شيء, آتيناه fiiline müteallıktır; سببا'dan mahzûf bir hâle müteallık olması da söylenir.|بمحذوف حال
+18|86|18-19|مبتدأ|6|isim|Cedvel'e göre إما أن تعذب'deki masdar-ı müevvel mübtedâdır, haberi mahzûftur (تعذيبك واقع بهم). Mahzûf bir mübtedânın (الجزاء) haberi olması da caizdir.|خبر
+18|88|6|حال|6|isim|Cedvel'e göre جزاء, الحسنى'den hâl yerinde masdardır (mükâfat olarak). Mahzûf fiilin mef'ûl-i mutlakı olduğu da söylenir; Ferrâ' ise onu temyîz sayar.|مفعول مطلق;تمييز
+18|91|0|بمحذوف خبر|5|muteallak|Cedvel'e göre كذلك, takdiri الأمر olan mahzûf mübtedânın haberidir. حكم gibi mahzûf bir fiile müteallık olması da söylenir.|بفعل محذوف
+18|93|3|مفعول به|6|isim|Cedvel'e göre بين burada zarfiyetten çıkmış, بلغ'in mef'ûlü olan bir isimdir; aslı mahzûf mevsûfun (مكانا بين السدين) sıfatıdır.|ظرف
+18|94|17|بالفعل المذكور|6|muteallak|Cedvel'e göre بيننا, تجعل fiiline "inşa etmek" (تبني) anlamını tazmin etmesiyle müteallıktır; سدا'dan mahzûf bir hâle müteallık olması da caizdir.|بمحذوف حال
+18|95|6|رابطة لجواب الشرط|5|fa|Cedvel'e göre فأعينوني'deki fâ, mukadder bir şartın cevabını bağlar: "yardım istersen bana yardım edin".
+18|101|0|خبر|6|isim|Cedvel'e göre الذين, takdiri هم olan mahzûf mübtedânın haberidir. للكافرين'e sıfat, bedel ya da atf-ı beyân olması, zem için mahzûf fiille mansûb olması da caizdir.|نعت;بدل
+18|106|1|مبتدأ|6|isim|Cedvel'e göre جزاؤهم mübtedâ, جهنم haberidir. ذلك'ten bedel (ya da atf-ı beyân) olması veya ذلك'in haberi olup جهنم'in bedel olması da söylenir.|بدل;خبر
+18|107|9|حال|6|isim|Cedvel'e göre نزلا, ذوات نزل takdiriyle جنات'tan hâldir; كانت'in haberi olması da caizdir.|خبر كان
+19|4|8|تمييز|4|isim|Cedvel'e göre شيبا, fâilden çevrilmiş temyîzdir (aslı: اشتعل شيب الرأس). Cümlenin râbıtı takdir edilen منّي'dir.
+19|5|3-4|بمحذوف حال|5|muteallak|Cedvel'e göre من ورائي, الموالي'den mahzûf bir hâle müteallıktır. Lafızdaki "işi üstlenenler" fiil anlamı sebebiyle doğrudan الموالي'ye müteallık olması da caizdir.|باسم مذكور
+19|5|8-12|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فهب لي cümlesi mukadder bir şartın cevabıdır: "Hâlim bu ise bana bağışla."
+19|7|7-12|في محل جر نعت|5|cumle|Cedvel'e göre لم نجعل له من قبل سميا cümlesi غلام'ın ikinci sıfatıdır; غلام nitelendiği için ondan hâl olması da caizdir.|في محل نصب حال
+19|8|13|مفعول به|6|isim|Cedvel'e göre عتيا, بلغت'in mef'ûlüdür. Ukberî'nin hâl, mef'ûl-i mutlak ya da temyîz görüşleri من'in zâid sayılmasına dayanır ve cumhurun zâid من şartlarına aykırıdır.|حال;مفعول مطلق;تمييز
+19|11|7|تفسيرية|5|in|Cedvel'e göre أن سبحوا'daki أن tefsîriyyedir (أوحى söz anlamı taşır). Masdariyye olup masdar-ı müevvelin أوحى'nin mef'ûlü olması da caizdir.|مصدرية
+19|16|4|بدل|5|isim|Cedvel'e göre إذ, مريم'den (ya da takdir edilen خبر مريم'den) bedel-i iştimâldir ve mahallen mansûbdur.
+19|17|9|حال|5|isim|Cedvel'e göre بشرا hâldir; câmid olduğu hâlde hâl olmasını سويا ile vasıflanması mümkün kılmıştır.
+19|19|5|باسم مذكور|6|muteallak|Cedvel'e göre لأهب'deki masdar-ı müevvel, رسول kelimesine müteallıktır. رسول'ün tefsir ettiği mahzûf bir fiile (أرسلني لأهب) müteallık olması da caizdir.|بفعل محذوف
+19|23|2-4|بالفعل المذكور|5|muteallak|Cedvel'e göre إلى جذع النخلة, أجاء fiiline ألجأ (sığınmaya mecbur etti) anlamını tazmin etmesiyle müteallıktır.
+19|24|5-9|تعليلية لا محل لها|5|cumle|Cedvel'e göre قد جعل ربك تحتك سريا cümlesi önceki nehyin (لا تحزني) ta'lîlidir; beyânî istînâf olması da söylenir.|استئنافية لا محل لها
+19|27|9|مفعول به|6|isim|Cedvel'e göre شيئا, جئت fiiline فعلت anlamı tazmin edildiği için mef'ûlün bihtir. Türünü bildiren mef'ûl-i mutlak (garip bir geliş) olması da söylenir.|مفعول مطلق
+19|29|9|حال|6|isim|Cedvel'e göre كان burada tâm fiildir ve صبيا onun fâilinden hâldir. كان'ın صار anlamını tazmin eden nâkıs fiil olup صبيا'nın haberi olması da caizdir.|خبر كان
+19|31|4|اعتراضية لا محل لها|6|cumle|Cedvel'e göre أينما كنت'teki كنت tâm fiildir ve cümle i'tirâziyyedir; şartın cevabı öncesinin delâletiyle mahzûftur.
+19|32|0|مفعول به ثان|6|isim|Cedvel'e göre برا, takdiri جعلني olan mahzûf fiilin ikinci mef'ûlüdür (ذا برّ takdiriyle ya da mübalağa için masdarla vasıf).
+19|34|4|مفعول مطلق|6|isim|Cedvel'e göre قول الحق, önceki cümlenin muhtevasını te'kîd eden ve mahzûf bir fiille (أقول) mansûb mef'ûl-i mutlaktır. عيسى'dan hâl ya da takdiri أعني olan fiilin mef'ûlü olması da caizdir.|حال;مفعول به
+19|37|2-3|بمحذوف حال|5|muteallak|Cedvel'e göre من بينهم, الأحزاب'dan mahzûf bir hâle müteallıktır.
+19|38|1|فاعل|6|isim|Cedvel'e göre أسمع بهم ta'accub kalıbıdır; bâ zâiddir, هم zamiri yakın mahalde bâ ile mecrûr, uzak mahalde أسمع'in fâili olarak merfûdur.|مفعول به
+19|43|5-6|بالفعل المذكور|5|muteallak|Cedvel'e göre من العلم, جاءني fiiline müteallıktır ve من teb'îz içindir. ما nekre-i mevsûfe sayılırsa mahzûf bir hâle müteallık olması da caizdir.|بمحذوف حال
+19|46|2|فاعل|6|isim|Cedvel'e göre أنت, istifhâma dayanan ism-i fâil راغب'in fâilidir ve haberin yerini tutar (sedde mesedd). أنت'in muahhar mübtedâ, راغب'in mukaddem haber olması da caizdir.|مبتدأ
+19|46|12|ظرف|6|isim|Cedvel'e göre مليا, اهجرني'ye müteallık zaman zarfıdır (uzun bir süre). "Sağ salim" anlamıyla fâilden hâl ya da "uzun bir terk" anlamıyla mef'ûl-i mutlak olması da söylenir.|حال;مفعول مطلق
+19|48|8-13|استئنافية لا محل لها|5|cumle|Cedvel'e göre عسى ألا أكون cümlesi beyânî istînâftır; burada عسى tâm fiil olup masdar-ı müevvel fâilidir. أدعو'nun fâilinden hâl (umarak) olması da caizdir.|في محل نصب حال
+19|49|11-13|في محل نصب حال|5|cumle|Cedvel'e göre وكلا جعلنا نبيا cümlesi takdirî قد ile hâldir; وهبنا cümlesine ma'tûf olması da caizdir.|معطوفة لا محل لها
+19|60|1|مستثنى|6|isim|Cedvel'e göre من istisnâ üzere mansûbdur (Ebû Hayyân muttasıl istisnâyı seçer). Suyûtî'ye göre إلا لكن anlamındadır, istisnâ munkatı'dır ve من mübtedâ, أولئك يدخلون haberidir.|مبتدأ
+19|66|2|بفعل محذوف|6|muteallak|Cedvel'e göre إذا, takdiri أُحيا ya da أُبعث olan mahzûf cevaba müteallıktır. لأخرج'e müteallık olamaz, çünkü ibtidâ lâmından sonrası öncesinde amel etmez; Suyûtî ise lâmı zâid sayıp bunu caiz görür.
+19|69|5|مفعول به|6|isim|Cedvel'e göre أيهم, ننزعن'in mef'ûlü olan ism-i mevsûldür; muzâf olup sılasının başı (هو) hazfedildiği için zammeye mebnîdir (Sîbeveyh ve cumhur). Halîl'e göre istifhâm ismi mübtedâdır ve hikâye yoluyla gelmiştir.|مبتدأ
+19|72|7|مفعول به ثان|6|isim|Cedvel'e göre جثيا, نذر fiilinin ikinci mef'ûlüdür. نذر "bırakırız, salıveririz" (نخلّيهم) anlamında alınırsa hâl olması da caizdir.|حال
+19|74|5-8|في محل جر نعت|5|cumle|Cedvel'e göre هم أحسن أثاثا ورئيا cümlesi قرن'in sıfatıdır; قرن lafzen من ile mecrûr olduğu için cümle de cer mahallindedir.
+19|77|5|واقعة في جواب القسم|5|lam|Cedvel'e göre لأوتين'deki lâm, mukadder bir yeminin cevabındadır; yemin ve cevabı قال'in mekûlüdür.|موطئة للقسم
+19|78|0-1|في محل نصب مفعول به|6|cumle|Cedvel'e göre أطلع الغيب cümlesi, "bana haber ver" anlamındaki أفرأيت'in ikinci mef'ûlüdür.
+19|98|5-13|استئنافية لا محل لها|6|cumle|Cedvel'e göre هل تحس منهم من أحد cümlesi beyânî istînâftır. Anlamca haber cümlesi olduğu için قرن'e sıfat olup cer mahallinde bulunması da caizdir.|في محل جر نعت
