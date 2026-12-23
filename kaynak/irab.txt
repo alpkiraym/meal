@@ -1210,3 +1210,10 @@
 24|60|7|زائدة|5|fa|Cedvel'e göre فليس'teki fâ zâiddir; القواعد mevsûlle vasıflandığı (ya da el- mevsûl olduğu) için şarta benzemiştir ve ليس عليهن جناح cümlesi onun haberidir.
 24|60|16-17|مبتدأ|5|isim|Cedvel'e göre وأن يستعففن masdar-ı müevveli mübtedâdır, haberi خير'dir.
 24|61|12|زائدة|6|la|Cedvel'e göre ولا على أنفسكم'deki لا, nefyi te'kid için zâiddir; ismi mahzûf cins nefyi yapan لا olduğu da söylenir.|نافية للجنس
+25|3|13|زائدة|5|la|Cedvel'e göre ولا نفعا'daki لا, nefyi te'kid için zâiddir; نفعا, ضرا'ya ma'tûftur.
+25|4|14|مفعول به|6|isim|Cedvel'e göre ظلما, geçişli kullanılan جاءوا fiilinin mef'ûl bihidir; nez'-i hâfızla mansûb olduğu ya da hâl yerinde masdar olduğu da söylenir.|حال
+25|5|1|خبر|5|isim|Cedvel'e göre أساطير, takdiri هو olan mahzûf mübtedânın haberidir; haberi اكتتبها cümlesi olan mübtedâ olduğu da söylenir.|مبتدأ
+25|13|3|ظرف|5|isim|Cedvel'e göre مكانا, ألقوا fiiline müteallık mekân zarfıdır; منها ise ondan hâl olan mahzûfa müteallıktır.
+25|15|10|باسم مذكور|5|muteallak|Cedvel'e göre لهم, كانت'in haberi olan جزاء kelimesine müteallıktır; جزاء'dan hâl olan (öne geçmiş sıfat) mahzûfa müteallık olduğu da söylenir.|بمحذوف حال
+25|17|2|عاطفة|6|vav|Cedvel'e göre وما يعبدون'daki vav âtıfedir; maiyyet vavı olup ما'nın mef'ûl meah olduğu da söylenir.|واو المعية
+25|19|2|مصدرية|5|ma|Cedvel'e göre بما تقولون'daki ما masdariyyedir ve masdar كذبوكم'a müteallıktır; mevsûl olduğu da söylenir.|موصولة
