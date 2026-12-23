@@ -1137,3 +1137,41 @@
 22|71|14-17|في محل نصب حال|6|cumle|Cedvel'e göre وما للظالمين من نصير cümlesi hâldir; istînâfiyye olduğu da söylenir.|استئنافية لا محل لها
 22|72|22|مبتدأ|5|isim|Cedvel'e göre النار mübtedâdır, haberi وعدها cümlesidir; mahzûf هو mübtedâsının haberi olduğu da söylenir.|خبر
 22|78|14|مفعول به|6|isim|Cedvel'e göre ملة, takdiri اتبعوا olan mahzûf fiilin mef'ûlüdür; mahzûf fiilin mef'ûl-i mutlakı (توسعة ملة), nez'-i hâfızla mansûb ya da muzâf hazfiyle hâl olduğu da söylenir.|مفعول مطلق,حال
+23|4|2|مفعول به|6|isim|Cedvel'e göre الزكاة, lafzen mecrûr, mahallen ism-i fâil olan فاعلون'un mef'ûlüdür ve lâm takviye lâmıdır; lâmın aslî olup câr-mecrûrun فاعلون'a müteallık olduğu da caizdir.|جار ومجرور
+23|6|1-2|باسم مذكور|6|muteallak|Cedvel'e göre على أزواجهم, حافظين'e ممسكين manası tazmin edilerek ona müteallıktır; hâl olduğu da, Zemahşerî'ye göre takdiri يلامون olan mahzûf bir fiile müteallık olduğu da söylenir.|بمحذوف حال,بفعل محذوف
+23|6|7|تعليلية|4|fa|Cedvel'e göre فإنهم'deki fâ ta'lîliyyedir; إنهم غير ملومين cümlesi ta'lîl cümlesidir.
+23|14|3|مفعول به ثان|5|isim|Cedvel'e göre علقة, خلقنا fiiline صيرنا manası tazmin edildiği için onun ikinci mef'ûlüdür; مضغة ve عظاما da böyledir.
+23|14|15|حال|5|isim|Cedvel'e göre خلقا, "mahlûk" anlamında أنشأناه'daki gâib zamirden hâldir.
+23|19|7-10|في محل نصب نعت|5|cumle|Cedvel'e göre لكم فيها فواكه كثيرة cümlesi جنات'ın sıfatıdır; جنات من نخيل ile vasıflandığı için ondan hâl olması da caizdir.|في محل نصب حال
+23|20|0|مفعول به|5|isim|Cedvel'e göre شجرة, takdiri أنشأنا olan mahzûf fiilin mef'ûlüdür.
+23|21|4|لام الابتداء|5|lam|Cedvel'e göre لعبرة'deki lâm te'kid için ibtidâ lâmıdır; عبرة inne'nin muahhar ismidir.
+23|24|11-14|في محل نصب حال|6|cumle|Cedvel'e göre يريد أن يتفضل عليكم cümlesi, nekre olan بشر sıfatlandığı için ondan hâldir; بشر'in sıfatı olduğu da caizdir.|في محل رفع نعت
+23|28|3|معطوف|5|isim|Cedvel'e göre من, استويت'teki fâil zamirine ma'tûftur; araya giren أنت o zamiri te'kid eder.
+23|29|3|مفعول به|6|isim|Cedvel'e göre منزلا mef'ûl bihtir; mîmî masdar sayılırsa mef'ûl-i mutlak olur.|مفعول مطلق
+23|30|4|مخففة من الثقيلة|5|in|Cedvel'e göre وإن كنا'daki إن, ismi mahzûf zamîr-i şe'n olan muhaffefedir; لمبتلين'deki lâm fârika lâmıdır.
+23|34|4-6|جواب القسم لا محل لها|5|cumle|Cedvel'e göre إنكم إذا لخاسرون cümlesi muvatti'e lâmının bildirdiği kasemin cevabıdır; şartın cevabı onun delâletiyle mahzûftur.
+23|36|0|اسم فعل|5|fiil|Cedvel'e göre هيهات, "uzak oldu" anlamında mâzî ism-i fiildir; ikincisi birincinin te'kididir.
+23|36|2|مصدرية|5|ma|Cedvel'e göre لما'daki ما masdariyyedir; masdar uzak mahallinde هيهات'ın fâili, yakın mahallinde zâid lâm ile mecrûrdur. Mevsûl olduğu da söylenir.|موصولة
+23|37|9|خبر كان|5|isim|Cedvel'e göre بمبعوثين, leyse gibi amel eden ما'nın haberidir; lafzen mecrûr, mahallen mansûbdur.
+23|40|1|زائدة|4|ma|Cedvel'e göre عما قليل'deki ما zâiddir; عن قليل, نادمين'e müteallıktır.
+23|41|6-7|بفعل محذوف|6|muteallak|Cedvel'e göre للقوم, takdiri قلنا olan mahzûf fiile müteallıktır; vücûben mahzûf bir mübtedânın haberi ya da Ebû Hayyân'a göre بعدا masdarına müteallık olduğu da söylenir.|بمحذوف خبر,باسم مذكور
+23|44|3|حال|6|isim|Cedvel'e göre تترى, hâl yerinde masdardır (birbiri ardınca); nev'i bildiren mef'ûl-i mutlak olduğu da söylenir.|مفعول مطلق
+23|47|3|نعت|5|isim|Cedvel'e göre مثلنا, لبشرين'in sıfatıdır; tek olanla ikiliyi karşıladığı için müfred gelmiştir.
+23|50|10|معطوف|5|isim|Cedvel'e göre معين, قرار'a ma'tûftur; aslında mahzûf bir mevsûfun (ماء معين) sıfatıdır.
+23|53|4-8|استئنافية لا محل لها|6|cumle|Cedvel'e göre كل حزب بما لديهم فرحون cümlesi beyânî istînâftır; تقطعوا'nın fâilinden hâl ya da زبرا'nın sıfatı olduğu da söylenir.|في محل نصب حال,في محل نصب نعت
+23|60|4-5|في محل نصب حال|5|cumle|Cedvel'e göre وقلوبهم وجلة cümlesi آتوا'nın fâilinden hâldir.
+23|60|6-9|جار ومجرور|6|isim|Cedvel'e göre أنهم إلى ربهم راجعون masdar-ı müevveli hazfedilmiş bir harf-i cerle (لأنهم ya da بأنهم) mecrûrdur ve وجلة'ye müteallıktır.
+23|60|2|مفعول به ثان|5|isim|Cedvel'e göre ما, يؤتون fiilinin ikinci mef'ûlüdür; birinci mef'ûl (الناس) mahzûftur.
+23|63|11-13|في محل نصب حال|5|cumle|Cedvel'e göre هم لها عاملون cümlesi لهم'deki zamirden ya da vasıflanan أعمال'den hâldir; hâlin âmili istikrardır.
+23|65|4|بالفعل المذكور|5|muteallak|Cedvel'e göre منا, تنصرون fiiline تمنعون manası tazmin edilerek ona müteallıktır.
+23|66|0-4|تعليلية لا محل لها|5|cumle|Cedvel'e göre قد كانت آياتي تتلى عليكم cümlesi, yardım görmemelerinin ta'lîlidir.
+23|67|2|حال|5|isim|Cedvel'e göre سامرا, تنكصون'un fâilinden ya da مستكبرين'deki zamirden hâldir; ism-i fâil kalıbında masdar olduğu ya da çoğul yerine müfred geldiği için tekildir.
+23|81|3|مصدرية|5|ma|Cedvel'e göre مثل ما قال'daki ما masdariyyedir ve masdar مثل'in muzâfun ileyhidir; mevsûl olup âidin mahzûf olduğu da söylenir.|موصولة
+23|100|8-9|في محل رفع نعت|5|cumle|Cedvel'e göre هو قائلها cümlesi كلمة'nin sıfatıdır.
+23|100|3|بمحذوف نعت|5|muteallak|Cedvel'e göre فيما, muzâf hazfiyle (terk ettiğim şeyin karşılığında) صالحا'nın sıfatı olan mahzûfa müteallıktır.
+23|101|2-3|نائب فاعل|5|isim|Cedvel'e göre في الصور câr-mecrûru, meçhul نفخ fiilinin nâib-i fâilidir.
+23|106|1|اعتراضية لا محل لها|5|cumle|Cedvel'e göre ربنا nidâsı istirhâm için gelmiş i'tirâziyye cümlesidir.
+23|110|4|مفعول به ثان|5|isim|Cedvel'e göre ذكري, أنسوكم fiilinin ikinci mef'ûlüdür.
+23|111|5-7|مفعول به ثان|6|isim|Cedvel'e göre أنهم هم الفائزون masdar-ı müevveli جزيتهم'un ikinci mef'ûlüdür; ikinci mef'ûlün mahzûf (النعيم) olup masdarın ta'lîl lâmıyla mecrûr olduğu da caizdir.|جار ومجرور
+23|112|5|تمييز|5|isim|Cedvel'e göre عدد, istifham كم'inin temyîzidir; كم ise لبثتم'a müteallık zaman zarfıdır.
+23|114|4|ظرف|6|isim|Cedvel'e göre قليلا, mahzûf mevsûfunun (عددا قليلا) yerini tutan zaman zarfıdır; mef'ûl-i mutlak (لبثا قليلا) olduğu da caizdir.|مفعول مطلق
