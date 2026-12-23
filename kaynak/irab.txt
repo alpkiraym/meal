@@ -1175,3 +1175,38 @@
 23|111|5-7|مفعول به ثان|6|isim|Cedvel'e göre أنهم هم الفائزون masdar-ı müevveli جزيتهم'un ikinci mef'ûlüdür; ikinci mef'ûlün mahzûf (النعيم) olup masdarın ta'lîl lâmıyla mecrûr olduğu da caizdir.|جار ومجرور
 23|112|5|تمييز|5|isim|Cedvel'e göre عدد, istifham كم'inin temyîzidir; كم ise لبثتم'a müteallık zaman zarfıdır.
 23|114|4|ظرف|6|isim|Cedvel'e göre قليلا, mahzûf mevsûfunun (عددا قليلا) yerini tutan zaman zarfıdır; mef'ûl-i mutlak (لبثا قليلا) olduğu da caizdir.|مفعول مطلق
+24|1|0|خبر|5|isim|Cedvel'e göre سورة, takdiri هذه olan mahzûf mübtedânın haberidir; haberi öne geçmiş mahzûf bir mübtedâ (فيما يتلى عليكم سورة) olduğu da söylenir.|مبتدأ
+24|2|2|رابطة لجواب الشرط|6|fa|Cedvel'e göre فاجلدوا'daki fâ takdir edilen bir şartın cevabına bağlayan fâdır; الزانية'deki el- mevsûl olup mübtedâ şarta benzediği için fâ zâid sayılarak cümlenin haber olduğu da söylenir.|زائدة
+24|2|10|بمحذوف حال|5|muteallak|Cedvel'e göre بهما, رأفة'den hâl olan mahzûfa müteallıktır; تأخذكم fiiline müteallık olduğu da söylenir.|بالفعل المذكور
+24|2|16-20|تفسيرية لا محل لها|6|cumle|Cedvel'e göre إن كنتم تؤمنون بالله... cümlesi takdir edilen şart cümlesini tefsir eder; iki ma'tûf arasına girmiş i'tirâz olduğu da söylenir.|اعتراضية لا محل لها
+24|4|8|زائدة|5|fa|Cedvel'e göre فاجلدوهم'daki fâ zâiddir; الذين mübtedâdır ve haberi اجلدوهم cümlesidir.
+24|4|16-18|استئنافية لا محل لها|6|cumle|Cedvel'e göre وأولئك هم الفاسقون cümlesi istînâfiyyedir; müstesnâ ile müstesnâ minh arasına girmiş i'tirâz ya da لهم'deki zamirden hâl olduğu da söylenir.|اعتراضية لا محل لها,في محل نصب حال
+24|5|1|مستثنى|6|isim|Cedvel'e göre الذين, إلا ile müstesnâdır; لهم'deki zamirden bedel olduğu, Ukberî'ye göre de haberi فإن الله غفور olan mübtedâ olduğu söylenir.|بدل,مبتدأ
+24|6|8|بدل|6|isim|Cedvel'e göre أنفسهم, شهداء'dan bedeldir; Ebü'l-Bekâ إلا'yı غير anlamında alıp onu شهداء'nın sıfatı sayar.|نعت
+24|9|0|معطوف|6|isim|Cedvel'e göre والخامسة, أربع'e ma'tûftur; takdiri تشهد olan mahzûf fiilin mef'ûlü olduğu da söylenir.|مفعول به
+24|13|5|بفعل محذوف|6|muteallak|Cedvel'e göre فإذ, şart manası taşıyan geçmiş zaman zarfıdır ve أولئك هم الكاذبون'un tefsir ettiği takdiri كذبوا olan mahzûf fiile müteallıktır.
+24|15|0|بفعل محذوف|6|muteallak|Cedvel'e göre إذ, takdiri أذنبتم ya da أثمتم olan mahzûf fiile müteallıktır; Ebü'l-Bekâ onu مسكم ya da أفضتم fiiline bağlar.|بالفعل المذكور
+24|15|4|بمحذوف حال|5|muteallak|Cedvel'e göre بأفواهكم, ما'dan hâl olan mahzûfa müteallıktır (öne geçen sıfat hâl olur).
+24|16|7-9|فاعل|6|isim|Cedvel'e göre أن نتكلم بهذا masdar-ı müevveli, ينبغي anlamında tâm olan يكون fiilinin fâilidir.
+24|17|2-5|مفعول لأجله|6|isim|Cedvel'e göre أن تعودوا لمثله أبدا masdar-ı müevveli muzâf hazfiyle (خشية أن تعودوا) mef'ûlün lehtir; يعظكم'a ينهاكم manası tazmin edilip masdarın hazfedilmiş bir harf-i cerle mecrûr olduğu da caizdir.|جار ومجرور
+24|24|0|بمحذوف خبر|6|muteallak|Cedvel'e göre يوم, önceki âyetteki haberin müteallık olduğu istikrara müteallıktır; Basralılara göre amelden önce vasıflandığı için عذاب masdarına bağlanamaz.
+24|28|9|نائب فاعل|5|isim|Cedvel'e göre لكم câr-mecrûru, meçhul يؤذن fiilinin nâib-i fâilidir.
+24|29|8-10|في محل نصب نعت|5|cumle|Cedvel'e göre فيها متاع لكم cümlesi بيوتا'nın ikinci sıfatıdır; vasıflandığı için ondan hâl olması da caizdir.|في محل نصب حال
+24|31|7|نافية|6|la|Cedvel'e göre ولا يبدين'deki لا nâfiyedir ve fiil emrin cevabı olarak mahallen meczûm olan fiillere ma'tûftur; nâhiye olduğu da caizdir.|ناهية
+24|31|15|بالفعل المذكور|5|muteallak|Cedvel'e göre بخمرهن, يضربن fiiline يلقين manası tazmin edilerek ona müteallıktır.
+24|33|10|مبتدأ|6|isim|Cedvel'e göre والذين mübtedâdır, fâ zâiddir; takdiri كاتبوا olan mahzûf fiilin mef'ûlü olup كاتبوهم'un tefsîriyye olduğu da söylenir.|مفعول به
+24|34|12|باسم مذكور|5|muteallak|Cedvel'e göre للمتقين, موعظة kelimesine müteallıktır; موعظة'nin sıfatı olan mahzûfa müteallık olduğu da söylenir.|بمحذوف نعت
+24|37|13-18|في محل رفع نعت|6|cumle|Cedvel'e göre يخافون يوما... cümlesi رجال'in ikinci sıfatıdır; تلهيهم'deki mef'ûl zamirinden hâl ya da beyânî istînâf olduğu da caizdir.|في محل نصب حال,استئنافية لا محل لها
+24|37|14|مفعول به|5|isim|Cedvel'e göre يوما, يخافون fiilinin mef'ûl bihidir (zarf değildir: korkulan şey o gündür).
+24|40|13|خبر|5|isim|Cedvel'e göre ظلمات, takdiri هي ya da هذه olan mahzûf mübtedânın haberidir.
+24|40|5-6|في محل جر نعت|5|cumle|Cedvel'e göre يغشاه موج cümlesi بحر'in sıfatıdır; vasıflandığı için ondan hâl olması da caizdir.|في محل نصب حال
+24|43|20-21|بدل|6|isim|Cedvel'e göre من جبال, cârrın tekrarıyla من السماء'dan bedel-i iştimâldir (her iki من de ibtidâ-i gâye içindir); Ahfeş'e göre من zâiddir ve جبال, ينزل'in mef'ûlüdür.|مفعول به
+24|47|12-14|في محل نصب حال|5|cumle|Cedvel'e göre وما أولئك بالمؤمنين cümlesi فريق'ten hâldir; ما, leyse gibi amel eden nâfiyedir.
+24|51|11-14|اسم كان|5|isim|Cedvel'e göre أن يقولوا سمعنا وأطعنا masdar-ı müevveli kâne'nin muahhar ismidir; قول ise öne geçmiş haberidir.
+24|53|2|مفعول مطلق|5|isim|Cedvel'e göre جهد أيمانهم, anlamca fiile denk düşen ya da nev'ini bildiren mef'ûl-i mutlaktır; "cehd ederek" anlamında hâl olduğu da caizdir.|حال
+24|53|10|مبتدأ|6|isim|Cedvel'e göre طاعة mübtedâdır, haberi mahzûftur (yemininizden daha hayırlıdır); mahzûf bir mübtedânın haberi (أمرنا طاعة معروفة) olduğu da söylenir.|خبر
+24|57|7-8|معطوفة لا محل لها|5|cumle|Cedvel'e göre ومأواهم النار cümlesi takdir edilen bir istînâfa ma'tûftur (بل هم مقهورون ومأواهم النار).
+24|58|13|مفعول مطلق|6|isim|Cedvel'e göre ثلاث مرات, sayısını bildirerek masdarın yerini tutan mef'ûl-i mutlaktır; sabah, öğle ve yatsı vakitleriyle açıklandığı için zarf sayanlar da vardır.|ظرف
+24|60|7|زائدة|5|fa|Cedvel'e göre فليس'teki fâ zâiddir; القواعد mevsûlle vasıflandığı (ya da el- mevsûl olduğu) için şarta benzemiştir ve ليس عليهن جناح cümlesi onun haberidir.
+24|60|16-17|مبتدأ|5|isim|Cedvel'e göre وأن يستعففن masdar-ı müevveli mübtedâdır, haberi خير'dir.
+24|61|12|زائدة|6|la|Cedvel'e göre ولا على أنفسكم'deki لا, nefyi te'kid için zâiddir; ismi mahzûf cins nefyi yapan لا olduğu da söylenir.|نافية للجنس
