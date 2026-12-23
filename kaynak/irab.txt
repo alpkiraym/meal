@@ -1100,3 +1100,40 @@
 21|95|0|خبر|6|isim|Cedvel'e göre حرام, masdar-ı müevvelden (أنهم لا يرجعون) mukaddem haberdir; Ahfeş'e göre mübtedâdır ve masdar onun fâili olarak haberin yerini tutar.|مبتدأ
 21|97|4|مبتدأ|6|isim|Cedvel'e göre هي, zamîr-i şe'n olup mübtedâdır; شاخصة mukaddem haber, أبصار muahhar mübtedâdır ve bu cümle onun haberidir.
 21|102|0-2|في محل رفع خبر|6|cumle|Cedvel'e göre لا يسمعون حسيسها cümlesi inne'nin ikinci haberidir; مبعدون'daki zamirden hâl olduğu da söylenir.|في محل نصب حال
+22|2|0|بالفعل المذكور|6|muteallak|Cedvel'e göre يوم, تذهل fiiline müteallık zaman zarfıdır; عظيم'e müteallık olduğu, زلزلة'den bedel-i iştimâl olduğu ya da takdir edilen اذكر'in mef'ûlü olduğu da söylenir.|باسم مذكور,بفعل محذوف
+22|2|17|خبر كان|5|isim|Cedvel'e göre بسكارى, leyse gibi amel eden nâfiye ما'nın haberidir; lafzen zâid bâ ile mecrûr, mahallen mansûbdur.
+22|2|2-11|استئنافية لا محل لها|6|cumle|Cedvel'e göre تذهل كل مرضعة... cümlesi beyânî istînâftır; içinde takdir edilen bir zamirle زلزلة'den ya da الساعة'den hâl olduğu da caizdir.|في محل نصب حال
+22|4|2-10|نائب فاعل|5|isim|Cedvel'e göre أنه من تولاه... masdar-ı müevveli, meçhul كتب fiilinin nâib-i fâilidir; كتب'e قضي manası tazmin edilmiştir.
+22|4|5-6|مبتدأ|6|isim|Cedvel'e göre فأنه يضله masdar-ı müevveli, haberi mahzûf bir mübtedâdır (فإضلاله حاصل); mahzûf bir mübtedânın haberi olduğu da söylenir.|خبر
+22|5|9-10|تعليلية لا محل لها|6|cumle|Cedvel'e göre فإنا خلقناكم cümlesi, takdir edilen şart cevabını (فانظروا) ta'lîl eder; fâ ile gelmiş şart cevabı olduğu da caizdir.|في محل جزم جواب الشرط
+22|8|8|زائدة|5|la|Cedvel'e göre ولا هدى'deki لا, nefyi te'kid için zâiddir; هدى, علم'e ma'tûftur.
+22|9|0|حال|5|isim|Cedvel'e göre ثاني عطفه, يجادل'in fâilinden hâldir (büyüklenerek yan çizen).
+22|11|18-20|في محل نصب حال|6|cumle|Cedvel'e göre خسر الدنيا والآخرة cümlesi hâldir; istînâf ya da انقلب cümlesinden bedel olduğu da söylenir.|استئنافية لا محل لها
+22|13|1|لام الابتداء|6|lam|Cedvel'e göre لمن'deki lâm ibtidâ lâmıdır; يدعو'ya يزعم manası tazmin edilmiş, fiil bu lâm sebebiyle amelden alıkonmuştur (ta'lîk). Lâmın zâid olduğunu söyleyenler de vardır, İbn Hişâm bunu çok şâz bulur.
+22|17|10-15|في محل رفع خبر إنّ|6|cumle|Cedvel'e göre إن الله يفصل بينهم cümlesi ilk inne'nin haberidir; haberin mahzûf (مفترقون) olup bu cümlenin onu tefsir ettiği de söylenir.|تفسيرية لا محل لها
+22|19|2-4|في محل رفع نعت|5|cumle|Cedvel'e göre اختصموا في ربهم cümlesi خصمان'ın sıfatıdır; iki taraf birer topluluk olduğu için fiil çoğul gelmiştir.
+22|22|5-6|بدل|6|isim|Cedvel'e göre من غم, cârrın tekrarıyla öncesindeki منها'dan bedeldir; من'in ta'lîl için olup يخرجوا'ya müteallık olduğu da caizdir.
+22|23|18|معطوف|6|isim|Cedvel'e göre لؤلؤا, mahzûf mef'ûle ma'tûftur (يحلون'a يلبسون manası tazmin edilmiştir: حليا من أساور); من zâid sayılırsa أساور'un mahalline ma'tûf olur.
+22|24|3-4|بمحذوف حال|5|muteallak|Cedvel'e göre من القول, الطيب'den hâl olan mahzûfa müteallıktır.
+22|25|13|فاعل|5|isim|Cedvel'e göre العاكف, hâl yerinde masdar olan سواء'nın fâilidir.
+22|25|3-6|معطوفة لا محل لها|6|cumle|Cedvel'e göre ويصدون عن سبيل الله cümlesi sıla cümlesine ma'tûftur; takdir edilen هم ile hâl olduğu da söylenir.|في محل نصب حال
+22|26|5|تفسيرية|6|in|Cedvel'e göre أن لا تشرك'teki أن tefsîriyyedir (بوأنا'ya بينا manası tazmin edilerek); bazı mu'ribler zâid olduğunu söyler.|زائدة
+22|27|9-12|في محل جر نعت|5|cumle|Cedvel'e göre يأتين من كل فج عميق cümlesi كل ضامر'ın sıfatıdır; نون fâil olup ضوامر'e döner.
+22|30|14|مستثنى|5|isim|Cedvel'e göre ما, munkatı' istisnâ ile mansûb mahallindedir; muttasıl olduğu da söylenir.
+22|31|12-13|في محل رفع خبر|6|cumle|Cedvel'e göre فتخطفه الطير cümlesi takdiri هو olan mahzûf mübtedânın haberidir; isim cümlesi كأنما خر cevabına ma'tûftur.
+22|36|0|مفعول به|5|isim|Cedvel'e göre البدن, sonrakinin tefsir ettiği takdiri جعلنا olan mahzûf fiilin mef'ûlüdür (iştigâl).
+22|36|6-8|في محل نصب حال|6|cumle|Cedvel'e göre لكم فيها خير cümlesi جعلناها'daki gâib zamirden hâldir; öncesini pekiştiren istînâf olduğu da caizdir.|استئنافية لا محل لها
+22|39|1|نائب فاعل|5|isim|Cedvel'e göre للذين câr-mecrûru, meçhul أذن fiilinin nâib-i fâilidir; بأنهم ظلموا masdarı da أذن'e müteallıktır.
+22|40|0|خبر|6|isim|Cedvel'e göre الذين, takdiri هم olan mahzûf mübtedânın haberidir; önceki mevsûllerden bedel ya da takdir edilen أعني'nin mef'ûlü olduğu da caizdir.|بدل,مفعول به
+22|40|7-10|مستثنى|6|isim|Cedvel'e göre أن يقولوا ربنا الله masdar-ı müevveli munkatı' istisnâ ile mansûbdur; Suyûtî istisnâyı müferrağ sayarak masdarı hazfedilmiş bir harf-i cerle (بقولهم) mecrûr kabul eder.|جار ومجرور
+22|40|26|مفعول مطلق|5|isim|Cedvel'e göre كثيرا, masdarın sıfatı olarak onun yerini tutan mef'ûl-i mutlaktır (ذكرا كثيرا).
+22|40|22-25|في محل رفع نعت|5|cumle|Cedvel'e göre يذكر فيها اسم الله cümlesi مساجد'in ve öncekilerin sıfatıdır.
+22|45|0|مبتدأ|6|isim|Cedvel'e göre كأين, sayıdan kinaye bir isim olarak mübtedâdır; أهلكناها'nın tefsir ettiği mahzûf fiille iştigâl üzere mef'ûl bih olduğu da caizdir.|مفعول به
+22|46|4|سببية|5|fa|Cedvel'e göre فتكون'deki fâ sebebiyye fâsıdır; fiil gizli أن ile mansûbdur ve masdar, sözden çıkarılan bir masdara ma'tûftur.
+22|46|13|تعليلية|5|fa|Cedvel'e göre فإنها'daki fâ ta'lîliyyedir; ها ise zamîr-i şe'n olup inne'nin ismidir.
+22|51|2-3|بالفعل المذكور|5|muteallak|Cedvel'e göre في آياتنا, سعوا fiiline (هدموا ya da اجتهدوا manası tazmin edilerek) müteallıktır.
+22|58|11|مفعول به ثان|6|isim|Cedvel'e göre رزقا, "rızık olarak verilen şey" anlamında ikinci mef'ûldür; sırf fiil kastedilirse mef'ûl-i mutlak olur.|مفعول مطلق
+22|59|2|في محل نصب نعت|4|cumle|Cedvel'e göre يرضونه cümlesi مدخلا'nın sıfatıdır.
+22|71|14-17|في محل نصب حال|6|cumle|Cedvel'e göre وما للظالمين من نصير cümlesi hâldir; istînâfiyye olduğu da söylenir.|استئنافية لا محل لها
+22|72|22|مبتدأ|5|isim|Cedvel'e göre النار mübtedâdır, haberi وعدها cümlesidir; mahzûf هو mübtedâsının haberi olduğu da söylenir.|خبر
+22|78|14|مفعول به|6|isim|Cedvel'e göre ملة, takdiri اتبعوا olan mahzûf fiilin mef'ûlüdür; mahzûf fiilin mef'ûl-i mutlakı (توسعة ملة), nez'-i hâfızla mansûb ya da muzâf hazfiyle hâl olduğu da söylenir.|مفعول مطلق,حال
