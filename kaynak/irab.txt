@@ -1057,3 +1057,46 @@
 20|133|6-12|معطوفة لا محل لها|5|cumle|Cedvel'e göre أولم تأتهم بينة cümlesi, mukadder istînâf bir cümleye ma'tûftur: "Diğer âyetler gelmedi mi de apaçık delil gelmedi mi?"
 20|134|1-2|فاعل|6|isim|Cedvel'e göre لو'dan sonraki أنا أهلكناهم masdar-ı müevveli, takdiri ثبت olan mahzûf fiilin fâilidir.
 20|134|12|سببية|5|fa|Cedvel'e göre فنتبع'deki fâ sebebiyye fâsıdır; fiil gizli أن ile mansûbdur ve masdar, tahdîzden çıkarılan bir masdara ma'tûftur.
+21|2|0-6|تعليلية لا محل لها|5|cumle|Cedvel'e göre ما يأتيهم من ذكر... cümlesinin mahalli yoktur, önceki ifadeye ta'lîl hükmündedir.
+21|2|4-5|بالفعل المذكور|5|muteallak|Cedvel'e göre من ربهم, يأتيهم fiiline müteallıktır; ذكر'e sıfat ya da hâl olarak mahzûfa müteallık olduğu da söylenir.|بمحذوف نعت,بمحذوف حال
+21|3|1|فاعل|5|isim|Cedvel'e göre قلوبهم, ism-i fâil olan لاهية'nin fâilidir.
+21|3|4|بدل|6|isim|Cedvel'e göre الذين, أسروا fiilinin fâili olan zamirden bedeldir; mübtedâ, mahzûf mübtedânın haberi ya da "ekelûnî'l-berâgîs" lügatine göre fâil olduğu da söylenir.|مبتدأ,خبر,فاعل
+21|5|9|رابطة لجواب الشرط|5|fa|Cedvel'e göre فليأتنا'daki fâ, takdir edilen bir şartın cevabına bağlayan fâdır: "Dediğimiz gibi değil de bir resulse bize bir âyet getirsin."
+21|5|11|مصدرية|5|ma|Cedvel'e göre كما'daki ما masdariyyedir (إتيانا كإرسال الأولين); mevsûl olduğu da caizdir.|موصولة
+21|8|2|مفعول به ثان|5|isim|Cedvel'e göre جسدا, جعلناهم'ın ikinci mef'ûlüdür; جعل "yarattı" anlamında alınırsa hâl olduğu da söylenir.|حال
+21|11|2-3|تمييز|5|isim|Cedvel'e göre من قرية, haberî كم'in temyîzidir; كم ise mukaddem mef'ûl bihtir.
+21|14|2|مفعول مطلق|6|isim|Cedvel'e göre ويلنا, mahzûf bir fiilin mef'ûl-i mutlakıdır ve يا tenbîh edatıdır; يا'nın nidâ (tahassur) edatı, ويلنا'nın münâdâ olduğu da söylenir.|منادى
+21|15|3|خبر كان|5|isim|Cedvel'e göre دعواهم, ما زالت'in haberidir; ismi تلك'tir.
+21|15|7|نعت|5|isim|Cedvel'e göre خامدين, حصيدا'nın sıfatıdır; جعلناهم'deki zamirden hâl ya da حصيدا'dan bedel olduğu da söylenir.|حال,بدل
+21|21|5-6|استئنافية لا محل لها|6|cumle|Cedvel'e göre هم ينشرون cümlesi, öncesinde inkârî istifham hemzesi takdiriyle istînâfiyyedir; آلهة'nin sıfatı olduğu da caizdir.|في محل نصب نعت
+21|24|6|فعل أمر|5|fiil|Cedvel'e göre هاتوا, nûnun hazfi üzere mebnî câmid bir emir fiilidir.
+21|31|4-6|مفعول لأجله|6|isim|Cedvel'e göre أن تميد بهم masdar-ı müevveli, muzâf hazfiyle (خشية أن تميد) mef'ûlün lehtir; takdir edilen lâm ve لا ile (لئلا تميد) câr-mecrûr olduğu da söylenir.|جار ومجرور
+21|31|10|بدل|6|isim|Cedvel'e göre سبلا, فجاجا'dan bedeldir; سبلا'nın birinci mef'ûl, فجاجا'nın da öne geçmiş sıfat olarak hâl olduğu da söylenir.|مفعول به
+21|33|7-10|في محل نصب حال|5|cumle|Cedvel'e göre كل في فلك يسبحون cümlesi hâldir; كل'in nekre olduğu hâlde mübtedâ olması umûm ya da takdir edilen muzâf sebebiyledir.
+21|34|3-4|بمحذوف نعت|5|muteallak|Cedvel'e göre من قبلك, بشر'in sıfatı olan mahzûfa müteallıktır; جعلنا'ya müteallık olduğu da söylenir.|بالفعل المذكور
+21|36|4-7|جواب الشرط لا محل لها|6|cumle|Cedvel'e göre إن يتخذونك إلا هزوا cümlesi câzim olmayan إذا şartının cevabıdır; cevabın أهذا الذي... olup bu cümlenin i'tirâz olduğu da caizdir.|اعتراضية لا محل لها
+21|39|4|ظرف|6|isim|Cedvel'e göre حين, يعلم'in mahzûf mef'ûlüne müteallık zaman zarfıdır; Ukberî onu يعلم'in mef'ûl bihi yapar.|مفعول به
+21|39|10|زائدة|5|la|Cedvel'e göre ولا عن ظهورهم'deki ikinci لا, nefyi te'kid için zâiddir.
+21|40|2|حال|5|isim|Cedvel'e göre بغتة hâl yerinde masdardır; تأتيهم'e تبغتهم manası tazmin edilerek mef'ûl-i mutlak olduğu da söylenir.|مفعول مطلق
+21|45|9|زائدة|4|ma|Cedvel'e göre إذا ما ينذرون'deki ما zâiddir.
+21|46|0|موطئة للقسم|4|lam|Cedvel'e göre ولئن'deki lâm, kasem için zemin hazırlayan muvatti'e lâmıdır; şartın cevabı, kasem cevabının delâletiyle mahzûftur.
+21|47|8|مفعول مطلق|5|isim|Cedvel'e göre شيئا, masdarın yerini tutan mef'ûl-i mutlaktır (az ya da çok hiçbir zulüm); mef'ûl bih olduğu da caizdir.|مفعول به
+21|52|0|بالفعل المذكور|6|muteallak|Cedvel'e göre إذ, önceki âyetteki آتينا'ya (ya da عالمين'e) müteallık zarftır; takdir edilen اذكر'in mef'ûlü olduğu da caizdir.|بفعل محذوف
+21|56|9-10|باسم مذكور|6|muteallak|Cedvel'e göre على ذلكم, الشاهدين'e müteallıktır; Ukberî sılanın mevsûlden önce gelemeyeceğini söyleyerek buna karşı çıkar.
+21|60|6|نائب فاعل|6|isim|Cedvel'e göre إبراهيم, يقال'e يسمى manası tazmin edilerek nâib-i fâildir; mahzûf mübtedânın haberi ya da haberi mahzûf mübtedâ olduğu, uzak bir ihtimalle münâdâ olduğu da söylenir.|خبر,مبتدأ,منادى
+21|64|5|توكيد|6|isim|Cedvel'e göre أنتم, nasb mahalline iğreti getirilmiş munfasıl zamir olup inne'nin ismini te'kid eder; mübtedâ olup الظالمون'un haberi olduğu da caizdir.|مبتدأ
+21|67|0|اسم فعل|5|fiil|Cedvel'e göre أف, "bıktım" anlamında muzâri ism-i fiildir; Suyûtî'ye göre masdardır.
+21|69|6-7|باسم مذكور|6|muteallak|Cedvel'e göre على إبراهيم, سلاما masdarına müteallıktır; سلاما'nın sıfatı olan mahzûfa müteallık olduğu da söylenir.|بمحذوف نعت
+21|74|0|مفعول به|5|isim|Cedvel'e göre لوطا, sonrakinin tefsir ettiği mahzûf bir fiilin mef'ûlüdür (iştigâl).
+21|74|15|خبر كان|6|isim|Cedvel'e göre فاسقين, كانوا'nın ikinci haberidir; قوم'ün sıfatı ya da ondan hâl olduğu da söylenir.|نعت,حال
+21|74|1-3|تفسيرية لا محل لها|5|cumle|Cedvel'e göre آتيناه حكما وعلما cümlesi, لوطا'yı nasbeden mahzûf fiili tefsir eder.
+21|77|11|حال|6|isim|Cedvel'e göre أجمعين, أغرقناهم'daki gâib zamirden hâldir; o zamirin te'kidi olduğu da söylenir.|توكيد
+21|77|6-9|اعتراضية لا محل لها|6|cumle|Cedvel'e göre إنهم كانوا قوم سوء cümlesi i'tirâziyyedir; beyânî istînâf olduğu da söylenir.|استئنافية لا محل لها
+21|79|11|معطوف|5|isim|Cedvel'e göre الطير, الجبال'e ma'tûftur; vavın maiyyet vavı, الطير'in mef'ûl meah olduğu da caizdir.
+21|83|4-6|جار ومجرور|6|isim|Cedvel'e göre أني مسني الضر masdar-ı müevveli, hazfedilmiş bâ ile (بأني) mecrûrdur ve نادى'ya müteallıktır.
+21|90|14|حال|6|isim|Cedvel'e göre رغبا, hâl yerinde masdardır (راغبين); mef'ûl-i mutlak ya da mef'ûlün leh olduğu da söylenir.|مفعول مطلق,مفعول لأجله
+21|93|1|مفعول به|6|isim|Cedvel'e göre أمرهم, تقطعوا fiiline قطعوا manası tazmin edilerek mef'ûl bihtir; nez'-i hâfızla (في أمرهم) mansûb olduğu da söylenir.
+21|95|5|زائدة|6|la|Cedvel'e göre أنهم لا يرجعون'daki لا zâiddir (helak edilen kasabanın dünyaya dönüşü haramdır); nâfiye olduğu da söylenir.|نافية
+21|95|0|خبر|6|isim|Cedvel'e göre حرام, masdar-ı müevvelden (أنهم لا يرجعون) mukaddem haberdir; Ahfeş'e göre mübtedâdır ve masdar onun fâili olarak haberin yerini tutar.|مبتدأ
+21|97|4|مبتدأ|6|isim|Cedvel'e göre هي, zamîr-i şe'n olup mübtedâdır; شاخصة mukaddem haber, أبصار muahhar mübtedâdır ve bu cümle onun haberidir.
+21|102|0-2|في محل رفع خبر|6|cumle|Cedvel'e göre لا يسمعون حسيسها cümlesi inne'nin ikinci haberidir; مبعدون'daki zamirden hâl olduğu da söylenir.|في محل نصب حال
