@@ -1143,7 +1143,7 @@
 23|14|3|مفعول به ثان|5|isim|Cedvel'e göre علقة, خلقنا fiiline صيرنا manası tazmin edildiği için onun ikinci mef'ûlüdür; مضغة ve عظاما da böyledir.
 23|14|15|حال|5|isim|Cedvel'e göre خلقا, "mahlûk" anlamında أنشأناه'daki gâib zamirden hâldir.
 23|19|7-10|في محل نصب نعت|5|cumle|Cedvel'e göre لكم فيها فواكه كثيرة cümlesi جنات'ın sıfatıdır; جنات من نخيل ile vasıflandığı için ondan hâl olması da caizdir.|في محل نصب حال
-23|20|0|مفعول به|5|isim|Cedvel'e göre شجرة, takdiri أنشأنا olan mahzûf fiilin mef'ûlüdür.
+23|27|2|تفسيرية|4|in|Cedvel'e göre أن اصنع الفلك'teki أن tefsîriyyedir; اصنع cümlesi أوحينا'nın içeriğini açıklar ve mahalli yoktur.
 23|21|4|لام الابتداء|5|lam|Cedvel'e göre لعبرة'deki lâm te'kid için ibtidâ lâmıdır; عبرة inne'nin muahhar ismidir.
 23|24|11-14|في محل نصب حال|6|cumle|Cedvel'e göre يريد أن يتفضل عليكم cümlesi, nekre olan بشر sıfatlandığı için ondan hâldir; بشر'in sıfatı olduğu da caizdir.|في محل رفع نعت
 23|28|3|معطوف|5|isim|Cedvel'e göre من, استويت'teki fâil zamirine ma'tûftur; araya giren أنت o zamiri te'kid eder.
