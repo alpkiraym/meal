@@ -1326,7 +1326,6 @@
 28|23|9|في محل نصب نعت|5|cumle|Cedvel'e göre يسقون cümlesi أمة için sıfattır; أمة sıfatlandığı için ondan hâl olması da caizdir.|في محل نصب حال
 28|24|9|باسم مذكور|6|muteallak|Cedvel'e göre لما'daki ما mevsûldür ve câr-mecrûr فقير'e müteallıktır; فقير "muhtaç" manasını tazammun etmiştir.
 28|27|11|ظرف|5|isim|Cedvel'e göre ثماني zaman zarfıdır ve تأجرني'ye müteallıktır; fiilin mef'ûlü mahzûftur: "bana kendini kiraya vermen".
-28|28|4|مفعول به|5|isim|Cedvel'e göre أيما, قضيت'in öne geçmiş mef'ûl bihi olan câzim şart ismidir; ما zâidedir.
 28|32|18-19|بفعل محذوف|6|muteallak|Cedvel'e göre إلى فرعون, takdiri "اذهب" olan mahzûf fiile müteallıktır; برهانان için ikinci bir sıfata (مرسلان) müteallık olduğu da söylenir.|بمحذوف نعت
 28|38|10|نعت|6|isim|Cedvel'e göre غيري, lafzen mecrûr إله için sıfattır; علمت iki mef'ûl alıyor sayılırsa غيري ikinci mef'ûl olur.|مفعول به ثان
 28|38|25-28|اعتراضية لا محل لها|5|cumle|Cedvel'e göre وإني لأظنه من الكاذبين cümlesi i'tirâziyyedir; nidânın cevabına atfedilmiş olması da caizdir.|معطوفة لا محل لها
@@ -1342,3 +1341,35 @@
 28|58|8-11|في محل نصب حال|6|cumle|Cedvel'e göre لم تسكن من بعدهم cümlesi مساكنهم'dan hâldir, âmili işarettir; تلك'in ikinci haberi ya da istînâf-ı beyânî olduğu da söylenir.|في محل رفع خبر,استئنافية لا محل لها
 28|64|10-12|فاعل|6|isim|Cedvel'e göre لو'dan sonraki أنهم كانوا يهتدون masdar-ı müevveli, takdiri "ثبت" olan mahzûf fiilin fâilidir.
 28|66|1|بالفعل المذكور|5|muteallak|Cedvel'e göre عليهم, عميت fiiline müteallıktır; fiil "خفيت" (gizli kaldı) manasını tazammun etmiştir.
+28|67|1|مبتدأ|5|isim|Cedvel'e göre أمّا'dan sonraki من mevsûldür ve mübtedâdır; iki şart edatı bir araya gelmesin diye şart ismi sayılmaz. Haberi fâ ile gelen عسى cümlesidir.
+28|76|13-17|في محل رفع خبر إنّ|5|cumle|Cedvel'e göre لتنوء بالعصبة أولي القوة cümlesi, ما'nın sılası içindeki إن مفاتحه'nin haberidir; lâm müzahlakadır.
+28|78|3-4|بمحذوف حال|5|muteallak|Cedvel'e göre على علم, أوتيته'deki nâib-i fâilden hâle müteallıktır; عندي ise علم için sıfata müteallıktır.
+28|78|23-27|اعتراضية لا محل لها|5|cumle|Cedvel'e göre ولا يسأل عن ذنوبهم المجرمون cümlesi, iki ma'tûf arasına girmiş i'tirâz cümlesidir; vav i'tirâziyyedir.
+28|80|4|مفعول مطلق|5|isim|Cedvel'e göre ويلكم, kullanılmayan mahzûf bir fiilin mef'ûl-i mutlakıdır; cümle bedduâ için i'tirâziyyedir.
+28|80|12-15|اعتراضية لا محل لها|6|cumle|Cedvel'e göre ولا يلقاها إلا الصابرون cümlesi iki ma'tûf arasına girmiş i'tirâziyyedir; hâl olduğu da söylenir.|في محل نصب حال
+28|81|9|في محل جر نعت|6|cumle|Cedvel'e göre ينصرونه cümlesi فئة için sıfattır (lafzına göre mecrûr, mahalline göre merfû'); له hâl sayılırsa bu cümle كان'ın haberi olur.|في محل رفع نعت,في محل نصب خبر كان
+28|82|22|اسم فعل|6|fiil|Cedvel'e göre ويكأنه'deki وي, "hayret ederim" (أعجب) manasında muzârî ism-i fiildir; كأنّ teşbih harfidir ve hâ zamîr-i şe'n olarak ismidir. Cedvel bu kelimedeki pek çok tahrîcten en sadesini seçtiğini söyler.
+28|83|1|بدل|5|isim|Cedvel'e göre الدار, işaret ismi تلك'den bedeldir; sıfatı olduğu da söylenir.|نعت
+28|83|10|زائدة|5|la|Cedvel'e göre ولا فسادا'daki lâ, nefyi pekiştirmek için zâiddir; فسادا, علوا'ya atfedilmiştir.
+28|84|9-17|تعليلية لا محل لها|6|cumle|Cedvel'e göre فلا يجزى الذين عملوا السيئات… cümlesi, takdir edilen cevabın (فله مثلها) ta'lîlidir; mahalli yoktur.
+29|2|4-6|جار ومجرور|6|isim|Cedvel'e göre أن يقولوا آمنا masdar-ı müevveli hazfedilmiş lâm ile mecrûrdur ve يتركوا'ya müteallıktır; hazfedilmiş bâ ile mecrûr olup nâib-i fâilden hâle müteallık olduğu da söylenir. أن يتركوا ise حسب'in iki mef'ûlünün yerini tutar.
+29|4|8|تمييز|6|isim|Cedvel'e göre ساء'nın fâili vücûben gizli zamirdir, ما bu fâilin temyîzidir, zemmedilen (mahsûs) mahzûftur: حكمهم; ما'nın mevsûl olup fâil olması da caizdir.|فاعل
+29|5|5-8|تعليلية لا محل لها|6|cumle|Cedvel'e göre فإن أجل الله لآت cümlesi, takdir edilen şart cevabının (فليستعد له) ta'lîlidir; mahalli yoktur.
+29|8|3|مفعول مطلق|5|isim|Cedvel'e göre حسنا, muzâf takdiriyle (إيصاء ذا حسن) sıfatı olduğu masdarın yerine geçen mef'ûl-i mutlaktır; mahzûf bir fiilin (أحسن إليهما) mef'ûl-i mutlakı olduğu da söylenir.
+29|8|11|بمحذوف حال|5|muteallak|Cedvel'e göre به, ليس'in muahhar ismi olan علم'den hâle müteallıktır; ليس'in mahzûf haberine müteallık olduğu da söylenir.|بمحذوف خبر
+29|10|0-1|بمحذوف خبر|5|muteallak|Cedvel'e göre ومن الناس, muahhar mübtedâ من'ın öne geçmiş haberine müteallıktır; takdir edilen bir mübtedâ için sıfat olup haberin من يقول olduğu da söylenir.|بمحذوف نعت
+29|12|7|لام الأمر|5|lam|Cedvel'e göre ولنحمل'deki lâm emir lâmıdır; mütekellim fiilinde emir, va'di pekiştirir. Arkasından gelen وما هم بحاملين cümlesi i'tirâziyyedir.
+29|14|7|ظرف|5|isim|Cedvel'e göre ألف zaman zarfıdır ve لبث'e müteallıktır; خمسين müstesnâ, عاما temyîzdir.
+29|16|0|معطوف|5|isim|Cedvel'e göre وإبراهيم, 14. âyetteki نوحا'ya (ya da 15. âyetteki أنجيناه'nın zamirine) atfedilmiştir; takdiri "اذكر" olan mahzûf fiilin mef'ûlü olması da söylenir.|مفعول به
+29|17|17|مفعول به|5|isim|Cedvel'e göre رزقا, يملكون'un mef'ûl bihidir; manaca fiile denk düştüğü için (يرزقونكم رزقا) masdarın yerine geçen mef'ûl-i mutlak olduğu da söylenir.|مفعول مطلق
+29|17|8-17|تعليلية لا محل لها|5|cumle|Cedvel'e göre إن الذين تعبدون… لا يملكون لكم رزقا cümlesi "ta'lîlin ta'lîli"dir, mahalli yoktur.
+29|24|0|استئنافية|5|fa|Cedvel'e göre فما كان'daki fâ istînâfiyyedir ve İbrâhîm kıssasına dönüşü bildirir; âtıfe olup aradaki kısmın i'tirâz olduğu da söylenir.|عاطفة
+29|25|7|مفعول لأجله|5|isim|Cedvel'e göre مودة, اتخذتم'ün mef'ûlün lehidir.
+29|25|8|مضاف إليه|6|isim|Cedvel'e göre بينكم, مودة'nin muzâfun ileyhidir ve mecrûrdur; zarfta genişletme (tevessü') yapılmıştır.
+29|28|7-13|في محل نصب حال|5|cumle|Cedvel'e göre ما سبقكم بها من أحد من العالمين cümlesi, الفاحشة'den ya da fâilden hâldir.
+29|33|1|زائدة|5|in|Cedvel'e göre ولما أن جاءت'teki أن zâidedir.
+29|33|17|مفعول به|6|isim|Cedvel'e göre وأهلك, Sîbeveyh'in görüşüyle takdiri "ننجي" olan mahzûf fiilin mef'ûl bihidir; Ahfeş ise mahalli hem cer hem nasb olan منجوك'teki kâfın mahalline atfını caiz görür.|معطوف
+29|34|6|مفعول به|5|isim|Cedvel'e göre رجزا, ism-i fâil منزلون'un mef'ûl bihidir.
+29|36|0-1|بفعل محذوف|5|muteallak|Cedvel'e göre وإلى مدين, takdiri "أرسلنا" olan mahzûf fiile müteallıktır; شعيبا, أخاهم'den atf-ı beyân ya da bedeldir.
+29|40|3|بمحذوف خبر|5|muteallak|Cedvel'e göre فمنهم, muahhar mübtedâ من أرسلنا'nın öne geçmiş haberine müteallıktır; takdir edilen mübtedânın (بعض منهم) sıfatı olup haberin mevsûl olduğu da söylenir.|بمحذوف نعت
+29|41|11-15|في محل نصب حال|6|cumle|Cedvel'e göre وإن أوهن البيوت لبيت العنكبوت cümlesi hâldir; istînâfiyye olması da caizdir.|استئنافية لا محل لها
