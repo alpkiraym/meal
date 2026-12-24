@@ -1297,3 +1297,48 @@
 27|48|5-7|في محل رفع نعت|6|cumle|Cedvel'e göre يفسدون في الأرض cümlesi تسعة için sıfattır; رهط için sıfat olup mahallen mecrûr olması da caizdir.|في محل جر نعت
 27|51|5-8|جار ومجرور|6|isim|Cedvel'e göre أنا دمرناهم masdar-ı müevveli hazfedilmiş bâ ile mecrûrdur ve عاقبة'ye müteallıktır; عاقبة'den bedel ya da mahzûf mübtedânın (هي) haberi olduğu da söylenir.|بدل,خبر
 27|54|1|بفعل محذوف|5|muteallak|Cedvel'e göre إذ, لوطا'yı nasbeden mahzûf fiile (اذكر) müteallıktır; لوطا'dan bedel-i iştimâl olduğu da söylenir.
+27|56|5-6|اسم كان|5|isim|Cedvel'e göre أن قالوا masdar-ı müevveli كان'ın ismidir; جواب ise öne geçmiş haberdir.
+27|60|14-19|في محل نصب نعت|6|cumle|Cedvel'e göre ما كان لكم أن تنبتوا شجرها cümlesi حدائق için sıfattır; حدائق sıfatla belirlendiği için ondan hâl olması da caizdir. أن تنبتوا masdarı كان'ın ismidir.|في محل نصب حال
+27|62|14|زائدة|5|ma|Cedvel'e göre قليلا ما'daki ما azlığı pekiştirmek için zâiddir; قليلا ise تذكرون'un, sıfatı olduğu masdarın yerine geçen mef'ûl-i mutlakıdır.
+27|67|3|بفعل محذوف|6|muteallak|Cedvel'e göre إذا, şart manası taşıyan zarftır ve sonrasının açıkladığı mahzûf fiile (أنخرج) müteallıktır; إنّ'nin sonrası öncesine amel etmez.
+27|67|6|معطوف|5|isim|Cedvel'e göre آباؤنا, كان'ın ismi olan muttasıl zamire atfedilmiştir; araya ترابا girdiği için munfasıl tekid zamiri olmadan atıf caiz olmuştur.
+27|67|7-8|تفسيرية لا محل لها|6|cumle|Cedvel'e göre أئنا لمخرجون cümlesi, takdir edilen şart cevabını (أنخرج) açıklayan tefsîr cümlesidir; mahalli yoktur.
+27|71|1|بمحذوف خبر|5|muteallak|Cedvel'e göre متى, zaman zarfı olarak mahallen mansûb istifham ismidir ve هذا mübtedâsının öne geçmiş mahzûf haberine müteallıktır.
+27|72|2-8|فاعل|6|isim|Cedvel'e göre عسى burada tâm fiildir; أن يكون… masdar-ı müevveli fâilidir. يكون'un ismi mahzûf zamîr-i şe'ndir, ردف cümlesi haberidir.
+27|72|5|بالفعل المذكور|5|muteallak|Cedvel'e göre لكم, ردف fiiline müteallıktır; fiil "قرب" (yaklaştı) manasını tazammun etmiştir. Lâmın zâide, zamirin mef'ûl olduğu da söylenir.
+27|82|10-15|بالفعل المذكور|6|muteallak|Cedvel'e göre أن الناس كانوا… masdar-ı müevveli hazfedilmiş bir harf-i cerle (بأنّ) mecrûrdur ve تكلمهم fiiline müteallıktır.
+27|82|9|في محل نصب نعت|5|cumle|Cedvel'e göre تكلمهم cümlesi دابة için sıfattır.
+27|83|6|بمحذوف حال|6|muteallak|Cedvel'e göre ممن, من كل'den bedel olduğu için onun müteallık olduğu şeye, yani فوجا'dan hâle müteallıktır.
+27|88|6|مفعول مطلق|5|isim|Cedvel'e göre مرّ, تمر'un mef'ûl-i mutlakıdır.
+27|88|4-7|في محل نصب حال|6|cumle|Cedvel'e göre وهي تمر مر السحاب cümlesi, جامدة'deki gizli zamirden hâldir; vav hâliyyedir.
+27|90|3-6|في محل رفع خبر|6|cumle|Cedvel'e göre كبت وجوههم في النار cümlesi mahzûf bir mübtedânın (هم) haberidir; bu isim cümlesi fâ ile bağlanmış şart cevabıdır.
+28|7|4|تفسيرية|5|in|Cedvel'e göre أن tefsîriyyedir; masdariyye olup masdarın hazfedilmiş bâ ile أوحينا'ya müteallık olması da caizdir.|مصدرية
+28|8|3|لام العاقبة|5|lam|Cedvel'e göre ليكون'daki lâm, âkıbet (sonuç) lâmıdır; Firavun ailesi onu düşman olsun diye almadı, ama iş buna vardı. Masdar-ı müevvel التقطه'ya müteallıktır.
+28|8|7-12|اعتراضية لا محل لها|5|cumle|Cedvel'e göre إن فرعون وهامان… كانوا خاطئين cümlesi, iki ma'tûf (التقطه ve 9. âyetteki قالت) arasına girmiş i'tirâz cümlesidir.
+28|8|4|بمحذوف حال|5|muteallak|Cedvel'e göre لهم, يكون'un haberi olan عدوا'dan hâle (öne geçen sıfat) müteallıktır.
+28|9|3|خبر|5|isim|Cedvel'e göre قرة عين, takdiri "هو" olan mahzûf mübtedânın haberidir.
+28|10|5|مخففة من الثقيلة|5|in|Cedvel'e göre إن ağırdan hafifletilmiş ve vücûben mühmel inne'dir; لتبدي'deki lâm fârikadır.
+28|15|21-22|بالفعل المذكور|5|muteallak|Cedvel'e göre على الذي, استغاثه fiiline müteallıktır; fiil "استنصره" (ondan yardım istedi) manasını tazammun ettiği için على ile gelmiştir.
+28|15|19-20|بمحذوف صلة|5|muteallak|Cedvel'e göre ikinci من شيعته, mevsûl الذي'nin mahzûf sılasına müteallıktır; ilk من شيعته ise هذا'nın haberidir.
+28|18|1-2|باسم مذكور|5|muteallak|Cedvel'e göre في المدينة, أصبح'in haberi olan خائفا'ya müteallıktır.
+28|18|4|في محل نصب خبر كان|6|cumle|Cedvel'e göre يترقب cümlesi أصبح'in ikinci haberidir; خائفا'daki gizli zamirden hâl ya da خائفا'dan bedel olduğu da söylenir.|في محل نصب حال
+28|20|14|رابطة لجواب الشرط|5|fa|Cedvel'e göre فاخرج'deki fâ, takdir edilen bir şartın cevabına bağlayan fâdır: "Kurtulmak istiyorsan çık."
+28|23|9|في محل نصب نعت|5|cumle|Cedvel'e göre يسقون cümlesi أمة için sıfattır; أمة sıfatlandığı için ondan hâl olması da caizdir.|في محل نصب حال
+28|24|9|باسم مذكور|6|muteallak|Cedvel'e göre لما'daki ما mevsûldür ve câr-mecrûr فقير'e müteallıktır; فقير "muhtaç" manasını tazammun etmiştir.
+28|27|11|ظرف|5|isim|Cedvel'e göre ثماني zaman zarfıdır ve تأجرني'ye müteallıktır; fiilin mef'ûlü mahzûftur: "bana kendini kiraya vermen".
+28|28|4|مفعول به|5|isim|Cedvel'e göre أيما, قضيت'in öne geçmiş mef'ûl bihi olan câzim şart ismidir; ما zâidedir.
+28|32|18-19|بفعل محذوف|6|muteallak|Cedvel'e göre إلى فرعون, takdiri "اذهب" olan mahzûf fiile müteallıktır; برهانان için ikinci bir sıfata (مرسلان) müteallık olduğu da söylenir.|بمحذوف نعت
+28|38|10|نعت|6|isim|Cedvel'e göre غيري, lafzen mecrûr إله için sıfattır; علمت iki mef'ûl alıyor sayılırsa غيري ikinci mef'ûl olur.|مفعول به ثان
+28|38|25-28|اعتراضية لا محل لها|5|cumle|Cedvel'e göre وإني لأظنه من الكاذبين cümlesi i'tirâziyyedir; nidânın cevabına atfedilmiş olması da caizdir.|معطوفة لا محل لها
+28|42|5|باسم مذكور|6|muteallak|Cedvel'e göre ويوم القيامة, المقبوحين'e müteallıktır; nahivciler el-mevsûlün sılası öncesine amel etmez diye bunu kabul etmez ve يوم'u من المقبوحين'in açıkladığı mahzûf bir fiile (قُبِحوا) bağlar. Cedvel Kur'an'daki örneklerle bağlamanın caiz olduğunu söyler.|بفعل محذوف
+28|43|10|حال|5|isim|Cedvel'e göre بصائر, muzâf takdiriyle (ذا بصائر) الكتاب'tan hâldir; mef'ûlün leh olduğu da söylenir.|مفعول لأجله
+28|47|13|سببية|5|fa|Cedvel'e göre فنتبع'deki fâ sebebiyyedir; fiil, tahdîz bildiren لولا'nın ardından gizli أن ile mansûbtur.
+28|47|1-3|مبتدأ|5|isim|Cedvel'e göre أن تصيبهم مصيبة masdar-ı müevveli, imtinâ' لولا'sından sonra mübtedâdır; haberi vücûben mahzûftur (موجود).
+28|53|8-9|بمحذوف خبر|5|muteallak|Cedvel'e göre من ربنا, إنّ'nin ikinci haberine müteallıktır; tekid manasının âmil olduğu, الحق'tan hâle müteallık olduğu da söylenir.|بمحذوف حال
+28|55|12-14|تعليلية لا محل لها|5|cumle|Cedvel'e göre لا نبتغي الجاهلين cümlesi ta'lîliyyedir, mahalli yoktur.
+28|57|18|حال|6|isim|Cedvel'e göre رزقا, "rızık olarak verilen" manasında ثمرات'tan hâldir; يجبى "rızıklandırılırlar" manasında olduğu için mef'ûl-i mutlak, ya da takdir edilen bir fiilin mef'ûlün lehi olduğu da söylenir.|مفعول مطلق,مفعول لأجله
+28|57|13-17|في محل نصب نعت|5|cumle|Cedvel'e göre يجبى إليه ثمرات كل شيء cümlesi حرما için ikinci sıfattır; حرما sıfatlandığı için ondan hâl olması da caizdir.|في محل نصب حال
+28|58|5|مفعول به|6|isim|Cedvel'e göre معيشتها, بطرت'in mef'ûl bihidir; fiil "خسرت" manasını tazammun etmiştir. Muzâf takdiriyle (أيام معيشتها) zarf olduğu ya da nez'-i hâfızla (في معيشتها) mansûb olduğu da söylenir.|ظرف
+28|58|8-11|في محل نصب حال|6|cumle|Cedvel'e göre لم تسكن من بعدهم cümlesi مساكنهم'dan hâldir, âmili işarettir; تلك'in ikinci haberi ya da istînâf-ı beyânî olduğu da söylenir.|في محل رفع خبر,استئنافية لا محل لها
+28|64|10-12|فاعل|6|isim|Cedvel'e göre لو'dan sonraki أنهم كانوا يهتدون masdar-ı müevveli, takdiri "ثبت" olan mahzûf fiilin fâilidir.
+28|66|1|بالفعل المذكور|5|muteallak|Cedvel'e göre عليهم, عميت fiiline müteallıktır; fiil "خفيت" (gizli kaldı) manasını tazammun etmiştir.
