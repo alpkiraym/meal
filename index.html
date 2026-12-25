@@ -231,8 +231,8 @@ html.ok-ac,html.ok-ac body{overflow:hidden}html.ok-ac .gab,html.ok-ac .sig,html.
 .ok-dim{position:absolute;inset:0;background:rgba(20,28,22,.28)}.ok-pan{position:absolute;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;max-height:70%;overflow-y:auto;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.2);padding:10px 18px calc(18px + env(safe-area-inset-bottom))}.ok-pan .tut{display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 8px}.ok-pan h2{font:700 1.1rem var(--serif);color:var(--green);margin:0 0 6px}.ok-pan p{margin:0 0 4px;font-size:1.02rem}.ok-kn{color:var(--muted)}
 .ok-dg{display:flex;gap:8px;margin-top:14px}.ok-dg>*{flex:1;display:grid;place-items:center;min-height:46px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--green);font:600 .88rem/1.2 var(--sans);text-align:center;text-decoration:none;cursor:pointer;padding:6px}
 .ok-gt{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ok-gt label{display:block;font-size:.82rem;color:var(--muted)}.ok-gt select,.ok-gt input{display:block;width:100%;height:46px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;font-size:1rem;padding:0 10px}.ok-gt form{grid-column:1/-1;display:flex;gap:8px;align-items:flex-end}.ok-gt form label{flex:1}.ok-gt form button{height:46px;padding:0 24px;border:0;border-radius:12px;background:var(--dugme);color:var(--dugme-yazi);font-weight:600;cursor:pointer}
-.ok-md{display:flex;gap:10px}.ok-md button{flex:1;border:1px solid var(--line);border-radius:12px;background:none;padding:12px 8px;cursor:pointer}.ok-md b{display:block}.ok-md small{color:var(--muted)}.ok-md .on{border-color:var(--green);background:var(--green-soft);color:var(--green)}
-.ok-by{display:flex;align-items:center;gap:10px;margin-top:14px}.ok-by span{flex:1}.ok-by button{width:60px;height:46px;border:1px solid var(--line);border-radius:12px;background:none;font-family:var(--ar);font-size:1.15rem;color:var(--green);cursor:pointer}
+.ok-sec{display:flex;flex:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}.ok-ust .ok-sec button{min-width:0;height:34px;padding:0 10px;border-radius:0;font-size:.84rem;color:var(--ink)}.ok-ust .ok-sec .on{background:var(--dugme);color:var(--dugme-yazi);font-weight:600}.ok-ust .ok-ad{text-align:left;padding:0 2px}.ok-ad span,.ok-ad small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.ok-by{display:flex;align-items:center;gap:10px;margin-top:6px}.ok-by span{flex:1}.ok-by button{width:60px;height:46px;border:1px solid var(--line);border-radius:12px;background:none;font-family:var(--ar);font-size:1.15rem;color:var(--green);cursor:pointer}
 </style>
 <!-- ===== TEMA · Giray Akademi (araclar/tema_uygula.py yazar, elle düzeltilmez) ===== -->
 <style>
@@ -1225,9 +1225,10 @@ mark{background:#6b5620;color:#fff}
     if(p==null) p=d.s?okSayfa(d.s,d.a):0;
     if(!d.s||okSayfa(d.s,d.a)!==p){ d.s=SYF[p][0]; d.a=SYF[p][1]; }
     document.title="Kur'an oku · Kur'ân Meali";
-    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okX" aria-label="Okuma modundan çık">✕</button><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><button type="button" id="okAa" aria-label="Görünüm ve yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div>';
+    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okX" aria-label="Okuma modundan çık">✕</button><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><div class="ok-sec" role="group" aria-label="Okuma biçimi"><button type="button" data-md="sayfa">Sayfa</button><button type="button" data-md="kayan">Kayan</button></div><button type="button" id="okAa" aria-label="Yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div>';
     document.getElementById('okX').onclick=function(){ if(OK&&OK.ic) history.back(); else git('#/',true); };
     document.getElementById('okGit').onclick=okGitPanel; document.getElementById('okAa').onclick=okAaPanel;
+    OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ b.onclick=function(){ if(!MUS||OK.d.mod===b.dataset.md) return; okPanelKapat(); OK.d.mod=b.dataset.md; okYaz(); okCiz(); }; });
     if(yeni) OK.ic=okOnce; 
     okMetin().then(function(){ if(OK) okCiz(); }).catch(function(){ var g=document.getElementById('okGov'); if(g) g.innerHTML='<p class="bos">Metin yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.</p>'; });
   }
@@ -1243,7 +1244,7 @@ mark{background:#6b5620;color:#fff}
     document.getElementById('okAd').textContent=OK.d.mod==='sayfa'?okSureler(p):s+'. '+S[s-1][0]; document.getElementById('okAlt').textContent=okCuz(p)+'. cüz · sayfa '+p;
     var h='#/oku/'+p; if(location.hash!==h){ try{ history.replaceState(history.state,'',h); son=h; }catch(e){} }
   }
-  function okCiz(){ OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
+  function okCiz(){ OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ var v=b.dataset.md===OK.d.mod; b.classList.toggle('on',v); b.setAttribute('aria-pressed',v); }); OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
   /* --- sayfa sayfa: 605 boş kap yan yana (sağdan sola), yalnız yakındaki sayfalar doldurulur --- */
   function okSayfali(){
     var g=document.getElementById('okGov'), h=''; for(var i=0;i<SYF.length;i++) h+='<section class="ok-sy" data-p="'+i+'"></section>';
@@ -1314,8 +1315,7 @@ mark{background:#6b5620;color:#fff}
     if(im) document.getElementById('okI').onclick=function(){ okGit(im.s,im.a); };
   }
   function okAaPanel(){
-    var d=OK.d, m=d.mod, pan=okPanel('<h2>Görünüm</h2><div class="ok-md"><button type="button" data-md="sayfa" class="'+(m==='sayfa'?'on':'')+'"><b>Sayfa</b><small>Mushaf gibi çevrilir</small></button><button type="button" data-md="kayan" class="'+(m==='kayan'?'on':'')+'"><b>Kayan</b><small>Aşağı doğru akar</small></button></div><div class="ok-by"><span>Yazı boyu</span><button type="button" id="okK" aria-label="Küçült">ع−</button><button type="button" id="okB" aria-label="Büyüt">ع+</button></div>');
-    pan.querySelectorAll('[data-md]').forEach(function(b){ b.onclick=function(){ okPanelKapat(); if(d.mod!==b.dataset.md){ d.mod=b.dataset.md; okYaz(); okCiz(); } }; });
+    var d=OK.d; okPanel('<div class="ok-by"><span>Yazı boyu</span><button type="button" id="okK" aria-label="Küçült">ع−</button><button type="button" id="okB" aria-label="Büyüt">ع+</button></div>');
     function boy(y){ if(d.mod==='kayan'){ d.kb=Math.max(19,Math.min(44,d.kb+y*2)); okYaz(); OK.boy(); } else { d.sb=Math.max(1,Math.min(1.75,Math.round((d.sb+y*.125)*1000)/1000)); okYaz(); okSigdirHepsi(); } }
     document.getElementById('okK').onclick=function(){ boy(-1); }; document.getElementById('okB').onclick=function(){ boy(1); };
   }
