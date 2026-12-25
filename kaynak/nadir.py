@@ -25,6 +25,9 @@ BOS = set("ve elbette bir ise de da o artık hemen iki en çok daha mi mı mu m�
 def tr_kok(m):
     m = re.sub(r'\(.*?\)', '', m.lower().replace('â', 'a').replace('î', 'i').replace('û', 'u'))
     return {w[:4] for w in re.split(r"[\s,']+", m) if len(w) > 1 and w not in BOS}
+def bicim(w):
+    """harekeli biçim, ilk şedde ve son hareke dışında: فَصَلِّ ile فَصْلٌ ayrı kelimedir"""
+    return re.sub('[\u064b-\u0650\u06d6-\u06ed]+$', '', re.sub(r'^(.)\u0651', r'\1', w))
 def alt_dizi(a, b):
     it = iter(b); return all(c in it for c in a)
 
@@ -58,6 +61,13 @@ def yalin(w):
     return re.sub('[\u064b-\u0652]+$', '', s)
 SIK = 15
 
+def soru_eki(e, m):
+    """أَلَمْ نَشْرَحْ = açmadık mı (soru hemzesinin karşılığı edatın anlamında kalmasın)"""
+    if not re.match('أ\u064e(و\u064e|ف\u064e)?ل\u064e(م|ن|ا)', e) or re.search(r'\bm[ıiuü]\b', m): return m
+    W = m.split(' '); i = next((i for i, w in enumerate(W) if OLUMSUZ.search(w)), len(W) - 1)
+    u = [c for c in W[i] if c in 'aıoueiöü'][-1]; W[i] += ' m' + {'a': 'ı', 'ı': 'ı', 'o': 'u', 'u': 'u', 'e': 'i', 'i': 'i', 'ö': 'ü', 'ü': 'ü'}[u]
+    return ' '.join(W)
+
 def parca_mi(w, m):
     d = duz(w).replace('ى', 'ي')
     ad = {d}
@@ -69,7 +79,7 @@ def parca_mi(w, m):
     return bool(ad & PARCA) or re.sub(r'^(ve|elbette) ', '', m) in OLMAZ
 
 ELENEN = []; ds = collections.Counter()
-def sec(T, temel_kume):
+def sec(T, temel_kume, temel_bicim):
     """T: [(sûre, âyet, sıra, kelime, anlam, önceki kelime, öncekinin anlamı)] bütün Kur'an, sırayla. → (nadirler, kısa sûre kelimeleri)"""
     G = collections.defaultdict(list); K = [tr_kok(t[4]) for t in T]; gv = [govde(t[3]) for t in T]; TK = collections.defaultdict(list)
     for i, g in enumerate(gv): G[g].append(i)
@@ -81,9 +91,9 @@ def sec(T, temel_kume):
             for q in K[i]: r |= {j for j in TK[q] if len(gv[j]) >= 2 and (alt_dizi(gv[i], gv[j]) or alt_dizi(gv[j], gv[i]))}
         return r | {i}
     def kayit(i, C, lv):
-        s, a, n, w, m, onw, onm = T[i]; d = duz(w); x = {'k': d, 'w': re.sub(r'^(.)\u0651', r'\1', w), 'm': m, 'f': ds[d], 'lv': lv, 'ex': [s, a, n]}
+        s, a, n, w, m, onw, onm = T[i]; d = duz(w); x = {'k': d, 'w': re.sub(r'^(.)\u0651', r'\1', w), 'm': m, 'f': ds[bicim(w)], 'lv': lv, 'ex': [s, a, n]}
         if (s, a, d) in CIKAR: return None
-        if (s, a, d) in BIRLIKTE or (EDAT.match(duz(onw)) and EDAT_ANLAM.search(onm) and OLUMSUZ.search(re.sub(r'\(.*?\)', '', m))): x['e'] = ekle_edat(onw)
+        if (s, a, d) in BIRLIKTE or (EDAT.match(duz(onw)) and EDAT_ANLAM.search(onm) and OLUMSUZ.search(re.sub(r'\(.*?\)', '', m))): x['e'] = ekle_edat(onw); x['m'] = soru_eki(x['e'], m)
         return x
     aday = []
     for i, t in enumerate(T):
@@ -91,14 +101,14 @@ def sec(T, temel_kume):
         y = re.sub('^(ve|elbette|ey|andolsun|and olsun) ', '', m)
         if not m or m[0] in '-(' or y[0].isupper() or m[0].isdigit() or 'Zü' in m or len(duz(w)) < 3 or parca_mi(w, m): aday.append(0); continue
         aday.append(1)
-    nad = {}; gordu = {}; ys = collections.Counter(yalin(t[3]) for t in T); ds.update(duz(t[3]) for t in T); yer = collections.defaultdict(set)
-    for i, t in enumerate(T): yer[duz(t[3])].add(t[0])
+    nad = {}; gordu = {}; ys = collections.Counter(yalin(t[3]) for t in T); ds.update(bicim(t[3]) for t in T); yer = collections.defaultdict(set)
+    for i, t in enumerate(T): yer[bicim(t[3])].add(t[0])
     for i, t in enumerate(T):
         if not aday[i]: continue
         C = kume(i)
         if len(C) > SINIR or duz(t[3]) in temel_kume: continue
         if ys[yalin(t[3])] > SIK: ELENEN.append(t[3] + '=' + t[4]); continue
-        c = min(C); d = duz(t[3])
+        c = min(C); d = bicim(t[3])
         if d in nad or yer[d] <= gordu.setdefault(c, set()): continue   # aynı kelimenin aynı sûredeki öteki çekimi bir kez sorulur
         x = kayit(i, C, 10 if len(C) == 1 else 9 if len(C) <= 3 else 8)
         if not x: continue
@@ -106,9 +116,15 @@ def sec(T, temel_kume):
     # Kısa sûreler: nadiri az olan sûrelerde sûrenin öteki anlamlı kelimeleri (yalnız o sûre seçilince sorulur)
     say = collections.Counter(s for x in nad.values() for s in x['s']); kisa = {}
     for i, t in enumerate(T):
-        d = duz(t[3])
-        if say[t[0]] >= 12 or not aday[i] or d in nad or d in temel_kume: continue
+        d = bicim(t[3])
+        if say[t[0]] >= 12 or not aday[i] or d in nad or d in temel_bicim: continue
         if d in kisa: kisa[d]['s'] = sorted(set(kisa[d]['s']) | {t[0]}); continue
         x = kayit(i, [i], 7)
         if x: x['s'] = [t[0]]; x['o'] = 1; kisa[d] = x
+    # anahtar: harekesiz yazılış; aynı yazılışta ikinci bir kelime varsa harekeli biçimi (eski kayıtlar bozulmaz)
+    var = set(temel_kume)
+    for D in (nad, kisa):
+        for d, x in D.items():
+            if x['k'] in var: x['k'] = d
+            assert x['k'] not in var, x; var.add(x['k'])
     return list(nad.values()), list(kisa.values())

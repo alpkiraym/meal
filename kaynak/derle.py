@@ -102,7 +102,7 @@ for s_ in range(1, 115):
     for a_, m_ in enumerate(o_['k']):
         ws = [w for w in o_['a'][a_].split(' ') if not isaret(w)]; m_ = m_ or [''] * len(ws)
         for n_, (w, m) in enumerate(zip(ws, m_)): TUM.append((s_, a_ + 1, n_, w, m, ws[n_ - 1] if n_ else '', m_[n_ - 1] if n_ else ''))
-nad, kisa = nadir_.sec(TUM, {k for k, m in SOZ})
+nad, kisa = nadir_.sec(TUM, {k for k, m in SOZ}, {ozb(x['w']) for x in KEL})
 KEL += nad + kisa
 if '--liste' in sys.argv: print('SIK diye elenenler:', ' ‖ '.join(nadir_.ELENEN))
 json.dump(KEL, open(os.path.join(KOK, 'veri', 'kelimeler.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
