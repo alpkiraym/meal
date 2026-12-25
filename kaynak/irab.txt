@@ -1521,3 +1521,77 @@
 36|21|5-6|معطوفة لا محل لها|5|cumle|Cedvel'e göre وهم مهتدون cümlesi sıla cümlesine ma'tûftur; hâl olması da söylenir.|في محل نصب حال
 36|22|2-5|في محل نصب حال|5|cumle|Cedvel'e göre لا أعبد الذي فطرني cümlesi ما لي'deki zamirden hâldir.|
 36|25|3|في محل جزم جواب الشرط|5|cumle|Cedvel'e göre فاسمعون takdir edilen bir şartın fâ ile gelmiş cevabıdır; sondaki nûn vikâye nûnudur, fâsıla için hazfedilen yâ mef'ûldür.|
+36|30|1|منادى|5|isim|Cedvel'e göre حسرة, hasret bildiren يا ile çağrılmış, muzâfa benzeyen (شبيه بالمضاف) münâdâdır, bu yüzden mansûbdur; على العباد ona müteallıktır.|
+36|31|7-10|جار ومجرور|6|isim|Cedvel'e göre أنهم إليهم لا يرجعون masdar-ı müevveli mahzûf bir harfle mecrûrdur ve أهلكنا'ya müteallıktır (İbn Hişâm). Sîbeveyh ve Zemahşerî onu كم'den bedel sayar; İbn Hişâm bunu reddeder.|بدل
+36|33|4|استئنافية لا محل لها|6|cumle|Cedvel'e göre أحييناها cümlesi beyânî istînâftır; الأرض'tan hâl ya da onun sıfatı olması da söylenir.|في محل نصب حال;في محل رفع نعت
+36|35|3|موصولة|6|ma|Cedvel'e göre وما عملته'deki ما ism-i mevsûldür ve ثمره'ye ma'tûftur; nâfiye olup cümlenin i'tirâziyye olması da söylenir.|نافية
+36|38|0|معطوف|6|isim|Cedvel'e göre الشمس, önceki âyetteki الليل'e ma'tûftur; mübtedâ olup تجري'nin haberi olması da caizdir.|مبتدأ
+36|38|2|بالفعل المذكور|6|muteallak|Cedvel'e göre لمستقر, تنتهي manasını tazammun eden تجري fiiline müteallıktır.|
+36|39|0|مفعول به|5|isim|Cedvel'e göre والقمر, sonrasındaki قدرناه'nın açıkladığı mahzûf fiilin mef'ûlüdür (iştigâl).|
+36|39|2|مفعول به ثان|6|isim|Cedvel'e göre منازل, صيّرنا manasını tazammun eden قدرناه'nın muzâf hazfiyle (ذا منازل) ikinci mef'ûlüdür; zamirden hâl olması da söylenir.|حال
+36|40|0|نافية|6|la|Cedvel'e göre لا الشمس'teki لا amel etmeyen (mühmel) nâfiyedir; الشمس mübtedâ, ينبغي cümlesi haberdir.|
+36|40|4-6|فاعل|5|isim|Cedvel'e göre أن تدرك القمر masdar-ı müevveli ينبغي fiilinin fâilidir.|
+36|42|2-3|بمحذوف حال|5|muteallak|Cedvel'e göre من مثله, ما يركبون'dan hâl olan mahzûfa müteallıktır; aslında öne geçmiş bir sıfattır.|
+36|49|5|في محل نصب نعت|6|cumle|Cedvel'e göre تأخذهم cümlesi صيحة'nin sıfatıdır; sıfatlanmış صيحة'den hâl olması da söylenir.|في محل نصب حال
+36|51|1-2|نائب فاعل|5|isim|Cedvel'e göre في الصور, نفخ fiilinin nâib-i fâilidir.|
+36|52|2|مفعول مطلق|5|isim|Cedvel'e göre ويلنا, kullanılmayan mahzûf bir fiilin mef'ûl-i mutlakıdır; يا tenbih edatıdır.|
+36|55|4-5|بمحذوف خبر|6|muteallak|Cedvel'e göre في شغل, birinci habere müteallıktır, فاكهون ikinci haberdir; Ukberî'ye göre فاكهون'a müteallıktır.|باسم مذكور
+36|57|4|موصولة|6|ma|Cedvel'e göre ما يدعون'daki ما ism-i mevsûl olup mübtedâdır, لهم haberidir; nekre-i mevsûfe ya da masdariyye olması da söylenir.|مصدرية
+36|63|1|خبر|5|isim|Cedvel'e göre جهنم, هذه'nin haberidir; bedel olup haberin اصلوها olması da söylenir.|بدل
+36|74|5-6|استئنافية لا محل لها|6|cumle|Cedvel'e göre لعلهم ينصرون cümlesi beyânî istînâftır; اتخذوا'nın fâilinden hâl ya da آلهة'nin sıfatı olması da söylenir.|في محل نصب حال;في محل نصب نعت
+37|3|1|مفعول مطلق|6|isim|Cedvel'e göre ذكرا, eş anlamlı olduğu için niyâbeten mef'ûl-i mutlaktır; zikirden Kur'an kastedilirse mef'ûl bih olur.|مفعول به
+37|8|2-4|بالفعل المذكور|6|muteallak|Cedvel'e göre إلى الملإ الأعلى, يصغون manasını tazammun eden يسمعون fiiline müteallıktır.|
+37|9|0|مفعول مطلق|6|isim|Cedvel'e göre دحورا, eş anlamlı olduğu için niyâbeten mef'ûl-i mutlaktır; mef'ûlün leh ya da hâl yerinde masdar olması da söylenir.|مفعول لأجله;حال
+37|10|1|بدل|6|isim|Cedvel'e göre من خطف, يسمعون'un fâilinden bedel olarak ref' mahallindedir; istisnâ üzere nasb mahallinde olması da söylenir.|مستثنى
+37|16|5-6|تفسيرية لا محل لها|6|cumle|Cedvel'e göre أإنا لمبعوثون cümlesi takdir edilen cevabı (نبعث) açıklar; إنّ'den sonrası öncesinde amel etmediği için إذا onun haberine bağlanamaz.|
+37|17|0|مبتدأ|6|isim|Cedvel'e göre أوآباؤنا'daki آباؤنا mübtedâdır, haberi mahzûftur (مبعوثون).|
+37|19|0|تعليلية|5|fa|Cedvel'e göre فإنما'daki fâ ta'lîliyyedir; cümle, takdir edilen bir nehyi (لا تستصعبوا ذلك) ta'lîl eder.|
+37|39|3|مصدرية|5|ma|Cedvel'e göre إلا ما كنتم'deki ما masdariyyedir; ism-i mevsûl olup âidin mahzûf olması da söylenir.|موصولة
+37|43|0-2|باسم مذكور|6|muteallak|Cedvel'e göre في جنات النعيم, مكرمون'a müteallıktır; مكرمون'daki zamirden hâl ya da أولئك'in ikinci haberi olması da söylenir.|بمحذوف حال;بمحذوف خبر
+37|47|3|زائدة|5|la|Cedvel'e göre ولا هم'deki ikinci لا, nefyi te'kîd için gelmiş zâidedir ve burada zâid olması vâciptir.|
+37|56|2|مخففة من الثقيلة|5|in|Cedvel'e göre إن كدت'teki إن, ihmâli vâcip olan muhaffefedir; لتردين'deki lâm fârikadır.|
+37|59|1|مستثنى|6|isim|Cedvel'e göre موتتنا, istisnâ-i munkatı' üzere mansûbdur; إلا'nın hasr için olup موتتنا'nın ميتين'in mef'ûl-i mutlakı olduğu da söylenir.|مفعول مطلق
+37|61|2-3|في محل جزم جواب الشرط|5|cumle|Cedvel'e göre فليعمل العاملون cümlesi takdir edilen bir şartın (من أراد الفوز) fâ ile gelmiş cevabıdır.|
+37|64|3-5|بالفعل المذكور|6|muteallak|Cedvel'e göre في أصل الجحيم, تنبت manasını tazammun eden تخرج fiiline müteallıktır.|
+37|70|3|في محل رفع خبر|6|cumle|Cedvel'e göre يهرعون ikinci haberdir; istikrâr zamirinden hâl olması da söylenir. Fiil yalnız meçhul kalıbıyla kullanıldığı için vâv nâib-i fâil değil fâildir.|في محل نصب حال
+37|79|0-4|اعتراضية لا محل لها|6|cumle|Cedvel'e göre سلام على نوح في العالمين cümlesi duâ bildiren i'tirâziyyedir; تركنا'yı ya da takdir edilen mef'ûlünü açıklayan tefsîriyye olması da söylenir.|تفسيرية لا محل لها
+37|84|0|بفعل محذوف|6|muteallak|Cedvel'e göre إذ, شيعته lafzının delâlet ettiği mahzûf fiile (شايعه) müteallıktır.|
+37|86|0|مفعول به|6|isim|Cedvel'e göre إفكا, تريدون'un öne geçmiş mef'ûlüdür, آلهة ondan bedeldir; mef'ûlün leh olup mef'ûl bihin آلهة olduğu da söylenir.|مفعول لأجله
+37|90|2|حال|5|isim|Cedvel'e göre مدبرين, fiilini te'kîd eden (müekkide) hâldir.|
+37|102|2|بمحذوف حال|6|muteallak|Cedvel'e göre معه, بلغ'in fâilinden hâl olan mahzûfa müteallıktır; sa'ye ulaşmak baba ile oğulda aynı anda olmadığından بلغ'e bağlanmaz. Zarf olduğu için öne geçse de السعي masdarına müteallık olması da caizdir.|باسم مذكور
+37|102|14-15|في محل نصب مفعول به|6|cumle|Cedvel'e göre ماذا ترى cümlesi, istifhâm ile ta'lîk edilmiş انظر fiilinin mef'ûlüdür.|
+37|104|0|عاطفة|6|vav|Cedvel'e göre وناديناه'daki vav âtıfedir, لما'nın cevabı mahzûftur (ظهر صبرهما ya da أجزلنا لهما الأجر); bazıları vavı zâid sayıp cevabı ناديناه kabul eder.|زائدة
+37|112|2|حال|5|isim|Cedvel'e göre نبيا, gelecekte gerçekleşecek (mukadder) hâldir.|
+37|124|0|باسم مذكور|6|muteallak|Cedvel'e göre إذ, önceki âyetteki المرسلين'e müteallıktır; takdiri اذكر olan mahzûf fiilin mef'ûlü olması da söylenir.|بفعل محذوف
+37|143|1-4|مبتدأ|6|isim|Cedvel'e göre أنه كان من المسبحين masdar-ı müevveli لولا'dan sonra mübtedâdır, haberi mahzûftur (موجود).|
+37|163|1|مستثنى|6|isim|Cedvel'e göre من, takdir edilen mef'ûlden (أحدا) istisnâ üzere mansûbdur; istisnâ müferrağ olup فاتنين'in mef'ûlü olması da caizdir.|مفعول به
+37|164|1|بمحذوف خبر|6|muteallak|Cedvel'e göre منا, takdir edilen mübtedânın (أحد) öne geçmiş haberine müteallıktır; له مقام معلوم cümlesi o mübtedâdan hâldir.|
+37|168|1-5|فاعل|6|isim|Cedvel'e göre أن عندنا ذكرا من الأولين masdar-ı müevveli, لو'dan sonra takdiri ثبت olan mahzûf fiilin fâilidir.|
+38|3|8|خبر كان|5|isim|Cedvel'e göre حين, leyse gibi amel eden لات'ın haberidir; ismi mahzûftur (الحين). لات حين مناص cümlesi de hâldir.|
+38|10|7-9|في محل جزم جواب الشرط|5|cumle|Cedvel'e göre فليرتقوا في الأسباب cümlesi takdir edilen bir şartın (إن زعموا ما يقولون) fâ ile gelmiş cevabıdır.|
+38|11|0|خبر|6|isim|Cedvel'e göre جند, takdiri هم olan mahzûf mübtedânın haberidir; mübtedâ olup haberinin مهزوم olması da söylenir.|مبتدأ
+38|11|2|بمحذوف نعت|6|muteallak|Cedvel'e göre هنالك, جند'in sıfatına müteallıktır; جند'in haberine ya da مهزوم'a müteallık olması da caizdir.|بمحذوف خبر;باسم مذكور
+38|15|6-9|في محل نصب نعت|6|cumle|Cedvel'e göre ما لها من فواق cümlesi صيحة'nin ikinci sıfatıdır; sıfatlanmış صيحة'den hâl olması da söylenir.|في محل نصب حال
+38|19|0|مفعول به|5|isim|Cedvel'e göre والطير, takdiri سخرنا olan mahzûf fiilin mef'ûlüdür; محشورة ondan hâldir.|
+38|21|4|باسم مذكور|6|muteallak|Cedvel'e göre إذ, نبأ'ya müteallıktır (Ebü'l-Bekā'nın tercihi). Zemahşerî bunu ve أتاك'e bağlanmayı caiz görmez, mahzûf bir kelime takdir eder; Cedvel bu takdiri tekellüflü bulur.|
+38|22|9|خبر|5|isim|Cedvel'e göre خصمان, takdiri نحن olan mahzûf mübtedânın haberidir; بغى بعضنا cümlesi onun sıfatıdır.|
+38|27|6|مفعول مطلق|5|isim|Cedvel'e göre باطلا, mevsûfu mahzûf masdarın (خلقا باطلا) sıfatı olarak niyâbeten mef'ûl-i mutlaktır; fâilden hâl olması da caizdir.|حال
+38|37|1|بدل|5|isim|Cedvel'e göre كل, الشياطين'den bedel-i ba'zdır (cüzün külle bedeli).|
+38|42|1|بالفعل المذكور|6|muteallak|Cedvel'e göre برجلك, اضرب manasını tazammun eden اركض fiiline müteallıktır.|
+38|46|3|بدل|6|isim|Cedvel'e göre ذكرى, خالصة'den bedeldir; خالصة masdar sayılırsa onun mef'ûlü, ya da takdiri هي olan mahzûf mübtedânın haberi olması da caizdir.|مفعول به;خبر
+38|56|2-3|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فبئس المهاد cümlesi takdir edilen bir şartın cevabıdır; mahsûs bi'z-zemm mahzûftur (هي). İstînâfiyye olması da caizdir.|استئنافية لا محل لها
+38|57|0|مبتدأ|6|isim|Cedvel'e göre هذا mübtedâ, حميم haberdir; فليذوقوه i'tirâziyyedir. Sonrasının açıkladığı mahzûf fiilin mef'ûlü olması da söylenir.|مفعول به
+38|59|5|مفعول به|6|isim|Cedvel'e göre مرحبا, takdiri أتيتم olan mahzûf fiilin mef'ûlüdür; mahzûf fiilin mef'ûl-i mutlakı olması da söylenir.|مفعول مطلق
+38|82|3|توكيد|6|isim|Cedvel'e göre أجمعين, لأغوينهم'deki mef'ûl zamirinin te'kîdidir; hâl olması da söylenir.|حال
+39|8|29|ظرف|5|isim|Cedvel'e göre قليلا, zarfın yerine geçmiş mef'ûl fîhtir (az bir zaman); masdarın sıfatı olarak mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+39|9|0|مبتدأ|6|isim|Cedvel'e göre أمّن'deki من ism-i mevsûl ve mübtedâdır, haberi mahzûftur (كمن هو عاص).|
+39|15|0-4|في محل رفع خبر|6|cumle|Cedvel'e göre فاعبدوا ما شئتم من دونه cümlesi, takdir edilen bir mübtedânın haberidir (أما أنتم فاعبدوا); emir tehdit içindir.|
+39|16|8|معطوف|6|isim|Cedvel'e göre ikinci ظلل, birincisine ma'tûftur; من تحتهم'in haber olduğu muahhar bir mübtedâ olup atfın cümleler arasında olması da caizdir.|مبتدأ
+39|16|16|رابطة لجواب الشرط|6|fa|Cedvel'e göre فاتقون'deki fâ, takdir edilen bir şartın cevabına bağlar; süs için zâid olması da söylenir.|زائدة
+39|17|3-4|بدل|6|isim|Cedvel'e göre أن يعبدوها masdar-ı müevveli الطاغوت'tan bedel-i iştimâldir.|
+39|20|10-13|في محل رفع نعت|6|cumle|Cedvel'e göre تجري من تحتها الأنهار cümlesi iki غرف'ün sıfatıdır; onlardan hâl olması da söylenir.|في محل نصب حال
+39|24|7-12|في محل نصب حال|6|cumle|Cedvel'e göre وقيل للظالمين cümlesi قد takdiriyle hâldir; يتقي cümlesine ma'tûf olup mâzî kalıbının gerçekleşmeyi bildirmesi de söylenir.|معطوفة لا محل لها
+39|25|8-9|في محل جر مضاف إليه|5|cumle|Cedvel'e göre لا يشعرون cümlesi, zammeye mebnî حيث'in muzâfun ileyhidir.|
+39|26|9-11|استئنافية لا محل لها|6|cumle|Cedvel'e göre لو كانوا يعلمون cümlesi istînâfiyyedir ve لو'nun cevabı mahzûftur; أذاقهم'deki mef'ûl zamirinden hâl olması da caizdir.|في محل نصب حال
+39|28|0|حال|6|isim|Cedvel'e göre قرآنا, asıl hâl olan عربيا'ya zemin hazırlayan (muvatti'e) hâldir; sıfatlandığı için câmid olması zarar vermez. يتذكرون'un mef'ûlü olması da söylenir.|مفعول به
+39|29|12|تمييز|5|isim|Cedvel'e göre ikinci مثلا, هل يستويان'daki nisbeti açıklayan temyîzdir; ilk مثلا'dan sonraki رجلا ise ondan bedeldir.|
