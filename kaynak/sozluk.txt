@@ -34,7 +34,7 @@
 ربنا|Rabbimiz
 ربكم|Rabbiniz
 النار|ateş, cehennem
-انزل|indirdi
+انزل|indirildi
 ربي|Rabbim
 دون|başka, -den aşağı
 سبيل|yol
@@ -89,7 +89,7 @@
 الدين|din, hesap günü
 نفس|can, nefis
 اية|âyet, delil
-مثل|misal, benzer
+مثل|benzer, denk
 كثيرا|çok
 الرحمن|Rahmân (çok merhametli)
 جعل|kıldı, yaptı
@@ -145,7 +145,7 @@
 جعلنا|kıldık
 قالت|dedi (dişil)
 نذير|uyarıcı
-يظلمون|zulmederler
+يظلمون|zulmedilirler, haksızlığa uğratılırlar
 اشد|daha şiddetli
 ابدا|ebediyen
 العلم|ilim
@@ -185,7 +185,7 @@
 المصير|varılacak yer
 الحرام|haram, dokunulmaz
 اجمعين|hepsi, tamamı
-كتب|yazdı, farz kıldı
+كتب|yazıldı, farz kılındı
 المتقين|takva sahipleri
 قرية|kasaba, şehir
 اجل|süre, ecel
@@ -223,7 +223,7 @@
 ترجعون|döndürülürsünüz
 تشكرون|şükredersiniz
 الصالحين|salihler
-البر|iyilik
+البر|kara
 الملا|ileri gelenler
 ترى|görürsün
 سلام|selam, esenlik
@@ -246,7 +246,7 @@
 اظلم|daha zalim
 اعبدوا|ibadet edin
 يضل|saptırır
-يخرج|çıkarır
+يخرج|çıkar
 يبين|açıklar
 يفعل|yapar
 ينزل|indirir

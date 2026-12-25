@@ -160,10 +160,8 @@ details.cel summary small{font-weight:400;color:var(--muted);font-size:.8rem}
 .kt-giris{display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 14px;text-decoration:none;color:inherit}
 .kt-giris .ik{width:40px;height:40px;border-radius:11px;background:var(--green);color:#f4c430;display:grid;place-items:center;flex:none;font-family:var(--ar);font-size:1.3rem}
 .kt-giris span{flex:1}.kt-giris small{display:block;color:var(--muted);font-size:.82rem}
-.kt-ust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
-.kt-ust div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 6px;text-align:center}
-.kt-ust b{display:block;font-size:1.25rem;color:var(--green);line-height:1.15}
-.kt-ust span{font-size:.75rem;color:var(--muted)}
+.kt-secim{display:flex;align-items:center;gap:10px;margin:12px 0 10px}.kt-secim span{font-size:.85rem;color:var(--muted)}.kt-secim select{flex:1;min-width:0;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:1rem;padding:0 10px}
+.kt-satir{display:flex;justify-content:space-between;gap:10px;font-size:.82rem;color:var(--muted);margin:0 0 12px}.kt-satir b{color:var(--ink)}
 .kt-bar{height:6px;border-radius:3px;background:var(--green-soft);margin:-4px 0 12px;overflow:hidden}.kt-bar i{display:block;height:6px;background:var(--green-2)}
 .kt-soru{padding:16px 14px}
 .kt-tip{font-size:.78rem;color:var(--muted);display:flex;justify-content:space-between;gap:8px;margin-bottom:8px}
@@ -330,7 +328,6 @@ mark{background:#6b5620;color:#fff}
   });
   addEventListener('hashchange', ipKapat); addEventListener('resize', ipKapat);
   /* Kelime anlamı ipucu: kelimeye ilk dokunuşa kadar (ya da × ile kapatılana kadar) görünür */
-  var KELSURE=/*KELSURE*/;
   function kipHtml(o){ if(!o.k || rd('ml_kip',0)) return ''; return '<div class="kip" id="kip"><span class="el">ع</span><span>Arapça metindeki <b>kelimelere dokunun</b>, Türkçe anlamı üstünde çıksın.</span><button type="button" aria-label="Kapat" onclick="this.parentNode.remove();try{localStorage.setItem(\'ml_kip\',\'1\')}catch(e){}">×</button></div>'; }
   function bld(s,a,o){ var i=a-1; return bldButton('a:'+s+'-'+a, S[s-1][0]+' '+a, o.a[i]+' | Diyanet: '+o.d[i]); }
   function yer(s,a){ wr('ml_yer',{s:s,a:a}); }
@@ -547,7 +544,7 @@ mark{background:#6b5620;color:#fff}
     h+='<div class="kt-sec ir">'+IT.sec.map(function(t,i){ var c=''; if(IT.cevap!=null){ if(t===x.t) c='dg'; else if(i===IT.cevap) c='yn'; } return '<button type="button" class="'+c+'" data-i="'+i+'"'+(IT.cevap!=null?' disabled':'')+'>'+esc(t)+'</button>'; }).join('')+'</div>';
     if(IT.cevap!=null){
       var ok=IT.sec[IT.cevap]===x.t;
-      h+='<div class="kt-son ir-son">'+(ok?'<b style="color:#1f5a45">Doğru!</b> ':'<b style="color:#a8432f">Yanlış.</b> ')+'<span class="arw">'+esc(x.w)+'</span> : <b style="font-family:var(--ar);font-size:1.2rem">'+esc(x.t)+'</b><p class="ac">'+esc(x.x)+'</p><div class="lk"><a href="https://tafsir.app/aljadwal/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">el-Cedvel ↗</a><a href="https://tafsir.app/iraab-aldarweesh/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">Derviş ↗</a>'+bldButton('i:'+irAnah(x), "İ'râb testi · "+S[x.s-1][0]+' '+x.a, x.w+' = '+x.t)+'</div></div><div class="kt-btn"><button type="button" id="irSnr">'+(IT.i+1<IT.sira.length?'Sonraki ›':'Sonucu gör')+'</button></div>';
+      h+='<div class="kt-son ir-son">'+(ok?'<b style="color:var(--green)">Doğru!</b> ':'<b style="color:var(--red)">Yanlış.</b> ')+'<span class="arw">'+esc(x.w)+'</span> : <b style="font-family:var(--ar);font-size:1.2rem">'+esc(x.t)+'</b><p class="ac">'+esc(x.x)+'</p><div class="lk"><a href="https://tafsir.app/aljadwal/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">el-Cedvel ↗</a><a href="https://tafsir.app/iraab-aldarweesh/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">Derviş ↗</a>'+bldButton('i:'+irAnah(x), "İ'râb testi · "+S[x.s-1][0]+' '+x.a, x.w+' = '+x.t)+'</div></div><div class="kt-btn"><button type="button" id="irSnr">'+(IT.i+1<IT.sira.length?'Sonraki ›':'Sonucu gör')+'</button></div>';
     }
     h+='</div>';
     app.innerHTML=h;
@@ -576,12 +573,12 @@ mark{background:#6b5620;color:#fff}
   }
 
   /* ================= KELİME TESTİ =================
-     Kelimeler veri/kelimeler.json (kaynak/sozluk.txt): sıklığa göre 10 seviye.
+     Kelimeler veri/kelimeler.json (kaynak/sozluk.txt): sıklığa göre 10 seviye; nadir kelimelerin ölçüsü kaynak/nadir.py.
      Kayıt ml_kt: {lv, bul, son:[son 20 cevap 1/0], ust:[serpiştirilen üst seviye cevapları], k:{anahtar:{b:kutu,d,y,t}}, n, d, y, kap} */
   var KEL=null, KELK={};
   function kelYukle(){ if(KEL) return Promise.resolve(KEL); return fetch('veri/kelimeler.json').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(L){ KEL=L; L.forEach(function(x){ KELK[x.k]=x; }); return L; }); }
   function ktDurum(){ var d=rd('ml_kt',null); if(!d||!d.k) d={lv:1,bul:false,son:[],ust:[],k:{},n:0,d:0,y:0,kap:'hepsi'}; return d; }
-  function ktKaydet(d){ wr('ml_kt',d); mlOzet('kt', {ad:'Kelime testi', etiket:'Seviye '+d.lv+' · '+ktBilinen(d)+' kelime biliniyor', d:d.d, y:d.y, kart:ktBilinen(d), bitti: KEL?ktBilinen(d)/KEL.length:0, url:'/meal/#/test'}); }
+  function ktKaydet(d){ wr('ml_kt',d); mlOzet('kt', {ad:'Kelime testi', etiket:'Seviye '+d.lv+' · '+ktBilinen(d)+' kelime biliniyor', d:d.d, y:d.y, kart:ktBilinen(d), bitti: ktYuzde(d), url:'/meal/#/test'}); }
   /* ================= BELÂGAT TESTİ =================
      Sorular veri/belagat.json (kaynak/belagat.txt): sanatlar el-Cedvel ve Derviş'in belâgat bölümleriyle karşılaştırıldı, açıklamalar bizim.
      Soru: âyette işaretli ifade (b..e kelimeleri) hangi sanat? Şıklar BTERIM'den; aynı ifadedeki öteki sanat (h) şık olmaz.
@@ -633,7 +630,7 @@ mark{background:#6b5620;color:#fff}
     h+='<div class="kt-sec ir bl">'+BT.sec.map(function(t,i){ var c=''; if(BT.cevap!=null){ if(t===x.t) c='dg'; else if(i===BT.cevap) c='yn'; } return '<button type="button" class="'+c+'" data-i="'+i+'"'+(BT.cevap!=null?' disabled':'')+'>'+esc(t)+'</button>'; }).join('')+'</div>';
     if(BT.cevap!=null){
       var ok=BT.sec[BT.cevap]===x.t;
-      h+='<div class="kt-son ir-son">'+(ok?'<b style="color:#1f5a45">Doğru!</b> ':'<b style="color:#a8432f">Yanlış.</b> ')+'<span class="arw">'+esc(x.w)+'</span> : <b style="font-family:var(--ar);font-size:1.2rem">'+esc(x.t)+'</b><p class="ac">'+esc(x.x)+'</p><div class="lk"><a href="https://tafsir.app/aljadwal/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">el-Cedvel ↗</a><a href="https://tafsir.app/iraab-aldarweesh/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">Derviş ↗</a>'+bldButton('l:'+blAnah(x), "Belâgat testi · "+S[x.s-1][0]+' '+x.a, x.w+' = '+x.t)+'</div></div><div class="kt-btn"><button type="button" id="blSnr">'+(BT.i+1<BT.sira.length?'Sonraki ›':'Sonucu gör')+'</button></div>';
+      h+='<div class="kt-son ir-son">'+(ok?'<b style="color:var(--green)">Doğru!</b> ':'<b style="color:var(--red)">Yanlış.</b> ')+'<span class="arw">'+esc(x.w)+'</span> : <b style="font-family:var(--ar);font-size:1.2rem">'+esc(x.t)+'</b><p class="ac">'+esc(x.x)+'</p><div class="lk"><a href="https://tafsir.app/aljadwal/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">el-Cedvel ↗</a><a href="https://tafsir.app/iraab-aldarweesh/'+x.s+'/'+x.a+'" target="_blank" rel="noopener">Derviş ↗</a>'+bldButton('l:'+blAnah(x), "Belâgat testi · "+S[x.s-1][0]+' '+x.a, x.w+' = '+x.t)+'</div></div><div class="kt-btn"><button type="button" id="blSnr">'+(BT.i+1<BT.sira.length?'Sonraki ›':'Sonucu gör')+'</button></div>';
     }
     h+='</div>';
     app.innerHTML=h+kunye();
@@ -658,14 +655,22 @@ mark{background:#6b5620;color:#fff}
     }catch(e){}
   }
   function ktBilinen(d){ var n=0; for(var k in d.k) if(d.k[k].b>=2) n++; return n; }  /* üst üste 2 doğru = biliniyor */
+  /* İlerleme seviyeye göre dolar: her seviye onda bir; seviyenin içi o seviyede bilinen kelimeyle (10. seviyede 300 kelime) */
+  function ktYuzde(d){ if(!d.bul) return 0; var n=0; if(KEL) KEL.forEach(function(x){ if(x.lv===d.lv&&!x.o&&d.k[x.k]&&d.k[x.k].b>=2) n++; }); return (d.lv-1+Math.min(1,n/(d.lv<10?40:300)))/10; }
   function oran(a){ if(!a.length) return null; var t=0; a.forEach(function(x){t+=x;}); return t/a.length; }
   function karis(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
   function harfler(k){ return k.replace(/^(ال|و|ف|ب|ل)/,'').replace(/[اويى]/g,''); }
   function benzerlik(a,b){ var x=harfler(a), y=harfler(b), n=0; for(var i=0;i<x.length;i++) if(y.indexOf(x[i])>=0) n++; return n/Math.max(x.length,y.length,1); }
-  /* Kapsam: kelime anlamı yazılmış sûreler kendiliğinden eklenir (30. cüz tek düğme) */
-  var KAPSAM=[{k:'hepsi',ad:'Bütün Kur\'an'}].concat(KELSURE.filter(function(n){ return n<78; }).map(function(n){ return {k:''+n, ad:S[n-1][0]}; }), [{k:'c30',ad:'30. cüz'}]);
-  /* Sûre/cüz kapsamında yalnızca nadir kelimeler (sık geçenler zaten biliniyor); nadiri olmayan sûrede (Fâtiha) hepsi */
-  function havuz(d){ if(d.kap==='hepsi') return KEL; var H=(d.kap==='c30')?KEL.filter(function(x){ return x.s.some(function(n){ return n>=78; }); }):KEL.filter(function(x){ return x.s.indexOf(+d.kap)>=0; }); var N=H.filter(function(x){ return x.n; }); return N.length>=8?N:H; }
+  /* Kapsam: Bütün Kur'an, 30. cüz ve 114 sûrenin hepsi; tek satırlık seçim kutusu */
+  var KAPSAM=[{k:'hepsi',ad:'Bütün Kur\'an'},{k:'c30',ad:'30. cüz (Nebe – Nâs)'}].concat(S.map(function(x,i){ return {k:''+(i+1), ad:(i+1)+'. '+x[0]}; }));
+  /* Sûre/cüz kapsamında yalnızca nadir kelimeler (sık geçenler zaten biliniyor); nadiri az olan kısa sûrede sûrenin bütün kelimeleri.
+     Kelime alanları: n nadir · o yalnız o sûre seçilince sorulan kısa sûre kelimesi · e kelimeyle birlikte gösterilen olumsuzluk edatı (لَا تَسْأَمُوا) */
+  function havuz(d){ if(d.kap==='hepsi') return KEL.filter(function(x){ return !x.o; }); if(d.kap==='c30') return KEL.filter(function(x){ return x.n && x.s.some(function(n){ return n>=78; }); }); var H=KEL.filter(function(x){ return x.s.indexOf(+d.kap)>=0; }), N=H.filter(function(x){ return x.n; }); return N.length>=12?N:H; }
+  function kapBilinen(d){ var n=0; havuz(d).forEach(function(x){ if(d.k[x.k]&&d.k[x.k].b>=2) n++; }); return n; }
+  function kelAr(x){ return (x.e?x.e+' ':'')+x.w; }
+  /* Karşılığı doğru cevapla ortak kelime taşıyan şık olmaz ("grup" ile "bir grup") */
+  function anlSoz(m){ return m.replace(/\(.*?\)/g,'').split(/[\s,']+/).filter(function(w){ return w.length>2 && ['bir','elbette','için','onu','onları','onlara','sizi','size','bizi','bize','seni','sana','beni','bana','daha','çok','olan','olarak','ikiniz'].indexOf(w)<0; }).map(function(w){ return w.slice(0,5); }); }
+  function anlOrtak(a,b){ var A=anlSoz(a); return anlSoz(b).some(function(w){ return A.indexOf(w)>=0; }); }
 
   /* Soru seçimi: seviyedeki ve altındaki kelimeler; yanlışlar ve yeni kelimeler önce; başarı ≥%85 ise beşte bir üst seviyeden serpiştirilir */
   function kelimeSec(d, zorla){
@@ -686,9 +691,10 @@ mark{background:#6b5620;color:#fff}
   function turSec(lv){ var t=['ar']; if(lv>=3) t.push('tr'); if(lv>=5) t.push('benzer'); if(lv>=7) t.push('ayet'); return t[Math.floor(Math.random()*t.length)]; }
   function celdirici(x, tur){
     var ayni={}; ayni[x.m]=1; ayni[x.k]=1;
-    var L=KEL.filter(function(y){ return y.k!==x.k && y.m!==x.m && Math.abs(y.lv-x.lv)<=2; });
-    if(x.n){ var H=havuz(ktDurum()).filter(function(y){ return y.n && y.k!==x.k && y.m!==x.m; }); if(H.length>=10) L=H; }  /* nadir kelimeye aynı sûrenin nadirleri çeldirici */
-    if(tur==='benzer'||tur==='ayet') L=KEL.filter(function(y){ return y.k!==x.k && y.m!==x.m; }).sort(function(a,b){ return benzerlik(x.k,b.k)-benzerlik(x.k,a.k); }).slice(0,12);
+    var T=KEL.filter(function(y){ return y.k!==x.k && y.m!==x.m && !!y.e===!!x.e && !anlOrtak(x.m,y.m); });
+    var L=T.filter(function(y){ return Math.abs(y.lv-x.lv)<=2; });
+    if(x.n){ var H=havuz(ktDurum()), HK={}; H.forEach(function(y){ HK[y.k]=1; }); H=T.filter(function(y){ return y.n && HK[y.k]; }); if(H.length>=10) L=H; }  /* nadir kelimeye aynı sûrenin nadirleri çeldirici */
+    if(tur==='benzer'||tur==='ayet') L=T.sort(function(a,b){ return benzerlik(x.k,b.k)-benzerlik(x.k,a.k); }).slice(0,12);
     var sec=[]; karis(L.slice()).forEach(function(y){ var anahtar=(tur==='ar'||tur==='benzer')?y.m:y.k; if(sec.length<3 && !ayni[anahtar]){ ayni[anahtar]=1; sec.push(y); } });
     return sec;
   }
@@ -700,12 +706,12 @@ mark{background:#6b5620;color:#fff}
     kelYukle().then(function(){ var d=ktDurum(); if(!KT) KT={mod:d.bul?'test':'giris'}; ktCiz(); })
       .catch(function(){ app.innerHTML='<p class="bos">Kelime listesi yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.</p>'; });
   }
-  function ktBaslik(d){
-    var ac=oran(d.son), b=ktBilinen(d), H=havuz(d);
-    return '<h1>Kelime testi</h1><p class="sub">'+(d.kap==='hepsi'?'Kur\'an\'ın temel kelimeleri ve nadir kelimeler, 10 seviyede. Başarınız yükseldikçe sorular zorlaşır.':'Bu kapsamda nadir geçen ve sûreye has '+H.length+' kelime soruluyor.')+'</p>'+
-      '<div class="kt-ust"><div><b>'+d.lv+'<small style="font-size:.7rem;color:var(--muted)">/10</small></b><span>seviye</span></div><div><b>'+b+'</b><span>kelime biliniyor</span></div><div><b>'+(ac===null?'—':'%'+Math.round(ac*100))+'</b><span>son '+d.son.length+' cevap</span></div></div>'+
-      '<div class="kt-bar"><i style="width:'+Math.round(b/KEL.length*100)+'%"></i></div>'+
-      '<div class="kt-kap"><span class="lb">Kapsam:</span>'+KAPSAM.map(function(k){ return '<button type="button" class="chip'+(d.kap===k.k?' on':'')+'" data-kap="'+k.k+'">'+k.ad+'</button>'; }).join('')+'</div>';
+  function ktBaslik(d, soruda){
+    var ac=oran(d.son), b=ktBilinen(d), H=havuz(d), tum=d.kap==='hepsi', kb=tum?0:kapBilinen(d);
+    return '<h1>Kelime testi</h1>'+(soruda?'':'<p class="sub">'+(tum?'Kur\'an\'ın temel kelimeleri ve nadir kelimeler, 10 seviyede. Başarınız yükseldikçe sorular zorlaşır.':'Bu kapsamda '+H.length+' kelime soruluyor.')+'</p>')+
+      '<label class="kt-secim"><span>Kapsam</span><select id="ktKap">'+KAPSAM.map(function(k){ return '<option value="'+k.k+'"'+(d.kap===k.k?' selected':'')+'>'+esc(k.ad)+'</option>'; }).join('')+'</select></label>'+
+      '<div class="kt-satir"><span>'+(tum?'Seviye <b>'+d.lv+'</b>/10':'Bu kapsamda <b>'+kb+'</b>/'+H.length)+'</span><span><b>'+b+'</b> kelime biliniyor</span><span>'+(ac===null?'':'Başarı <b>%'+Math.round(ac*100)+'</b>')+'</span></div>'+
+      '<div class="kt-bar"><i style="width:'+Math.round((tum?ktYuzde(d):kb/H.length)*100)+'%"></i></div>';
   }
   function ktCiz(msj){
     var d=ktDurum(); KT.d=d;
@@ -716,17 +722,17 @@ mark{background:#6b5620;color:#fff}
       kapBagla(); return;
     }
     if(!KT.soru) return yeniSoru();
-    var q=KT.soru, x=q.x, h=ktBaslik(d)+(msj||'');
+    var q=KT.soru, x=q.x, h=ktBaslik(d,true)+(msj||'');
     var tipAd={ar:'Anlamı nedir?',tr:'Arapçası hangisi?',benzer:'Anlamı nedir? (benzer kelimeler)',ayet:'Âyette boşluğa hangisi gelir?'}[q.tur];
     var ust=(KT.mod==='bul')?'Seviyemi bul · '+(KT.bulN+1)+'/10':('Seviye '+x.lv+(q.ust?' · <span class="zor">üst seviyeden</span>':''));
     h+='<div class="card kt-soru"><div class="kt-tip"><span>'+tipAd+'</span><span>'+ust+'</span></div><div class="kt-s">';
-    if(q.tur==='ar'||q.tur==='benzer') h+='<div class="arw">'+esc(x.w)+'</div>';
+    if(q.tur==='ar'||q.tur==='benzer') h+='<div class="arw">'+esc(kelAr(x))+'</div>';
     else if(q.tur==='tr') h+='<div class="trw">'+esc(x.m)+'</div>';
     else h+='<div class="ayt">'+q.ayetHtml+'</div><div class="ipc">'+esc(S[q.s-1][0])+' '+q.a+(q.meal?' · '+esc(q.meal):'')+'</div>';
-    h+='</div><div class="kt-sec">'+q.sec.map(function(y,i){ var ar=(q.tur==='tr'||q.tur==='ayet'); var cls=ar?'ar':''; if(KT.cevap!=null){ if(y.k===x.k) cls+=' dg'; else if(i===KT.cevap) cls+=' yn'; } return '<button type="button" class="'+cls+'" data-i="'+i+'"'+(KT.cevap!=null?' disabled':'')+'>'+esc(ar?y.w:y.m)+'</button>'; }).join('')+'</div>';
+    h+='</div><div class="kt-sec">'+q.sec.map(function(y,i){ var ar=(q.tur==='tr'||q.tur==='ayet'); var cls=ar?'ar':''; if(KT.cevap!=null){ if(y.k===x.k) cls+=' dg'; else if(i===KT.cevap) cls+=' yn'; } return '<button type="button" class="'+cls+'" data-i="'+i+'"'+(KT.cevap!=null?' disabled':'')+'>'+esc(q.tur==='ayet'?(y.k===x.k&&q.yer||y.w):ar?kelAr(y):y.m)+'</button>'; }).join('')+'</div>';
     if(KT.cevap!=null){
       var dogru=q.sec[KT.cevap].k===x.k;
-      h+='<div class="kt-son">'+(dogru?'<b style="color:#1f5a45">Doğru!</b> ':'<b style="color:#a8432f">Yanlış.</b> ')+'<span class="arw">'+esc(x.w)+'</span> = <b>'+esc(x.m)+'</b><br><small style="color:var(--muted)">'+(x.f===1?'Kur\'an\'da yalnız burada geçer':'Kur\'an\'da '+x.f+' kez geçer')+' · <a href="#/'+x.ex[0]+'/'+x.ex[1]+'">'+esc(S[x.ex[0]-1][0])+' '+x.ex[1]+'\'de gör ›</a></small> '+bldButton('k:'+x.k, 'Kelime testi', x.w+' = '+x.m)+'</div>';
+      h+='<div class="kt-son">'+(dogru?'<b style="color:var(--green)">Doğru!</b> ':'<b style="color:var(--red)">Yanlış.</b> ')+'<span class="arw">'+esc(kelAr(x))+'</span> = <b>'+esc(x.m)+'</b><br><small style="color:var(--muted)">'+(x.f===1?'Bu biçimiyle yalnız burada geçer':'Bu biçimiyle '+x.f+' kez geçer')+' · <a href="#/'+x.ex[0]+'/'+x.ex[1]+'">'+esc(S[x.ex[0]-1][0])+' '+x.ex[1]+'\'de gör ›</a></small> '+bldButton('k:'+x.k, 'Kelime testi', kelAr(x)+' = '+x.m)+'</div>';
       h+='<div class="kt-btn"><button type="button" id="ktSnr">'+(KT.mod==='bul'&&KT.bulN>=9?'Sonucu gör':'Sonraki soru')+'</button></div>';
     }
     h+='</div>'+kunye();
@@ -734,11 +740,11 @@ mark{background:#6b5620;color:#fff}
     app.querySelectorAll('.kt-sec button').forEach(function(b){ b.onclick=function(){ if(KT.cevap==null) cevapla(+b.dataset.i); }; });
     var sn=document.getElementById('ktSnr'); if(sn) sn.onclick=function(){ if(KT.mod==='bul'&&KT.bulN>=10) bulBitir(); else yeniSoru(); };
   }
-  function kapBagla(){ app.querySelectorAll('[data-kap]').forEach(function(b){ b.onclick=function(){ var d=ktDurum(); d.kap=b.dataset.kap; ktKaydet(d); if(KT.mod!=='giris'&&KT.mod!=='bul'){ KT.soru=null; } ktCiz(); }; }); }
+  function kapBagla(){ var e=document.getElementById('ktKap'); if(e) e.onchange=function(){ var d=ktDurum(); d.kap=e.value; ktKaydet(d); if(KT.mod!=='giris'&&KT.mod!=='bul') KT.soru=null; ktCiz(); }; }
   function yeniSoru(){
     var d=ktDurum(), sec, tur;
-    if(KT.mod==='bul'){ sec={x:null,ust:false}; var L=KEL.filter(function(x){ return x.lv===KT.bulLv && !(KT.goruldu||{})[x.k]; }); sec.x=L[Math.floor(Math.random()*L.length)]||KEL[0]; KT.goruldu=KT.goruldu||{}; KT.goruldu[sec.x.k]=1; tur='ar'; }
-    else { sec=kelimeSec(d); tur=turSec(Math.max(d.lv,sec.x.lv)); if(d.kap!=='hepsi' && tur==='ayet' && !(sec.x.n && (d.kap==='c30'?sec.x.ex[0]>=78:sec.x.ex[0]===+d.kap))) tur='benzer'; }
+    if(KT.mod==='bul'){ sec={x:null,ust:false}; var L=KEL.filter(function(x){ return x.lv===KT.bulLv && !x.o && !(KT.goruldu||{})[x.k]; }); sec.x=L[Math.floor(Math.random()*L.length)]||KEL[0]; KT.goruldu=KT.goruldu||{}; KT.goruldu[sec.x.k]=1; tur='ar'; }
+    else { sec=kelimeSec(d); tur=turSec(Math.max(d.lv,sec.x.lv)); if(d.kap!=='hepsi' && tur==='ayet' && !((sec.x.n||sec.x.o) && (d.kap==='c30'?sec.x.ex[0]>=78:sec.x.ex[0]===+d.kap))) tur='benzer'; }
     var x=sec.x, cel=celdirici(x, tur);
     var q={x:x, ust:sec.ust, tur:tur, sec:karis([x].concat(cel))};
     KT.cevap=null; KT.soru=q;
@@ -746,9 +752,9 @@ mark{background:#6b5620;color:#fff}
       return veri(x.ex[0]).then(function(o){
         var i=x.ex[1]-1, n=0, hedef=x.ex[2];
         q.s=x.ex[0]; q.a=x.ex[1]; q.meal=o.d[i];
-        q.ayetHtml=o.a[i].split(' ').map(function(w){ if(isaret(w)) return esc(w); var h=(n===hedef)?'<u>…</u>':esc(w); n++; return h; }).join(' ');
-        ktCiz(); scrollTo(0,0);
-      }).catch(function(){ q.tur='tr'; ktCiz(); });
+        q.ayetHtml=o.a[i].split(' ').map(function(w){ if(isaret(w)) return esc(w); var h=(n===hedef)?'<u>…</u>':esc(w); if(n===hedef) q.yer=w.replace(/^(.)\u0651/,'$1'); n++; return h; }).join(' ');
+        if(KT.soru===q){ ktCiz(); scrollTo(0,0); }
+      }).catch(function(){ q.tur='tr'; if(KT.soru===q) ktCiz(); });
     }
     ktCiz(); scrollTo(0,0);
   }
@@ -769,6 +775,7 @@ mark{background:#6b5620;color:#fff}
         if(d.lv<10 && d.ust.length>=5 && oran(d.ust)>=0.8 && oran(d.son)>=0.85){ d.lv++; d.ust=[]; d.son=[]; msj='<div class="kt-msj ok">Tebrikler! <b>'+d.lv+'. seviyeye</b> geçtiniz.</div>'; }
         else if(d.lv>1 && d.son.length>=10 && oran(d.son)<0.6){ d.lv--; d.ust=[]; d.son=[]; msj='<div class="kt-msj uy">Biraz pekiştirelim: <b>'+d.lv+'. seviyeye</b> döndünüz. Yanlış yaptığınız kelimeler daha sık gelecek.</div>'; }
       }
+      if(ok&&d.kap!=='hepsi'&&s.b===2){ var kH=havuz(d).length; if(kapBilinen(d)>=kH) msj='<div class="kt-msj ok">Tebrikler! Bu kapsamın <b>'+kH+' kelimesini</b> bitirdiniz. Tekrara devam edebilir ya da yukarıdan başka bir sûre seçebilirsiniz.</div>'; }
       ktKaydet(d); KT.msj=msj;
     }
     ktCiz(KT.msj||''); KT.msj='';
