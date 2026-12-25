@@ -1595,3 +1595,84 @@
 39|26|9-11|استئنافية لا محل لها|6|cumle|Cedvel'e göre لو كانوا يعلمون cümlesi istînâfiyyedir ve لو'nun cevabı mahzûftur; أذاقهم'deki mef'ûl zamirinden hâl olması da caizdir.|في محل نصب حال
 39|28|0|حال|6|isim|Cedvel'e göre قرآنا, asıl hâl olan عربيا'ya zemin hazırlayan (muvatti'e) hâldir; sıfatlandığı için câmid olması zarar vermez. يتذكرون'un mef'ûlü olması da söylenir.|مفعول به
 39|29|12|تمييز|5|isim|Cedvel'e göre ikinci مثلا, هل يستويان'daki nisbeti açıklayan temyîzdir; ilk مثلا'dan sonraki رجلا ise ondan bedeldir.|
+39|32|13|اسم كان|5|isim|Cedvel'e göre مثوى, ليس'in muahhar ismidir (takdirî ref); haber öne geçmiş في جهنم'in bağlandığı kelimedir. للكافرين ise مثوى'ya bağlıdır.
+39|33|2|بمحذوف حال|6|muteallak|Cedvel'e göre بالصدق, جاء'nın fâilinden hâldir. جاء fiiline bağlanıp hazfedilmiş bir mevsûfun (الكلام الصادق) yerine geçmesi de söylenir.|بالفعل المذكور
+39|33|5-7|في محل رفع خبر|6|cumle|Cedvel'e göre أولئك هم المتقون cümlesi والذي mübtedâsının haberidir; الذي burada cins ifade ettiği için çoğul işaretle dönülmüştür.
+39|35|0|بفعل محذوف|6|muteallak|Cedvel'e göre ليكفر'deki masdar-ı müevvel, takdir edilen bir fiile (يسّر لهم ذلك) bağlıdır. المحسنين'e bağlı olması da söylenir.|باسم مذكور
+39|36|3|مفعول به|6|isim|Cedvel'e göre عبده, ism-i fâil كاف'in mef'ûlüdür; كاف ise zâid bâ ile lafzen mecrûr, mahallen mansûb ليس haberidir.
+39|38|2|مبتدأ|6|isim|Cedvel'e göre soru ismi من mübtedâdır; من خلق cümlesi, istifhamla amelden alıkonan سألتهم'ün mef'ûlüdür. Nez'-i hâfızla mansûb mevsûl (عمّن خلق) olması da söylenir.
+39|39|4-5|بمحذوف حال|5|muteallak|Cedvel'e göre على مكانتكم, اعملوا'nın fâilinden hâldir: "kendi tutumunuz üzere."
+39|39|فسوف|تعليلية|6|fa|Cedvel'e göre bu ف ta'lîliyyedir: "çalışın" emrinin gerekçesini bildirir.
+39|41|17|خبر كان|6|isim|Cedvel'e göre ما leyse gibi amel eder; بوكيل'deki bâ zâiddir, kelime lafzen mecrûr, mahallen mansûb ما'nın haberidir.
+39|46|فاطر|نعت|6|isim|Cedvel'e göre muzâf olduğu için mansûb olarak اللهم'deki lafza-i celâlin sıfatıdır. Sîbeveyh'e göre nidâ harfi hazfedilmiş ikinci bir münâdâdır (sıfat olamaz, çünkü اللهم sıfat almaz).|منادى
+39|47|1-9|فاعل|6|isim|Cedvel'e göre لو'dan sonra gelen أنّ ve mamûlleri masdar-ı müevvel olarak takdir edilen ثبت'in fâilidir.
+39|47|جميعا|حال|5|isim|Cedvel'e göre sılada takdir edilen âidden hâldir.
+39|47|ومثله|معطوف|5|isim|Cedvel'e göre ism-i mevsûl ما'ya atfedilmiştir; mansûbdur (أنّ'nin ismine atıf).
+39|56|0-1|مفعول لأجله|6|isim|Cedvel'e göre أن تقول masdar-ı müevveli, muzâf hazfedilerek (كراهة أن تقول) أنيبوا'nın mef'ûl lehidir. Âmilin takdir edilen أنذرناكم olması da söylenir.
+39|56|وإن|مخففة من الثقيلة|6|in|Cedvel'e göre hafifletilmiş إنّ'dir; fiile bitiştiği için vücûben mühmeldir. لمن'deki lâm fârikadır.
+39|56|11-14|في محل نصب حال|6|cumle|Cedvel'e göre وإن كنت لمن الساخرين cümlesi hâldir.
+39|58|9|سببية|6|fa|Cedvel'e göre temenniden (لو أن لي) sonra gelen sebebiyye ف'sidir; fiil gizli أن ile mansûbdur. Masdar, temenninin içerdiği masdara atfedilir; sebebiyye gözetilmeden كرة'ye atfedilmesi de söylenir.
+39|60|7-8|في محل نصب حال|6|cumle|Cedvel'e göre وجوههم مسودة cümlesi ism-i mevsûlden hâldir (vâv olmadan, zamirle bağlanmış).
+39|64|أفغير|مفعول به|6|isim|Cedvel'e göre أعبد'in öne geçmiş mef'ûlüdür; ف takdir edilen bir şartın cevabını bağlar. تأمروني'deki şeddeli nûn ref alameti ile vikâye nûnunun birleşmesidir.
+39|68|11|مستثنى|6|isim|Cedvel'e göre ism-i mevsûl من, munkatı' istisnâ ile mahallen mansûbdur.
+39|68|أخرى|مفعول مطلق|6|isim|Cedvel'e göre hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlaktır (نفخة أخرى). Nâib-i fâil olması da söylenir; Cedvel nâib-i fâili فيه sayar.|نائب فاعل
+39|68|21|في محل رفع خبر|6|cumle|Cedvel'e göre ينظرون cümlesi هم mübtedâsının ikinci haberidir; قيام'deki zamirden hâl olması da söylenir.|في محل نصب حال
+39|69|11|نائب فاعل|6|isim|Cedvel'e göre بالحق câr-mecrûru meçhul قضي fiilinin nâib-i fâilidir.
+39|73|وفتحت|عاطفة|6|vav|Cedvel'e göre bu vâv âtıfedir; فتحت cümlesi جاءوها'ya atfedilip mahallen mecrûr olur, şartın cevabı hazfedilmiştir (sevindiler). Hâliyye (قد takdiriyle) ya da Kûfelilere göre zâid olması da söylenir.|حالية;زائدة
+39|73|18|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فادخلوها cümlesi takdir edilen bir şartın cevabıdır: "(Girdiyseniz) girin."
+39|75|حافين|حال|5|isim|Cedvel'e göre ترى'daki الملائكة'den hâldir (görme basarî); من حول العرش ona bağlıdır.
+39|75|13-16|نائب فاعل|6|isim|Cedvel'e göre الحمد لله رب العالمين cümlesi meçhul قيل'in nâib-i fâilidir; aslında mekûl-i kavldir.
+40|6|7-9|بدل|6|isim|Cedvel'e göre أنهم أصحاب النار masdar-ı müevveli كلمة ربك'ten bedeldir (anlama göre bedel-i iştimâl, lafza göre bedel-i kül).
+40|11|3|مفعول مطلق|6|isim|Cedvel'e göre hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlaktır: "iki kez öldürdün" (إماتتين اثنتين).
+40|11|8-12|في محل جزم جواب الشرط|6|cumle|Cedvel'e göre فهل إلى خروج من سبيل cümlesi takdir edilen bir şartın cevabıdır: "(İtirafımız kabul edildiyse) çıkmaya bir yol var mı?"
+40|18|1|مفعول به ثان|6|isim|Cedvel'e göre يوم burada zarf değil, أنذرهم'in ikinci mef'ûlüdür: "Onları o yaklaşan günle uyar."
+40|18|كاظمين|حال|6|isim|Cedvel'e göre القلوب'tan hâldir; kalplerin sahipleri gibi muamele edildiği için akıllılara özgü çoğul (ين) ile gelmiştir.
+40|18|8-14|في محل نصب حال|6|cumle|Cedvel'e göre ما للظالمين من حميم… cümlesi يوم الآزفة'den hâldir, râbıt takdir edilir (فيه). Beyânî istînâf olması da söylenir.|استئنافية لا محل لها
+40|21|فينظروا|عاطفة|6|fa|Cedvel'e göre âtıfedir; ينظروا, يسيروا'ya atfedilip meczûmdur. Sebebiyye ف'si olup fiilin gizli أن ile mansûb olması da caizdir.|سببية
+40|21|29|اسم كان|6|isim|Cedvel'e göre من zâiddir; واق lafzen mecrûr, mahallen merfû olarak كان'ın ismidir (yâ'sı düşmüş menkûs isim). Haber öne geçmiş لهم'dür.
+40|24|ساحر|خبر|5|isim|Cedvel'e göre hazfedilmiş هو'nun haberidir; كذاب ikinci haberdir.
+40|25|10|بمحذوف حال|6|muteallak|Cedvel'e göre zarf مع, آمنوا'nın fâilinden hâldir; doğrudan fiile bağlanması da söylenir.|بالفعل المذكور
+40|28|10-11|جار ومجرور|6|isim|Cedvel'e göre أن يقول masdar-ı müevveli takdir edilen lâm ile mecrûrdur (nez'-i hâfız: لأن يقول) ve تقتلون'a bağlıdır.
+40|28|6-7|في محل رفع نعت|6|cumle|Cedvel'e göre يكتم إيمانه cümlesi رجل'in üçüncü sıfatıdır; sıfatlı nekreden hâl olması da caizdir.|في محل نصب حال
+40|29|4|بمحذوف خبر|6|muteallak|Cedvel'e göre zarf اليوم, لكم'ün bağlandığı istikrâra (haber) bağlıdır.
+40|29|10-11|بالفعل المذكور|6|muteallak|Cedvel'e göre من بأس الله, ينصرنا fiiline bağlıdır; fiil "kurtarmak" (ينقذنا) anlamını tazammun eder.
+40|33|3-8|في محل نصب حال|6|cumle|Cedvel'e göre ما لكم من الله من عاصم cümlesi تولون'un fâilinden hâldir.
+40|34|12|بمحذوف حال|6|muteallak|Cedvel'e göre به, جاءكم'in fâilinden hâldir; fiile bağlanması da söylenir.|بالفعل المذكور
+40|39|الحياة|بدل|5|isim|Cedvel'e göre işaret ismi هذه'den bedel ya da atf-ı beyândır; haber متاع'tır.
+40|43|2-12|جار ومجرور|6|isim|Cedvel'e göre أنما تدعونني إليه… masdar-ı müevveli hazfedilmiş في ile mecrûrdur ve لا'nın hazfedilmiş haberine bağlıdır. Başka tahrîclerde جرم'in fâili (لا zâid) ya da "hak oldu" anlamındaki لا جرم'in fâili sayılır.
+40|46|النار|مبتدأ|6|isim|Cedvel'e göre mübtedâdır, haberi يعرضون عليها cümlesidir. سوء العذاب'tan bedel, ya da hazfedilmiş mübtedânın haberi olup sonraki cümlenin hâl olması da söylenir.|بدل;خبر
+40|46|أشد|مفعول به ثان|6|isim|Cedvel'e göre أدخلوا fiili "taddırın" (أذيقوا) anlamını tazammun ettiği için أشد العذاب onun ikinci mef'ûlüdür.
+40|47|نصيبا|مفعول به|6|isim|Cedvel'e göre ism-i fâil مغنون'un mef'ûlüdür; ism-i fâil "taşıyan, yüklenen" anlamını tazammun eder. Hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+40|48|كل|مبتدأ|6|isim|Cedvel'e göre mübtedâdır, haberi فيها'nın bağlandığı kelimedir; tenvîn, muzâfun ileyhin (كلنا) yerine gelmiş ivaz tenvînidir.
+40|56|9|نافية|5|in|إنْ nefy harfidir; ardından إلا gelir: "Göğüslerinde ancak bir büyüklenme vardır."
+40|56|16|خبر كان|6|isim|Cedvel'e göre ما leyse gibi amel eder; ببالغيه'deki bâ zâiddir, kelime lafzen mecrûr, mahallen mansûb ما'nın haberidir.
+40|67|13|حال|5|isim|Cedvel'e göre طفلا, يخرجكم'deki muhatap zamirinden hâldir; tekil gelmesi cinsi ifade içindir.
+40|67|15-16|بفعل محذوف|6|muteallak|Cedvel'e göre لتبلغوا'daki masdar-ı müevvel takdir edilen bir fiile (يبقيكم) bağlıdır.
+40|70|0|بدل|6|isim|Cedvel'e göre ism-i mevsûl الذين, önceki âyetteki الذين'den bedeldir. Mübtedâ olup haberinin (zâid ف ile) فسوف يعلمون olması da söylenir.|مبتدأ
+40|71|إذ|بالفعل المذكور|6|muteallak|Cedvel'e göre إذ burada geleceğe istiâre edilmiş zarftır ve يعلمون fiiline bağlıdır.
+40|71|والسلاسل|مبتدأ|6|isim|Cedvel'e göre mübtedâdır, haberi يسحبون cümlesidir (râbıt takdir edilir: بها). الأغلال'e atfedilmesi de caizdir.|معطوف
+40|74|5|بالفعل المذكور|6|muteallak|Cedvel'e göre عنا, ضلوا fiiline bağlıdır; fiil "kayboldular" (غابوا) anlamını tazammun eder.
+40|74|12|مفعول به|6|isim|Cedvel'e göre ندعو'nun mef'ûlüdür; hazfedilmiş masdarın yerine geçen mef'ûl-i mutlak olması da caizdir.|مفعول مطلق
+40|79|3|بالفعل المذكور|6|muteallak|Cedvel'e göre لكم, جعل fiiline bağlıdır; fiil "yarattı" (خلق) anlamını tazammun eder. Hazfedilmiş ikinci mef'ûlün (مركوبات) yerini tutması da söylenir.
+41|2|0|مبتدأ|6|isim|Cedvel'e göre mübtedâdır, haberi 3. âyetteki كتاب'tır; nekre olduğu hâlde câr-mecrûrla (من الرحمن) sıfatlandığı için mübtedâ olabilmiştir. Hazfedilmiş هذا'nın haberi olması da söylenir.|خبر
+41|4|0|نعت|6|isim|Cedvel'e göre قرآنا'nın ikinci sıfatıdır (ilki عربيا). كتاب'tan ya da آياته'den hâl olması da söylenir.|حال
+41|6|12|بالفعل المذكور|6|muteallak|Cedvel'e göre إليه, استقيموا fiiline bağlıdır; fiil "yönelin" (توجهوا) anlamını tazammun eder.
+41|6|14|مبتدأ|5|isim|Cedvel'e göre ويل nekre olduğu hâlde zem (beddua) anlamı taşıdığı için mübtedâ olmuştur; haberi للمشركين'in bağlandığı kelimedir.
+41|7|0|نعت|6|isim|Cedvel'e göre ism-i mevsûl الذين, المشركين'in sıfatı olarak mahallen mecrûrdur; vücûben hazfedilmiş هم'in haberi olması da söylenir.|خبر
+41|10|13|مفعول مطلق|6|isim|Cedvel'e göre hazfedilmiş bir fiilin (استوت سواء) mef'ûl-i mutlakıdır; للسائلين o fiile bağlıdır. أقواتها'dan hâl yerinde masdar olması da söylenir.|حال
+41|12|1|مفعول به ثان|6|isim|Cedvel'e göre قضاهن fiili "kıldı" (صيّرهن) anlamını tazammun ettiği için سبع onun ikinci mef'ûlüdür. "Yaptı" anlamında alınırsa هنّ zamirinden hâl olur.|حال
+41|12|14|مفعول مطلق|5|isim|Cedvel'e göre hazfedilmiş bir fiilin (حفظناها حفظا) mef'ûl-i mutlakıdır.
+41|14|0|باسم مذكور|6|muteallak|Cedvel'e göre إذ, 13. âyetteki صاعقة'ye bağlıdır; çünkü صاعقة burada "azap" anlamındadır. صاعقة'den hâl olması da söylenir.|بمحذوف حال
+41|14|8|مخففة من الثقيلة|6|in|Cedvel'e göre ألا'daki أن hafifletilmiş أنّ'dir; ismi zamîr-i şe'n hazfedilmiştir, لا nâhiyedir. Masdar-ı müevvel hazfedilmiş bâ ile جاءتهم'e bağlanır. Peygamberlerin gelişi söz anlamı taşıdığı için tefsîr harfi olması da caizdir.|تفسيرية
+41|17|5-6|بالفعل المذكور|6|muteallak|Cedvel'e göre على الهدى, استحبوا fiiline bağlıdır; fiil "tercih ettiler" (اختاروا) anlamını tazammun ettiği için على ile gelmiştir.
+41|20|2|زائدة|5|ma|حتى إذا ما'daki ما zâiddir; إذا'nın şart anlamını pekiştirir.
+41|22|3-4|مفعول لأجله|6|isim|Cedvel'e göre أن يشهد masdar-ı müevveli, muzâf hazfedilerek (مخافة أن يشهد) mef'ûl lehdir. Hazfedilmiş من ile mecrûr olup تستترون'a bağlanması da söylenir.|جار ومجرور
+41|23|1|بدل|6|isim|Cedvel'e göre işaret ismi ذلكم'den bedeldir; haber أرداكم cümlesidir. ظنكم'ün haber olması da söylenir.|خبر
+41|28|4|خبر|6|isim|Cedvel'e göre hazfedilmiş هي'nin haberidir (beyânî istînâf). Mübtedâ olup haberinin لهم فيها دار الخلد olması da söylenir.|مبتدأ
+41|28|9|مفعول مطلق|6|isim|Cedvel'e göre ikinci جزاء hazfedilmiş bir fiilin mef'ûl-i mutlakıdır; âmilinin birinci جزاء olması ya da hâl yerinde masdar olması da söylenir.|حال
+41|32|0|حال|6|isim|Cedvel'e göre hazfedilmiş âidden (تدّعونه) hâldir: "ağırlama olarak." نازل'ın çoğulu sayılıp fâilden hâl olması da söylenir.
+41|33|8|مفعول به|6|isim|Cedvel'e göre عمل'in mef'ûlüdür; hazfedilmiş masdarın sıfatı olarak mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+41|34|3|زائدة|5|la|Cedvel'e göre ولا السيئة'deki لا nefyi pekiştiren zâiddir: "İyilikle kötülük bir olmaz."
+41|34|فإذا|تعليلية|6|fa|Cedvel'e göre bu ف ta'lîliyyedir; إذا fucâiyyedir: "(öyle sav ki) bir de bakarsın, aranızda düşmanlık olan kişi…"
+41|41|6-8|في محل نصب حال|6|cumle|Cedvel'e göre وإنه لكتاب عزيز cümlesi الذكر'den hâldir; istînâf olması da caizdir. إنّ'nin haberi ise hazfedilmiştir (معذبون).|استئنافية لا محل لها
+41|44|8|خبر|6|isim|Cedvel'e göre أأعجمي hazfedilmiş هو'nun (Kur'ân) haberidir; عربي de hazfedilmiş bir mübtedânın (Peygamber) haberidir. أعجمي mübtedâ olup haberinin (يستويان) hazfedilmesi de söylenir.|مبتدأ
