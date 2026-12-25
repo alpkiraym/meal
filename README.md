@@ -20,3 +20,5 @@ Tanzil'in kullanım şartı gereği mealler yalnızca ticari olmayan amaçla kul
     python3 kaynak/derle.py
 
 `index.html` elle düzeltilmez; değişiklik `kaynak/sablon.html`, `kaynak/altcubuk.html` ya da `kaynak/derle.py` içinde yapılır.
+
+Okuma modunun sayfa başları (`kaynak/sayfa.txt`) Türkiye mushafı düzenindedir; 1–581. sayfalar [quran-meta](https://github.com/quran-center/quran-meta) listesinden (MIT, © 2020 Quran-Center) uyarlanmıştır.

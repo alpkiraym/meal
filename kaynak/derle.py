@@ -22,7 +22,7 @@ def oku(ad):
 
 T = {k: oku(f) for k, f in DOSYA.items()}
 os.makedirs(os.path.join(KOK, 'veri'), exist_ok=True)
-sayi = []
+sayi = []; MUSHAF = []
 for s in range(1, 115):
     n = len(T['a'][s])
     for k in T:
@@ -47,8 +47,12 @@ for s in range(1, 115):
             km[a - 1] = m
         o['k'] = km
     json.dump(o, open(os.path.join(KOK, 'veri', '%03d.json' % s), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    sayi.append(n)
+    sayi.append(n); MUSHAF.append(o['a'])
 print('114 sûre yazıldı;', sum(sayi), 'âyet')
+# Okuma modu: yalnız Arapça metin tek dosyada (bir kez iner, sonra internetsiz okunur) ve Türkiye mushafı sayfa başları
+json.dump(MUSHAF, open(os.path.join(KOK, 'veri', 'mushaf.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+SAYFA = [tuple(map(int, x.split('|')))[1:] for x in open(os.path.join(K, 'sayfa.txt'), encoding='utf-8') if x[0] != '#']
+assert len(SAYFA) == 605 and SAYFA == sorted(set(SAYFA)) and SAYFA[0] == (1, 1) and all(1 <= a <= sayi[s - 1] for s, a in SAYFA), 'sayfa.txt'
 
 # ---- Kelime testi sözlüğü: kaynak/sozluk.txt → veri/kelimeler.json ----
 import collections
@@ -284,8 +288,9 @@ SURE = [[a.split('|')[0], a.split('|')[1], n] for a, n in zip(ADLAR, sayi)]
 t = open(os.path.join(K, 'sablon.html'), encoding='utf-8').read()
 t = t.replace('/*AMIRI*/', base64.b64encode(open(os.path.join(K, 'amiri.woff'), 'rb').read()).decode())
 t = t.replace('/*SURELER*/', json.dumps(SURE, ensure_ascii=False, separators=(',', ':')))
+t = t.replace('/*SAYFALAR*/', json.dumps([x for p in SAYFA for x in p], separators=(',', ':')))
 t = t.replace('<!--BILDIR-->', open(os.path.join(K, 'bildir.html'), encoding='utf-8').read().strip())
 t = t.replace('<!--ALTCUBUK-->', open(os.path.join(K, 'altcubuk.html'), encoding='utf-8').read().strip())
-assert '/*AMIRI*/' not in t and '/*SURELER*/' not in t and '<!--ALTCUBUK-->' not in t and '<!--BILDIR-->' not in t
+assert '/*AMIRI*/' not in t and '/*SAYFALAR*/' not in t and '/*SURELER*/' not in t and '<!--ALTCUBUK-->' not in t and '<!--BILDIR-->' not in t
 open(os.path.join(KOK, 'index.html'), 'w', encoding='utf-8').write(t)
 print('index.html yazıldı:', len(t)//1024, 'KB')
