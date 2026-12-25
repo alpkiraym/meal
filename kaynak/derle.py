@@ -22,7 +22,7 @@ def oku(ad):
 
 T = {k: oku(f) for k, f in DOSYA.items()}
 os.makedirs(os.path.join(KOK, 'veri'), exist_ok=True)
-sayi = []; MUSHAF = []
+sayi = []
 for s in range(1, 115):
     n = len(T['a'][s])
     for k in T:
@@ -47,12 +47,29 @@ for s in range(1, 115):
             km[a - 1] = m
         o['k'] = km
     json.dump(o, open(os.path.join(KOK, 'veri', '%03d.json' % s), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    sayi.append(n); MUSHAF.append(o['a'])
+    sayi.append(n)
 print('114 sûre yazıldı;', sum(sayi), 'âyet')
-# Okuma modu: yalnız Arapça metin tek dosyada (bir kez iner, sonra internetsiz okunur) ve Türkiye mushafı sayfa başları
-json.dump(MUSHAF, open(os.path.join(KOK, 'veri', 'mushaf.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+# Okuma modu: Diyanet mushafı metni (kaynak/diyanet.txt), satırları (kaynak/satir.txt) ve sayfa başları; tek dosyada, bir kez iner
 SAYFA = [tuple(map(int, x.split('|')))[1:] for x in open(os.path.join(K, 'sayfa.txt'), encoding='utf-8') if x[0] != '#']
 assert len(SAYFA) == 605 and SAYFA == sorted(set(SAYFA)) and SAYFA[0] == (1, 1) and all(1 <= a <= sayi[s - 1] for s, a in SAYFA), 'sayfa.txt'
+DYN = [[] for _ in range(114)]; DAD = []
+for x in open(os.path.join(K, 'diyanet.txt'), encoding='utf-8'):
+    if x[0] == '#': continue
+    s_, a_, m_ = x.rstrip('\n').split('|')
+    if a_ == '0': DAD.append(m_); continue
+    DYN[int(s_) - 1].append(m_); assert len(DYN[int(s_) - 1]) == int(a_), x
+assert [len(x) for x in DYN] == sayi, 'diyanet.txt: âyet sayısı'
+SATIR = [[{'B': -1, 'b': -2, 'Z': -3}.get(z) or int(z) for z in x.rstrip('\n').split('|')[1].split()] for x in open(os.path.join(K, 'satir.txt'), encoding='utf-8') if x[0] != '#']
+assert len(SATIR) == 605
+for i_, l_ in enumerate(SATIR):  # her sayfanın satırları o sayfanın kelimelerini tam karşılar; olağan sayfa 15 satırdır
+    b_, e_ = SAYFA[i_], (SAYFA[i_ + 1] if i_ < 604 else (115, 1)); n_ = 0; s_, a_ = b_
+    while (s_, a_) < e_:
+        n_ += len(DYN[s_ - 1][a_ - 1].split()); a_ += 1
+        if a_ > sayi[s_ - 1]: s_ += 1; a_ = 1
+    assert n_ == sum(z for z in l_ if z > 0) and (i_ < 2 or sum(2 if z == -1 else 1 for z in l_) == 15), 'satir.txt: sayfa %d' % i_
+json.dump({'a': DYN, 'l': SATIR, 'n': DAD}, open(os.path.join(KOK, 'veri', 'mushaf.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+import shutil
+shutil.copyfile(os.path.join(K, 'mushaf.woff2'), os.path.join(KOK, 'veri', 'mushaf.woff2'))
 
 # ---- Kelime testi sözlüğü: kaynak/sozluk.txt → veri/kelimeler.json ----
 import collections
