@@ -214,48 +214,93 @@
 2|253|درجات|حال|3|isim|Yükseltilenlerin hâlini bildirir (derece derece); nasb alameti kesradır.
 2|256|إكراه|اسم لا|2|isim|Cinsi nefyeden lâ'nın ismidir; fetha üzere mebnîdir.
 2|259|مائة#1|ظرف|3|isim|أماته fiiline bağlı zaman zarfıdır; mansûbdur.
+2|259|7-8|باسم مذكور|6|muteallak|Cedvel'e göre على عروشها, haber olan خاوية'ye bağlıdır; قرية'nin sıfatına bağlanması da söylenir.|بمحذوف نعت
 2|260|سعيا|حال|3|isim|Masdar olduğu hâlde hâl yerindedir (koşarak).|مفعول مطلق
+2|260|14-15|بفعل محذوف|6|muteallak|Cedvel'e göre ليطمئن قلبي'deki masdar-ı müevvel takdir edilen bir fiile (أسأل) bağlıdır; istidrâk takdirli bir cümleye atfedilmiştir.
+2|263|0|مبتدأ|5|isim|Cedvel'e göre قول nekre olduğu hâlde sıfatlandığı için (معروف) mübtedâ olmuştur, haberi خير'dir.
 2|264|رئاء|مفعول لأجله|3|isim|Harcamanın sebebini bildirir (gösteriş için); mansûbdur.|حال
 2|265|ضعفين|حال|3|isim|أكلها kelimesinin hâlini bildirir (iki kat olarak); tesniye olduğu için nasb alameti yâdır.
+2|266|14|بمحذوف خبر|6|muteallak|Cedvel'e göre فيها, لهم'ün bağlandığı hazfedilmiş habere bağlıdır; takdirli mübtedâdan (ثمر) hâl olması da söylenir.|بمحذوف حال
+2|266|18-19|في محل نصب حال|6|cumle|Cedvel'e göre وأصابه الكبر cümlesi takdirli قد ile hâldir: "kendisine ihtiyarlık çökmüşken."
+2|270|2-3|تمييز|6|isim|Cedvel'e göre من نفقة, şart ismi ما'nın temyîzidir; hâl olması da söylenir.
+2|270|14|مبتدأ|6|isim|Cedvel'e göre من zâiddir; أنصار lafzen mecrûr, mahallen merfû muahhar mübtedâdır.
 2|273|إلحافا|حال|3|isim|Masdar olduğu hâlde hâl yerindedir (ısrar ederek).|مفعول مطلق
+2|273|0|بمحذوف خبر|6|muteallak|Cedvel'e göre للفقراء, mübtedâsı takdir edilen (الصدقات) bir habere bağlıdır. Ukberî takdirli اعجبوا'ya bağlanmasını da caiz görür.|بفعل محذوف
+2|273|14-15|بالفعل المذكور|6|muteallak|Cedvel'e göre من التعفف, يحسبهم'e bağlıdır; من sebep bildirir ve câr-mecrûr mef'ûl leh yerindedir (fâiller farklı olduğu için mef'ûl leh olarak mansûb gelmemiştir).
+2|274|5|حال|6|isim|Cedvel'e göre سرا hâl yerinde masdardır; masdarın sıfatı olarak mef'ûl-i mutlak olması da söylenir.|مفعول مطلق
+2|279|13-14|في محل نصب حال|6|cumle|Cedvel'e göre لا تظلمون cümlesi لكم'deki zamirden hâldir; istînâf olması da caizdir.|استئنافية لا محل لها
 2|280|فنظرة|خبر|6|isim|Hazfedilmiş bir mübtedanın (vacip olan) haberidir; merfûdur.
+2|280|2|فاعل|6|isim|Cedvel'e göre كان burada tâmdır, ذو onun fâilidir; nâkıs alınırsa ismi olur, haberi hazfedilmiştir (غريما).|اسم كان
 2|282|صغيرا|حال|3|isim|Borcun hâlini bildirir (küçük olsun büyük olsun); mansûbdur.
+2|282|14|باسم مذكور|6|muteallak|Cedvel'e göre بالعدل, كاتب kelimesine bağlıdır; يكتب'e bağlanması da söylenir.|بالفعل المذكور
 2|283|فرهان|خبر|6|isim|Hazfedilmiş bir mübtedanın (vesika) haberidir; merfûdur.
 2|285|غفرانك|مفعول مطلق|3|isim|Hazfedilmiş bir fiilin mef'ûl-i mutlakıdır (bağışlamanı dileriz); mansûbdur.
 3|3|مصدقا|حال|3|isim|الكتاب'ın hâlini bildirir (doğrulayıcı olarak); mansûbdur.
 3|4|هدى|مفعول لأجله|3|isim|İndirmenin amacını bildirir (yol göstermek için); takdirî fetha ile mansûbdur.|حال
 3|4|عذاب|مبتدأ|3|isim|Muahhar mübtedadır; لهم öne geçmiş haberdir.
+3|5|8|زائدة|5|la|Cedvel'e göre ولا في السماء'daki لا nefyi pekiştiren zâiddir.
 3|6|العزيز|خبر|6|isim|Hazfedilmiş هو mübtedasının haberidir; merfûdur.
 3|7|آيات|مبتدأ|3|isim|Muahhar mübtedadır; منه öne geçmiş haberdir.
 3|7|ابتغاء#1|مفعول لأجله|3|isim|Uymalarının amacını bildirir (fitne aramak için); mansûbdur.
+3|10|11|مفعول به|6|isim|Cedvel'e göre شيئا, تغني'nin mef'ûlüdür; من الله fiile bağlanırsa masdarın yerine geçen mef'ûl-i mutlak olur.|مفعول مطلق
+3|11|0|بمحذوف خبر|6|muteallak|Cedvel'e göre كدأب, mübtedâsı takdir edilen (دأبهم) bir habere bağlıdır: "Onların hâli Firavun ailesinin hâli gibidir."
 3|13|فئة#1|خبر|6|isim|Hazfedilmiş bir mübtedanın (biri) haberidir; merfûdur.
 3|13|رأي|مفعول مطلق|3|isim|يرونهم fiilinin mef'ûl-i mutlakıdır (gözle görmek); mansûbdur.
 3|15|خالدين|حال|3|isim|الذين ism-i mevsûlünün hâlini bildirir; nasb alameti yâdır.
+3|16|0|خبر|6|isim|Cedvel'e göre الذين hazfedilmiş هم'in haberidir. Önceki mevsûlün sıfatı ya da bedeli olarak mecrûr olması da söylenir.|نعت;بدل
+3|17|0|نعت|5|isim|Cedvel'e göre الصابرين, 15. âyetteki الذين اتقوا'nın sıfatıdır.
 3|18|قائما|حال|3|isim|Hâldir (adaleti ayakta tutarak); mansûbdur.
 3|19|بغيا|مفعول لأجله|3|isim|Ayrılığa düşmelerinin sebebini bildirir (ihtirastan); mansûbdur.
 3|20|البلاغ|مبتدأ|3|isim|Muahhar mübtedadır; عليك öne geçmiş haberdir.
+3|20|6|معطوف|6|isim|Cedvel'e göre ومن اتبعن'deki من, أسلمت'teki fâil zamirine atfedilmiştir; araya mef'ûl girdiği için munfasıl zamirle te'kid gerekmemiştir.
+3|21|15|زائدة|6|fa|Cedvel'e göre فبشرهم'deki ف, إنّ'nin ismi olan mevsûl şart anlamı taşıdığı için habere girmiş zâid fâdır.
+3|25|0|خبر|6|isim|Cedvel'e göre كيف, takdir edilen bir mübtedânın (صنعهم / حالهم) öne geçmiş haberidir; takdirli fiilden hâl olması da caizdir.|حال
 3|26|مالك|بدل|3|isim|اللهم lafzından bedeldir; mansûbdur.|منادى
 3|26|الخير|مبتدأ|3|isim|Muahhar mübtedadır; بيدك öne geçmiş haberdir.
 3|28|تقاة|مفعول مطلق|3|isim|Masdarın yerine geçen mef'ûl-i mutlaktır (bir sakınma ile); mansûbdur.
+3|28|5-7|بمحذوف نعت|6|muteallak|Cedvel'e göre من دون المؤمنين, أولياء'nın sıfatına bağlıdır. Mü'minlerden hâl ya da يتخذ'e bağlanması da söylenir.|بمحذوف حال;بالفعل المذكور
 3|30|محضرا|حال|3|isim|ما ism-i mevsûlünün hâlini bildirir (hazır edilmiş olarak); mansûbdur.
+3|30|0|مفعول به|6|isim|Cedvel'e göre يوم takdir edilen اذكر'in mef'ûlüdür. Ebû Hayyân تود'a bağlanmasını seçer.
 3|34|ذرية|حال|3|isim|Seçilenlerin hâlini bildirir (birbirinden gelen bir nesil olarak); mansûbdur.
 3|36|أنثى|حال|3|isim|ها zamirinin hâlini bildirir (kız olarak); takdirî fetha ile mansûbdur.
 3|37|نباتا|مفعول مطلق|3|isim|Masdarın yerine geçen mef'ûl-i mutlaktır; mansûbdur.
+3|37|8|مفعول به ثان|5|isim|Cedvel'e göre زكريا, كفلها'nın ikinci mef'ûlüdür.
+3|38|0|ظرف|6|isim|Cedvel'e göre işaret ismi هنالك, hakiki mekân anlamından çıkıp zaman zarfı olarak kullanılmıştır ve دعا'ya bağlıdır.
 3|39|مصدقا|حال|3|isim|يحيى'nın hâlini bildirir; mansûbdur.
+3|39|7-9|جار ومجرور|6|isim|Cedvel'e göre أن الله يبشرك masdar-ı müevveli hazfedilmiş bâ ile mecrûrdur ve نادته'ye bağlıdır.
+3|40|4|بالفعل المذكور|6|muteallak|Cedvel'e göre لي, tâm olan يكون fiiline bağlıdır; nâkıs alınırsa onun hazfedilmiş haberine bağlanır.|بمحذوف خبر
 3|41|ثلاثة|ظرف|3|isim|تكلّم fiiline bağlı zaman zarfıdır; mansûbdur.
 3|41|رمزا|مستثنى|3|isim|إلا ile istisnâ edilmiştir; mansûbdur.
 3|41|كثيرا|مفعول مطلق|3|isim|Masdarın yerine geçen mef'ûl-i mutlaktır (çokça anmak); mansûbdur.
+3|44|1-3|بمحذوف خبر|5|muteallak|Cedvel'e göre من أنباء الغيب, işaret ismi ذلك'in hazfedilmiş haberine bağlıdır.
 3|45|وجيها|حال|3|isim|كلمة ile kastedilen Îsâ'nın hâlini bildirir; mansûbdur.
 3|46|وكهلا|حال|3|isim|في المهد'e atfedilmiş hâldir (yetişkin iken); mansûbdur.|معطوف
+3|46|2-3|بمحذوف حال|6|muteallak|Cedvel'e göre في المهد, يكلم'in fâilinden hâle bağlıdır; anlam uzaklığı yüzünden doğrudan fiile bağlanmaz.
+3|47|2|حال|6|isim|Cedvel'e göre أنى soru ismi tâm olan يكون'un hâlidir; يكون nâkıs alınırsa haberi olur.|خبر كان
+3|49|0|مفعول به|6|isim|Cedvel'e göre ورسولا hazfedilmiş bir fiilin (يجعله) mef'ûlüdür. Hâl yerinde masdar ya da 48. âyetteki الكتاب'a atıf olması da söylenir.|حال;معطوف
+3|50|0|معطوف|6|isim|Cedvel'e göre ومصدقا, 49. âyetteki بآية'nin mahalline (hâl olarak nasb) atfedilmiştir.
+3|50|6|بفعل محذوف|6|muteallak|Cedvel'e göre ولأحل'deki masdar-ı müevvel takdir edilen bir fiile (أرسلت إليكم / جئتكم) bağlıdır.
+3|52|3|بمحذوف حال|5|muteallak|Cedvel'e göre منهم, mef'ûl الكفر'den hâle bağlıdır.
+3|52|15-16|في محل نصب حال|6|cumle|Cedvel'e göre آمنا بالله cümlesi takdirli قد ile أنصار'dan hâldir; نحن'in ikinci haberi olması da caizdir.|في محل رفع خبر
 3|56|عذابا|مفعول مطلق|3|isim|أعذّبهم fiilinin mef'ûl-i mutlakıdır; mansûbdur.
+3|58|0|مبتدأ|6|isim|Cedvel'e göre ذلك mübtedâdır, haberi نتلوه'dur. Hazfedilmiş bir mübtedânın (الأمر) haberi olup نتلوه'nun hâl olması da söylenir.|خبر
+3|61|11|جواب الشرط لا محل لها|6|cumle|Cedvel'e göre ندع cümlesi takdir edilen bir şartın, fâsız cevabıdır (تعالوا فإن تأتوا ندع).
+3|67|4|زائدة|5|la|Cedvel'e göre ولا نصرانيا'daki لا nefyi pekiştiren zâiddir.
+3|71|6|بالفعل المذكور|6|muteallak|Cedvel'e göre بالباطل, تلبسون fiiline bağlıdır; fiil "karıştırmak" (تخلطون) anlamını tazammun eder.
 3|72|وجه|ظرف|3|isim|آمنوا fiiline bağlı zaman zarfıdır (günün başında); mansûbdur.
 3|72|آخره|ظرف|3|isim|اكفروا fiiline bağlı zaman zarfıdır (günün sonunda); mansûbdur.
+3|75|18|مصدرية ظرفية|6|ma|Cedvel'e göre ما masdariyye-zarfiyyedir; masdar-ı müevvel zaman zarfı olarak يؤده'ye bağlıdır. Ukberî yalnız masdariyye olup hâl yerinde olmasını caiz görür.|مصدرية
 3|77|خلاق|اسم لا|2|isim|Cinsi nefyeden lâ'nın ismidir; fetha üzere mebnîdir.
+3|77|3-4|بالفعل المذكور|6|muteallak|Cedvel'e göre بعهد الله, يشترون fiiline bağlıdır; fiil "değiştirmek" (يستبدلون) anlamını tazammun eder.
+3|79|15-16|بمحذوف حال|6|muteallak|Cedvel'e göre من دون الله, لي'deki zamirden hâle bağlıdır: "Allah'ı bırakıp yalnız bana."
+3|80|2-6|مفعول به ثان|6|isim|Cedvel'e göre أن تتخذوا masdar-ı müevveli يأمركم'in ikinci mef'ûlüdür; hazfedilmiş bâ ile mecrûr olması da söylenir.|جار ومجرور
 3|83|أفغير|مفعول به|3|isim|يبغون fiilinin öne geçmiş mef'ûlüdür; mansûbdur.
 3|83|طوعا|حال|3|isim|Masdar olduğu hâlde hâl yerindedir (isteyerek).|مفعول مطلق
 3|85|دينا|تمييز|3|isim|غير kelimesindeki belirsizliği açıklayan temyizdir; mansûbdur.|حال
+3|85|2|مفعول به|6|isim|Cedvel'e göre غير, يبتغ'in mef'ûlüdür; دينا mef'ûl olup غير'in öne geçmiş sıfat olarak hâl olması da caizdir.|حال
 3|90|كفرا|تمييز|3|isim|ازدادوا fiilindeki belirsizliği açıklayan temyizdir (inkâr bakımından); mansûbdur.
 3|91|ذهبا|تمييز|3|isim|ملء kelimesindeki belirsizliği açıklayan temyizdir; mansûbdur.
+3|92|9-10|بمحذوف حال|6|muteallak|Cedvel'e göre من شيء, şart ismi ما'dan hâle bağlıdır; ما'nın temyîzi olması da söylenir.
 3|95|حنيفا|حال|3|isim|إبراهيم'in hâlini bildirir; mansûbdur.
 3|96|مباركا|حال|3|isim|Hâldir (mübarek olarak); mansûbdur.
 3|97|مقام|بدل|3|isim|آيات kelimesinden bedel-i iştimâldir; merfûdur.
