@@ -227,6 +227,7 @@ html.ok-ac,html.ok-ac body{overflow:hidden}html.ok-ac .gab,html.ok-ac .sig,html.
 .ok-bas{font-family:var(--ar);color:var(--green);background:var(--green-soft);border-radius:8px;text-align:center;line-height:1.7;font-size:.92em;margin:.25em 0}.ok-bes{font-family:var(--ar);color:var(--green);text-align:center;line-height:1.8}
 .ok-ay{cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}.ok-ay i{font-style:normal;color:var(--altin-yazi);font-size:.8em;white-space:nowrap}.ok-ay.sc{background:var(--gold-soft)}.ok-ay.im i{color:var(--dugme-yazi);background:var(--dugme);border-radius:8px;padding:0 .2em}
 .ok-akis{position:absolute;inset:0;overflow-y:auto;overflow-anchor:none;outline:0;-webkit-overflow-scrolling:touch}.ok-dz{max-width:700px;margin:0 auto;padding:0 20px 60vh}.kayan .ok-met{line-height:2.05;text-align-last:auto}.ok-bl:last-child{min-height:40vh}
+.ok-oto{display:none;flex:none;align-items:center;gap:8px;padding:7px 12px calc(7px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}.kayan .ok-oto{display:flex}.ok-oto button{height:42px;min-width:46px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--green);font:600 1.15rem var(--sans);cursor:pointer}.ok-oto button:disabled{opacity:.35;cursor:default}.ok-oto #okOy{flex:1;max-width:260px;margin-right:auto;font-size:.92rem;background:var(--dugme);color:var(--dugme-yazi);border-color:transparent}.ok-oto #okOy[aria-pressed=true]{background:none;color:var(--green);border-color:var(--green)}.ok-oto span{min-width:92px;text-align:center;line-height:1.2}.ok-oto b{display:block;font-size:.9rem}.ok-oto small{display:block;font-size:.74rem;color:var(--muted)}
 .ok-ayr{display:flex;align-items:center;gap:10px;color:var(--muted);font:.78rem var(--sans);margin:10px 0}.ok-ayr:before,.ok-ayr:after{content:"";flex:1;border-top:1px solid var(--line)}
 .ok-dim{position:absolute;inset:0;background:rgba(20,28,22,.28)}.ok-pan{position:absolute;left:0;right:0;bottom:0;max-width:640px;margin:0 auto;max-height:70%;overflow-y:auto;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px rgba(0,0,0,.2);padding:10px 18px calc(18px + env(safe-area-inset-bottom))}.ok-pan .tut{display:block;width:36px;height:4px;border-radius:2px;background:var(--line);margin:0 auto 8px}.ok-pan h2{font:700 1.1rem var(--serif);color:var(--green);margin:0 0 6px}.ok-pan p{margin:0 0 4px;font-size:1.02rem}.ok-kn{color:var(--muted)}
 .ok-dg{display:flex;gap:8px;margin-top:14px}.ok-dg>*{flex:1;display:grid;place-items:center;min-height:46px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--green);font:600 .88rem/1.2 var(--sans);text-align:center;text-decoration:none;cursor:pointer;padding:6px}
@@ -489,12 +490,12 @@ mark{background:#6b5620;color:#fff}
 
   /* ================= OKUMA MODU =================
      Tek ekran, iki mod: sayfa (Türkiye mushafı, 0–604, sağa sola çevrilir) ve kayan (kesintisiz). Metin veri/mushaf.json, sayfa başları kaynak/sayfa.txt.
-     Kayıt ml_oku: {mod:'sayfa'|'kayan', s, a: kalınan âyet, kb: kayan yazı boyu, sb: sayfa yazı çarpanı, im:{s,a} işaret} · Adres #/oku/SAYFA */
+     Kayıt ml_oku: {mod:'sayfa'|'kayan', s, a: kalınan âyet, kb: kayan yazı boyu, sb: sayfa yazı çarpanı, im:{s,a} işaret, hz: kendiliğinden kayma hızı 1–10} · Adres #/oku/SAYFA */
   var SYF=(function(L){ var r=[]; for(var i=0;i<L.length;i+=2) r.push([L[i],L[i+1]]); return r; })(/*SAYFALAR*/), MUS=null, OK=null;
   var OKSIM='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3 5v13c4-.5 7 0 9 1.5 2-1.5 5-2 9-1.5V5c-4-.5-7 0-9 1.5z"/><path d="M12 6.5v13"/></svg>';
   function okSayfa(s,a){ var x=0,y=SYF.length-1; while(x<y){ var m=(x+y+1)>>1, p=SYF[m]; if(p[0]<s||(p[0]===s&&p[1]<=a)) x=m; else y=m-1; } return x; }
   function okCuz(p){ return Math.max(1,Math.min(30,Math.floor((p-1)/20)+1)); }
-  function okDur(){ var d=rd('ml_oku',null)||{}; return {mod:d.mod==='kayan'?'kayan':'sayfa', s:d.s||0, a:d.a||1, kb:d.kb||27, sb:d.sb||1, im:d.im||null}; }
+  function okDur(){ var d=rd('ml_oku',null)||{}; return {mod:d.mod==='kayan'?'kayan':'sayfa', s:d.s||0, a:d.a||1, kb:d.kb||27, sb:d.sb||1, im:d.im||null, hz:Math.max(1,Math.min(10,d.hz||4))}; }
   function okYaz(){ wr('ml_oku',OK.d); }
   function okKart(){ var d=okDur(), p=d.s?okSayfa(d.s,d.a):0; return '<a class="okgir" href="#/oku'+(d.s?'/'+p:'')+'">'+OKSIM+'<span><b>Kur\'an oku</b><small>'+(d.s?'Sayfa '+p+' · '+esc(S[d.s-1][0])+' · '+okCuz(p)+'. cüz':'Sayfa sayfa ya da kayan')+'</small></span><i>›</i></a>'; }
   function okMetin(){ if(MUS) return Promise.resolve(MUS); return fetch('veri/mushaf.json').then(function(r){ if(!r.ok) throw 0; return r.json(); })
@@ -517,7 +518,8 @@ mark{background:#6b5620;color:#fff}
     if(p==null) p=d.s?okSayfa(d.s,d.a):0;
     if(!d.s||okSayfa(d.s,d.a)!==p){ d.s=SYF[p][0]; d.a=SYF[p][1]; }
     document.title="Kur'an oku · Kur'ân Meali";
-    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okX" aria-label="Okuma modundan çık">✕</button><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><div class="ok-sec" role="group" aria-label="Okuma biçimi"><button type="button" data-md="sayfa">Sayfa</button><button type="button" data-md="kayan">Kayan</button></div><button type="button" id="okAa" aria-label="Yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div>';
+    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okX" aria-label="Okuma modundan çık">✕</button><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><div class="ok-sec" role="group" aria-label="Okuma biçimi"><button type="button" data-md="sayfa">Sayfa</button><button type="button" data-md="kayan">Kayan</button></div><button type="button" id="okAa" aria-label="Yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div><div class="ok-oto"><button type="button" id="okOy"></button><button type="button" id="okH0" aria-label="Yavaşlat">−</button><span id="okHz" aria-live="polite"></span><button type="button" id="okH1" aria-label="Hızlandır">+</button></div>';
+    OK.oto=false; document.getElementById('okOy').onclick=function(){ okOto(!OK.oto); }; document.getElementById('okH0').onclick=function(){ okHiz(-1); }; document.getElementById('okH1').onclick=function(){ okHiz(1); }; okHiz(0); okOto(false);
     document.getElementById('okX').onclick=function(){ if(OK&&OK.ic) history.back(); else git('#/',true); };
     document.getElementById('okGit').onclick=okGitPanel; document.getElementById('okAa').onclick=okAaPanel;
     OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ b.onclick=function(){ if(!MUS||OK.d.mod===b.dataset.md) return; okPanelKapat(); OK.d.mod=b.dataset.md; okYaz(); okCiz(); }; });
@@ -536,7 +538,7 @@ mark{background:#6b5620;color:#fff}
     document.getElementById('okAd').textContent=OK.d.mod==='sayfa'?okSureler(p):s+'. '+S[s-1][0]; document.getElementById('okAlt').textContent=okCuz(p)+'. cüz · sayfa '+p;
     var h='#/oku/'+p; if(location.hash!==h){ try{ history.replaceState(history.state,'',h); son=h; }catch(e){} }
   }
-  function okCiz(){ OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ var v=b.dataset.md===OK.d.mod; b.classList.toggle('on',v); b.setAttribute('aria-pressed',v); }); OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
+  function okCiz(){ okOto(false); OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ var v=b.dataset.md===OK.d.mod; b.classList.toggle('on',v); b.setAttribute('aria-pressed',v); }); OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
   /* --- sayfa sayfa: 605 boş kap yan yana (sağdan sola), yalnız yakındaki sayfalar doldurulur --- */
   function okSayfali(){
     var g=document.getElementById('okGov'), h=''; for(var i=0;i<SYF.length;i++) h+='<section class="ok-sy" data-p="'+i+'"></section>';
@@ -569,7 +571,7 @@ mark{background:#6b5620;color:#fff}
       while(alt<604&&dz.offsetHeight-ak.scrollTop<ak.clientHeight*3.5) dz.appendChild(okBolum(++alt));
       while(ust>0&&ak.scrollTop<ak.clientHeight*1.5){ var h0=dz.offsetHeight, t0=ak.scrollTop; dz.insertBefore(okBolum(--ust),dz.firstChild); ak.scrollTop=t0+dz.offsetHeight-h0; }
     }
-    function gor(){ var y=ak.getBoundingClientRect().top+30, L=dz.children, b=null; for(var i=0;i<L.length;i++) if(L[i].getBoundingClientRect().bottom>y+8){ b=L[i]; break; } if(!b) return; var A=b.querySelectorAll('.ok-ay'), v=A[0]; for(i=0;i<A.length;i++) if(A[i].getBoundingClientRect().bottom>y+8){ v=A[i]; break; } okYer(+v.dataset.s,+v.dataset.a,+b.dataset.p); }
+    function gor(){ var y=ak.getBoundingClientRect().top+30, L=dz.children, b=null; for(var i=0;i<L.length;i++) if(L[i].getBoundingClientRect().bottom>y+8){ b=L[i]; break; } if(!b) return; var A=b.querySelectorAll('.ok-ay'), v=A[0]; for(i=0;i<A.length;i++) if(A[i].getBoundingClientRect().bottom>y+8){ v=A[i]; break; } if(OK.p!==+b.dataset.p||OK.d.s!==+v.dataset.s||OK.d.a!==+v.dataset.a) okYer(+v.dataset.s,+v.dataset.a,+b.dataset.p); }
     function var_(){ return dz.querySelector('.ok-ay[data-s="'+s+'"][data-a="'+a+'"]'); }
     function kon(){ var e=var_(); if(!e) return; var hd=a===1?e.closest('p').previousElementSibling:null, t=(hd&&hd.classList.contains('ok-bes')?(hd.previousElementSibling||hd):(hd||e)); ak.scrollTop+=t.getBoundingClientRect().top-ak.getBoundingClientRect().top-12; }
     ekle(); kon(); ekle(); okYer(s,a,p);
@@ -577,6 +579,27 @@ mark{background:#6b5620;color:#fff}
     OK.boy=function(){ s=OK.d.s; a=OK.d.a; dz.style.fontSize=OK.d.kb+'px'; kon(); ekle(); };
     if(document.fonts&&document.fonts.ready) document.fonts.ready.then(function(){ if(OK&&ak.isConnected&&!ak.dataset.o){ ak.dataset.o=1; } });
     try{ ak.focus({preventScroll:true}); }catch(e){}
+  }
+  /* --- kendiliğinden kayma (yalnız kayan mod): hız, bir mushaf sayfasının kaç saniyede geçeceğidir; yazı boyu değişse de aynı kalır.
+     Dokununca, elle kaydırınca ve pano açıkken bekler, bırakınca sürer. Tam piksel kaydırılır, kalan kesir transform'la verilir (yavaş hızda titremesin) --- */
+  var OKHZ=[300,240,195,160,130,105,85,68,54,42];
+  function okHiz(y){ var d=OK.d, n=Math.max(1,Math.min(10,d.hz+y)); if(n!==d.hz){ d.hz=n; okYaz(); } var t=OKHZ[n-1], m=Math.floor(t/60), k=t%60; document.getElementById('okHz').innerHTML='<b>Hız '+n+'</b><small>sayfa '+(m?m+' dk ':'')+(k?k+' sn':'')+'</small>'; document.getElementById('okH0').disabled=n===1; document.getElementById('okH1').disabled=n===10; }
+  function okOto(ac){
+    var b=document.getElementById('okOy'); OK.oto=!!ac; if(b){ b.textContent=ac?'❚❚ Durdur':'▶ Kendi kaysın'; b.setAttribute('aria-pressed',!!ac); } if(!ac) return;
+    var ak=document.getElementById('okAkis'), dz=document.getElementById('okDz'), son=0, kes=0, bekle=0, el=false, y0=null, no=OK.otoNo=(OK.otoNo||0)+1; if(!ak){ okOto(false); return; }
+    ak.ontouchstart=function(){ el=true; }; ak.ontouchend=ak.ontouchcancel=function(e){ if(!e.touches.length){ el=false; bekle=performance.now()+900; } }; ak.onwheel=function(){ bekle=performance.now()+900; };
+    function adim(t){
+      if(!OK||!OK.oto||OK.otoNo!==no||!ak.isConnected) return;
+      var dt=Math.min(100,son?t-son:0), y=ak.scrollTop; son=t;
+      if(y0!=null&&Math.abs(y-y0)>2) bekle=Math.max(bekle,t+500);  /* elle kaydırma ya da parmak bıraktıktan sonraki süzülme */
+      if(!el&&t>=bekle&&!document.getElementById('okPn')){
+        kes+=dt/1000*(dz.offsetHeight-ak.clientHeight*.6)/dz.children.length/OKHZ[OK.d.hz-1]; var tam=Math.floor(kes); kes-=tam;
+        if(tam){ ak.scrollTop=y+tam; if(ak.scrollTop===y&&dz.lastChild.dataset.p==='604'){ okOto(false); return; } }
+        dz.style.transform='translateY('+(-kes).toFixed(2)+'px)';
+      }
+      y0=ak.scrollTop; requestAnimationFrame(adim);
+    }
+    requestAnimationFrame(adim);
   }
   function okGit(s,a){ okPanelKapat(); var d=OK.d; d.s=s; d.a=a; okCiz(); }
   /* --- alttan açılan pano: âyet · git · görünüm --- */
@@ -611,7 +634,7 @@ mark{background:#6b5620;color:#fff}
     function boy(y){ if(d.mod==='kayan'){ d.kb=Math.max(19,Math.min(44,d.kb+y*2)); okYaz(); OK.boy(); } else { d.sb=Math.max(1,Math.min(1.75,Math.round((d.sb+y*.125)*1000)/1000)); okYaz(); okSigdirHepsi(); } }
     document.getElementById('okK').onclick=function(){ boy(-1); }; document.getElementById('okB').onclick=function(){ boy(1); };
   }
-  document.addEventListener('keydown',function(e){ if(!OK||e.altKey||e.ctrlKey||e.metaKey) return; if(e.key==='Escape'){ if(document.getElementById('okPn')) okPanelKapat(); else document.getElementById('okX').click(); return; } if(document.getElementById('okPn')||!OK.ray) return; var y=(e.key==='ArrowLeft'||e.key==='PageDown')?1:(e.key==='ArrowRight'||e.key==='PageUp')?-1:0; if(y){ e.preventDefault(); okKonum(Math.max(0,Math.min(604,okBak()+y)),true); } });
+  document.addEventListener('keydown',function(e){ if(!OK||e.altKey||e.ctrlKey||e.metaKey) return; if(e.key==='Escape'){ if(document.getElementById('okPn')) okPanelKapat(); else document.getElementById('okX').click(); return; } if(e.key===' '&&OK.d.mod==='kayan'&&!document.getElementById('okPn')&&!(e.target.closest&&e.target.closest('button'))){ e.preventDefault(); okOto(!OK.oto); return; } if(document.getElementById('okPn')||!OK.ray) return; var y=(e.key==='ArrowLeft'||e.key==='PageDown')?1:(e.key==='ArrowRight'||e.key==='PageUp')?-1:0; if(y){ e.preventDefault(); okKonum(Math.max(0,Math.min(604,okBak()+y)),true); } });
 
   /* ================= İ'RÂB TESTİ =================
      Sorular veri/irab.json (kaynak/irab.txt): görevler el-Cedvel ve Derviş'le karşılaştırılarak yazıldı, açıklamalar bizim. Kayıt ml_ir: {n,d,y,b:{doğru çözülen soru anahtarları}} */
