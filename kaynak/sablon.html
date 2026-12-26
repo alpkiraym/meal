@@ -222,6 +222,8 @@ html.ok-ac,html.ok-ac body{overflow:hidden}html.ok-kay .gab,html.ok-ac header.to
 .ok-gov{flex:1;min-height:0;position:relative}
 .ok-ray{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0}.ok-ray::-webkit-scrollbar{display:none}
 .ok-sy{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;align-items:center;padding:4px 10px 2px}
+.cift .ok-sy{flex-basis:50%}.cift .ok-sy:nth-child(odd){align-items:flex-end;padding-left:2px;scroll-snap-align:start}.cift .ok-sy:nth-child(even){align-items:flex-start;padding-right:2px;scroll-snap-align:none}.cift .ok-no{padding-left:12px;padding-right:12px}
+@media (min-width:900px){.ok-ust,.ok-oto{width:100%;max-width:920px;margin:0 auto}}
 .ok-cer{flex:1;min-height:0;width:100%;max-width:680px;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-5px;border-radius:6px;padding:10px 14px;overflow-y:auto;overscroll-behavior-y:contain;display:flex;flex-direction:column;scrollbar-width:none}.ok-ic{margin:auto 0}
 .ok-ad span::after{content:' ▾';font-size:.8em;color:var(--muted)}.ok-no{flex:none;font-size:.8rem;color:var(--muted);padding:5px 0 3px;direction:ltr}
 .okm{--mus:Mushaf,var(--ar)}.ok-met{font-family:var(--mus);line-height:1.95;text-align:justify;text-align-last:center;margin:0;color:var(--ink)}
@@ -575,16 +577,18 @@ mark{background:#6b5620;color:#fff}
     var g=document.getElementById('okGov'), h=''; for(var i=0;i<SYF.length;i++) h+='<section class="ok-sy" data-p="'+i+'"></section>';
     g.innerHTML='<div class="ok-ray" id="okRay" dir="rtl" tabindex="0">'+h+'</div>';
     var ray=document.getElementById('okRay'), p=okSayfa(OK.d.s,OK.d.a), zmn=0;
-    OK.ray=ray; okDoldur(p); okKonum(p); okYer(OK.d.s,OK.d.a,p);
+    OK.ray=ray; ray.classList.toggle('cift',okCift()); okDoldur(p); okKonum(p); okYer(OK.d.s,OK.d.a,p);
     ray.onscroll=function(){ if(OK.sabit) return; var q=okBak(); if(q!==OK.p) okDoldur(q); clearTimeout(zmn); zmn=setTimeout(function(){ if(!OK||OK.ray!==ray) return; var q=okBak(); if(q!==OK.p) okYer(SYF[q][0],SYF[q][1],q); },90); };
     okYazi().then(function(){ if(OK&&OK.ray===ray) okSigdirHepsi(); });
     try{ ray.focus({preventScroll:true}); }catch(e){}
   }
-  function okBak(){ return Math.max(0,Math.min(604,Math.round(Math.abs(OK.ray.scrollLeft)/OK.ray.clientWidth))); }
-  function okKonum(p,yumusak){ OK.ray.scrollTo({left:-p*OK.ray.clientWidth,behavior:yumusak?'smooth':'instant'}); }
+  /* Geniş ve yatay ekranda karşılıklı iki sayfa: çift sayfa sağda, tek sayfa solda (basılı mushaftaki gibi) */
+  function okCift(){ return innerWidth>=1000&&innerWidth>innerHeight*1.2; }
+  function okBak(){ var c=okCift()?2:1; return Math.max(0,Math.min(604,Math.round(Math.abs(OK.ray.scrollLeft)/OK.ray.clientWidth)*c)); }
+  function okKonum(p,yumusak){ OK.ray.scrollTo({left:-(okCift()?Math.floor(p/2):p)*OK.ray.clientWidth,behavior:yumusak?'smooth':'instant'}); }
   function okDoldur(p){
     var K=OK.ray.children; for(var i=0;i<K.length;i++) if(K[i].firstChild&&Math.abs(i-p)>4) K[i].textContent='';
-    [p,p+1,p-1,p+2,p-2].forEach(function(i){ var k=K[i]; if(!k||k.firstChild) return; okYap(k,i); });
+    [p,p+1,p-1,p+2,p-2,p+3].forEach(function(i){ var k=K[i]; if(!k||k.firstChild) return; okYap(k,i); });
   }
   function okYap(k,i){ var st=SAT&&OK.d.sb===1; k.innerHTML='<div class="ok-cer'+(st?' st':'')+'"><div class="'+(st?'ok-st'+(i<2?' kisa':''):'ok-ic')+'" dir="rtl" lang="ar">'+(st?okSatirHtml(i):okSayfaHtml(i))+'</div></div><div class="ok-no">'+i+okSecdeAd(i)+'</div>'; okSigdir(k); }
   function okSecdeAd(p){ var x=secdeSayfa(p); return x?' · <span class="scd-ad">۩ Secde âyeti: '+esc(S[x[0]-1][0])+' '+x[1]+'</span>':''; }
@@ -593,7 +597,7 @@ mark{background:#6b5620;color:#fff}
     var st=k.querySelector('.ok-st'), cer=st.parentNode; cer.style.maxWidth=''; var I=st.querySelectorAll('.ic'), en=st.clientWidth, H=st.clientHeight; if(!en||H<100) return;
     st.style.fontSize='20px'; var G=[].map.call(I,function(e){ e.style.transform=''; e.parentNode.className='ok-s'; return e.getBoundingClientRect().width/20; }), mx=Math.max.apply(null,G);
     var f=Math.min(en/(mx*.8), st.classList.contains('kisa')?H/st.children.length/2.75:H/15/1.72, 40); f=Math.floor(f*8)/8; st.style.fontSize=f+'px';
-    if(f*mx*.84<en){ en=Math.max(260,Math.floor(f*mx*.84)); cer.style.maxWidth=(en+22)+'px'; en=st.clientWidth; }  /* kısa ve geniş ekranda sayfa mushaf oranında daralır, kelime araları açılmaz */
+    var gn=Math.floor(H*.66); if(gn<en&&f*mx*.84<en){ en=Math.max(260,gn,Math.floor(f*mx*.8)); cer.style.maxWidth=(en+22)+'px'; en=st.clientWidth; }  /* kısa ve geniş ekranda sayfa mushaf oranında daralır, kelime araları açılmaz */
     [].forEach.call(I,function(e,i){ var g=G[i]*f, x=e.parentNode; if(g>en){ x.classList.add('dar'); e.style.transform='scaleX('+(en/g)+')'; } else { e.style.transform=''; x.classList.add(g>en*.62?'yay':'orta'); } });
   }
   /* Yazı sayfaya sığacak en büyük boya getirilir; 17,5 pikselin altına inmez, o zaman sayfa kendi içinde aşağı kayar */
@@ -601,7 +605,7 @@ mark{background:#6b5620;color:#fff}
     for(var n=0;n<7;n++){ var m=(x+y)/2; ic.style.fontSize=m+'px'; if(ic.offsetHeight<=H) x=m; else y=m; }
     ic.style.fontSize=(Math.floor(x*4)/4*OK.d.sb)+'px'; }
   function okSigdirHepsi(){ [].forEach.call(OK.ray.children,function(k){ if(k.firstChild) okSigdir(k); }); }
-  addEventListener('resize',function(){ if(!OK||!OK.ray||OK.d.mod!=='sayfa') return; var p=OK.p; OK.sabit=true; okKonum(p); okSigdirHepsi(); setTimeout(function(){ if(OK&&OK.ray){ okKonum(p); OK.sabit=false; } },150); });
+  addEventListener('resize',function(){ if(!OK||!OK.ray||OK.d.mod!=='sayfa') return; var p=OK.p; OK.sabit=true; OK.ray.classList.toggle('cift',okCift()); okKonum(p); okSigdirHepsi(); setTimeout(function(){ if(OK&&OK.ray){ okKonum(p); OK.sabit=false; } },150); });
   /* --- kayan: bulunulan sayfadan başlar, alta ve üste yaklaşınca eklenir --- */
   function okBolum(p){ var k=document.createElement('section'); k.className='ok-bl'; k.dataset.p=p; k.innerHTML='<div class="ok-ayr"><span>'+p+okSecdeAd(p)+'</span></div>'+okSayfaHtml(p); return k; }
   function okKayan(){
@@ -676,7 +680,7 @@ mark{background:#6b5620;color:#fff}
     function boy(y){ if(d.mod==='kayan'){ d.kb=Math.max(19,Math.min(44,d.kb+y*2)); okYaz(); OK.boy(); } else { d.sb=Math.max(1,Math.min(1.75,Math.round((d.sb+y*.125)*1000)/1000)); okYaz(); [].forEach.call(OK.ray.children,function(k,i){ if(k.firstChild) okYap(k,i); }); } }
     document.getElementById('okK').onclick=function(){ boy(-1); }; document.getElementById('okB').onclick=function(){ boy(1); };
   }
-  document.addEventListener('keydown',function(e){ if(!OK||e.altKey||e.ctrlKey||e.metaKey) return; if(e.key==='Escape'){ if(document.getElementById('okPn')) okPanelKapat(); else okCik(); return; } if(e.key===' '&&OK.d.mod==='kayan'&&!document.getElementById('okPn')&&!(e.target.closest&&e.target.closest('button'))){ e.preventDefault(); okOto(!OK.oto); return; } if(document.getElementById('okPn')||!OK.ray) return; var y=(e.key==='ArrowLeft'||e.key==='PageDown')?1:(e.key==='ArrowRight'||e.key==='PageUp')?-1:0; if(y){ e.preventDefault(); okKonum(Math.max(0,Math.min(604,okBak()+y)),true); } });
+  document.addEventListener('keydown',function(e){ if(!OK||e.altKey||e.ctrlKey||e.metaKey) return; if(e.key==='Escape'){ if(document.getElementById('okPn')) okPanelKapat(); else okCik(); return; } if(e.key===' '&&OK.d.mod==='kayan'&&!document.getElementById('okPn')&&!(e.target.closest&&e.target.closest('button'))){ e.preventDefault(); okOto(!OK.oto); return; } if(document.getElementById('okPn')||!OK.ray) return; var y=(e.key==='ArrowLeft'||e.key==='PageDown')?1:(e.key==='ArrowRight'||e.key==='PageUp')?-1:0; if(y){ e.preventDefault(); okKonum(Math.max(0,Math.min(604,okBak()+y*(okCift()?2:1))),true); } });
 
   /* ================= İ'RÂB TESTİ =================
      Sorular veri/irab.json (kaynak/irab.txt): görevler el-Cedvel ve Derviş'le karşılaştırılarak yazıldı, açıklamalar bizim. Kayıt ml_ir: {n,d,y,b:{doğru çözülen soru anahtarları}} */
