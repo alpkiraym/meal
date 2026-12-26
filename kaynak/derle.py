@@ -305,6 +305,9 @@ SURE = [[a.split('|')[0], a.split('|')[1], n] for a, n in zip(ADLAR, sayi)]
 t = open(os.path.join(K, 'sablon.html'), encoding='utf-8').read()
 t = t.replace('/*AMIRI*/', base64.b64encode(open(os.path.join(K, 'amiri.woff'), 'rb').read()).decode())
 t = t.replace('/*SURELER*/', json.dumps(SURE, ensure_ascii=False, separators=(',', ':')))
+import hashlib  # sürüm eki: telefonun internetsiz çalışma için sakladığı eski dosya yeni sayfayla karışmasın (27 Aralık 2026'da okuma modu bu yüzden açılmadı)
+MUSV = hashlib.md5(b''.join(open(os.path.join(KOK, 'veri', x), 'rb').read() for x in ('mushaf.json', 'mushaf.woff2'))).hexdigest()[:8]
+t = t.replace('/*MUSV*/', MUSV)
 t = t.replace('/*SAYFALAR*/', json.dumps([x for p in SAYFA for x in p], separators=(',', ':')))
 t = t.replace('<!--BILDIR-->', open(os.path.join(K, 'bildir.html'), encoding='utf-8').read().strip())
 t = t.replace('<!--ALTCUBUK-->', open(os.path.join(K, 'altcubuk.html'), encoding='utf-8').read().strip())

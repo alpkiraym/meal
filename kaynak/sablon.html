@@ -214,7 +214,7 @@ details.cel summary small{font-weight:400;color:var(--muted);font-size:.8rem}
   .liste{grid-template-columns:1fr}
 }
 /* Okuma modu */
-@font-face{font-family:Mushaf;src:url(veri/mushaf.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Mushaf;src:url(veri/mushaf.woff2?v=/*MUSV*/) format('woff2');font-display:swap}
 .okgir{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:0 0 14px;color:var(--ink);text-decoration:none}.okgir svg{color:var(--green);flex:none}.okgir span{flex:1;min-width:0}.okgir b{display:block}.okgir small{display:block;color:var(--muted);font-size:.84rem}.okgir i{font-style:normal;color:var(--green);font-size:1.3rem}
 html.ok-ac,html.ok-ac body{overflow:hidden}html.ok-kay .gab,html.ok-ac header.top,html.ok-ac main{visibility:hidden}
 .okm{position:fixed;inset:0;z-index:20;bottom:var(--gb,0px);background:var(--card);color:var(--ink);display:flex;flex-direction:column}html.ok-kay .okm{bottom:0}
@@ -225,6 +225,7 @@ html.ok-ac,html.ok-ac body{overflow:hidden}html.ok-kay .gab,html.ok-ac header.to
 .ok-cv{display:none}@media (min-width:900px) and (hover:hover){.ok-cv{display:grid;place-items:center;position:absolute;top:50%;margin-top:-32px;width:48px;height:64px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--green);font-size:1.7rem;cursor:pointer}.ok-cv:hover{background:var(--green-soft)}.ok-cv.sol{left:calc(50% - 510px)}.ok-cv.sag{right:calc(50% - 510px)}}@media (min-width:900px) and (max-width:1060px){.ok-cv.sol{left:4px}.ok-cv.sag{right:4px}}@media (min-width:1600px){.ok-cv.sol{left:calc(50% - 680px)}.ok-cv.sag{right:calc(50% - 680px)}}
 .bos-sy{display:none}.cift .bos-sy{display:flex}.cift .ok-sy{flex-basis:50%}.cift .ok-sy:nth-child(odd){align-items:flex-end;padding-left:2px;scroll-snap-align:start}.cift .ok-sy:nth-child(even){align-items:flex-start;padding-right:2px;scroll-snap-align:none}.cift .ok-no{padding-left:12px;padding-right:12px}
 @media (min-width:900px){.ok-ust,.ok-oto{width:100%;max-width:920px;margin:0 auto}}
+.ok-yd{margin-top:12px;height:46px;padding:0 22px;border:0;border-radius:12px;background:var(--dugme);color:var(--dugme-yazi);font-weight:600;cursor:pointer}
 .ok-cer{flex:1;min-height:0;width:100%;max-width:680px;border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-5px;border-radius:6px;padding:10px 14px;overflow-y:auto;overscroll-behavior-y:contain;display:flex;flex-direction:column;scrollbar-width:none}.ok-ic{margin:auto 0}
 .ok-ad span::after{content:' ▾';font-size:.8em;color:var(--muted)}.ok-no{flex:none;font-size:.8rem;color:var(--muted);padding:5px 0 3px;direction:ltr}
 .okm{--mus:Mushaf,var(--ar)}.ok-met{font-family:var(--mus);line-height:1.95;text-align:justify;text-align-last:center;margin:0;color:var(--ink)}
@@ -507,7 +508,7 @@ mark{background:#6b5620;color:#fff}
   function okYaz(){ wr('ml_oku',OK.d); }
   function okKart(){ var d=okDur(), p=d.s?okSayfa(d.s,d.a):0; return '<a class="okgir" href="#/oku'+(d.s?'/'+p:'')+'">'+OKSIM+'<span><b>Kur\'an oku</b><small>'+(d.s?'Sayfa '+p+' · '+esc(S[d.s-1][0])+' · '+okCuz(p)+'. cüz':'Sayfa sayfa ya da kayan')+'</small></span><i>›</i></a>'; }
   function okYazi(){ return document.fonts&&document.fonts.load?document.fonts.load('20px Mushaf','اَلْحَمْدُ').catch(function(){}):Promise.resolve(); }
-  function okMetin(){ okYazi(); if(MUS) return Promise.resolve(MUS); return fetch('veri/mushaf.json').then(function(r){ if(!r.ok) throw 0; return r.json(); })
+  function okMetin(){ okYazi(); if(MUS) return Promise.resolve(MUS); return fetch('veri/mushaf.json?v=/*MUSV*/').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(o){ if(!o||!o.a||!o.l) throw 0; return o; })
     .catch(function(){ var N=[]; for(var i=1;i<=114;i++) N.push(i); return Promise.all(N.map(veri)).then(function(L){ return {a:L.map(function(o){ return o.a; }),l:null}; }); })  /* internetsiz: indirilmiş sûre dosyalarından */
     .then(function(o){ MUS=o.a; SAT=o.l; OKAD=o.n; return MUS; }); }
   /* Secde âyetleri: Diyanet mushafında kenarı işaretli 14 yer (Hac 77 bu mushafta işaretli değildir) */
@@ -554,7 +555,7 @@ mark{background:#6b5620;color:#fff}
     document.getElementById('okGit').onclick=okGitPanel; document.getElementById('okAa').onclick=okAaPanel;
     OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ b.onclick=function(){ if(!MUS||OK.d.mod===b.dataset.md) return; okPanelKapat(); OK.d.mod=b.dataset.md; okYaz(); okCiz(); }; });
     if(yeni) OK.ic=okOnce; 
-    okMetin().then(function(){ if(OK) okCiz(); }).catch(function(){ var g=document.getElementById('okGov'); if(g) g.innerHTML='<p class="bos">Metin yüklenemedi. İnternet bağlantınızı kontrol edip yeniden deneyin.</p>'; });
+    okMetin().then(function(){ if(OK) okCiz(); }).catch(function(x){ if(window.console) console.error(x); var g=document.getElementById('okGov'); if(g){ g.innerHTML='<p class="bos">Metin açılamadı.<br><button type="button" class="ok-yd" id="okYd">Yeniden dene</button></p>'; document.getElementById('okYd').onclick=function(){ location.reload(); }; } });
   }
   var okOnce=false;  /* okuma moduna site içinden mi gelindi (✕ geri mi dönsün) */
   document.addEventListener('click',function(e){ var g=e.target.closest&&e.target.closest('a.okgir'); if(!g) return; okOnce=true; if(g.dataset.s){ var d=okDur(); d.s=+g.dataset.s; d.a=1; wr('ml_oku',d); } },true);
