@@ -222,6 +222,10 @@ html.ok-ac,html.ok-ac body{overflow:hidden;overscroll-behavior-x:none}html.ok-ka
 .ok-gov{flex:1;min-height:0;position:relative}
 .ok-ray{position:absolute;inset:0;overscroll-behavior-x:contain;isolation:isolate;z-index:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0}.ok-ray::-webkit-scrollbar{display:none}
 .ok-sy{flex:0 0 100%;height:100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative}.ok-yp{height:100%;display:flex;flex-direction:column;align-items:center;padding:4px 10px 2px;position:relative;background:var(--card)}
+/* Tablette tam ekran (html.ok-tam): çubuklar gizli, köşedeki "Menü" düğmesiyle sayfanın üstüne gelir (html.ok-cub) */
+.ok-mn{display:none}html.ok-tam .okm{bottom:0;padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}html.ok-tam .gab{visibility:hidden}html.ok-tam .ok-ust{position:absolute;top:0;left:0;right:0;max-width:none;z-index:4;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.14);visibility:hidden;opacity:0;transform:translateY(-12px);transition:opacity .18s,transform .18s,visibility .18s;padding-left:18px;padding-right:18px}html.ok-tam.ok-cub .ok-ust{visibility:visible;opacity:1;transform:none}html.ok-tam.ok-cub .gab{visibility:visible;z-index:21;box-shadow:0 -6px 18px rgba(0,0,0,.14)}
+html.ok-tam .ok-mn{display:flex;align-items:center;gap:6px;position:absolute;left:4px;bottom:env(safe-area-inset-bottom);z-index:3;height:44px;padding:16px 14px 2px;border:0;background:none;color:var(--muted);font:600 .82rem var(--sans);cursor:pointer}html.ok-tam.ok-cub .ok-mn{visibility:hidden}.ok-mn svg{width:15px;height:15px}
+@media (prefers-reduced-motion:reduce){html.ok-tam .ok-ust{transition:none}}
 /* Kıvırarak çevirme: tuval yalnız çevirirken sayfanın üstüne konur */
 .ok-ray.kiv{overflow:hidden;touch-action:pan-y pinch-zoom}.ok-kv{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
 .ok-cv{display:none}@media (min-width:900px) and (hover:hover){.ok-cv{z-index:1;display:grid;place-items:center;position:absolute;top:50%;margin-top:-32px;width:48px;height:64px;border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--green);font-size:1.7rem;cursor:pointer}.ok-cv:hover{background:var(--green-soft)}.ok-cv.sol{left:calc(50% - 510px)}.ok-cv.sag{right:calc(50% - 510px)}}@media (min-width:900px) and (max-width:1060px){.ok-cv.sol{left:4px}.ok-cv.sag{right:4px}}@media (min-width:1600px){.ok-cv.sol{left:calc(50% - 680px)}.ok-cv.sag{right:calc(50% - 680px)}}
@@ -551,7 +555,7 @@ mark{background:#6b5620;color:#fff}
     if(p==null) p=d.s?okSayfa(d.s,d.a):0;
     if(!d.s||okSayfa(d.s,d.a)!==p){ d.s=SYF[p][0]; d.a=SYF[p][1]; }
     document.title="Kur'an oku · Kur'ân Meali";
-    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><div class="ok-sec" role="group" aria-label="Okuma biçimi"><button type="button" data-md="sayfa">Sayfa</button><button type="button" data-md="kayan">Kayan</button></div><button type="button" id="okAa" aria-label="Yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div><div class="ok-oto"><button type="button" id="okOy"></button><button type="button" id="okH0" aria-label="Yavaşlat">−</button><span id="okHz" aria-live="polite"></span><button type="button" id="okH1" aria-label="Hızlandır">+</button></div>';
+    OK.kok.innerHTML='<div class="ok-ust"><button type="button" id="okGit" class="ok-ad" aria-label="Sûre, cüz ya da sayfaya git"><span id="okAd"></span><small id="okAlt"></small></button><div class="ok-sec" role="group" aria-label="Okuma biçimi"><button type="button" data-md="sayfa">Sayfa</button><button type="button" data-md="kayan">Kayan</button></div><button type="button" id="okAa" aria-label="Yazı boyu">Aa</button></div><div class="ok-gov" id="okGov"><p class="yuk">Yükleniyor…</p></div><div class="ok-oto"><button type="button" id="okOy"></button><button type="button" id="okH0" aria-label="Yavaşlat">−</button><span id="okHz" aria-live="polite"></span><button type="button" id="okH1" aria-label="Hızlandır">+</button></div><button type="button" class="ok-mn" id="okMn" aria-expanded="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>Menü</button>'; document.getElementById('okMn').onclick=function(){ okCub(true); };
     OK.oto=false; document.getElementById('okOy').onclick=function(){ okOto(!OK.oto); }; document.getElementById('okH0').onclick=function(){ okHiz(-1); }; document.getElementById('okH1').onclick=function(){ okHiz(1); }; okHiz(0); okOto(false);
     okMenuBoy();
     document.getElementById('okGit').onclick=okGitPanel; document.getElementById('okAa').onclick=okAaPanel;
@@ -563,20 +567,23 @@ mark{background:#6b5620;color:#fff}
   document.addEventListener('click',function(e){ var g=e.target.closest&&e.target.closest('a.okgir'); if(!g) return; okOnce=true; if(g.dataset.s){ var d=okDur(); d.s=+g.dataset.s; d.a=1; wr('ml_oku',d); } },true);
   function okCik(){ if(OK&&OK.ic) history.back(); else git('#/',true); }
   /* Okuma modu uygulamanın sayfası gibi durur: alt menü görünür, okuma alanı onun üstünde biter; kendiliğinden kayarken menü gizlenir (html.ok-kay) */
-  function okMenuBoy(){ if(!OK) return; var g=document.querySelector('.gab'), r=g&&g.getBoundingClientRect(); OK.kok.style.setProperty('--gb',(r&&r.height&&r.bottom>=innerHeight-2?Math.ceil(r.height):0)+'px'); }
+  function okMenuBoy(){ if(!OK) return; var tam=okTam(), g=document.querySelector('.gab'), r=g&&g.getBoundingClientRect(); document.documentElement.classList.toggle('ok-tam',tam); if(!tam) okCub(false); OK.kok.style.setProperty('--gb',(!tam&&r&&r.height&&r.bottom>=innerHeight-2?Math.ceil(r.height):0)+'px'); }
+  /* Tablet: dokunmatik ve kısa kenarı en az 600; yalnız Sayfa görünümünde tam ekran */
+  function okTam(){ return !!OK&&OK.d.mod==='sayfa'&&Math.min(innerWidth,innerHeight)>=600&&matchMedia('(pointer:coarse)').matches; }
+  function okCub(ac){ var h=document.documentElement, b=document.getElementById('okMn'); ac=!!ac&&h.classList.contains('ok-tam'); h.classList.toggle('ok-cub',ac); if(b) b.setAttribute('aria-expanded',ac); }
   addEventListener('resize',okMenuBoy);
-  function okKapat(){ if(!OK) return; if(KV.is){ cancelAnimationFrame(KV.is.raf); KV.is=null; } KVR=[]; okPanelKapat(); OK.kok.remove(); if(OK.kilit) OK.kilit.release().catch(function(){}); OK=null; okOnce=false; document.documentElement.classList.remove('ok-ac','ok-kay'); }
+  function okKapat(){ if(!OK) return; if(KV.is){ cancelAnimationFrame(KV.is.raf); KV.is=null; } KVR=[]; okPanelKapat(); OK.kok.remove(); if(OK.kilit) OK.kilit.release().catch(function(){}); OK=null; okOnce=false; document.documentElement.classList.remove('ok-ac','ok-kay','ok-tam','ok-cub'); }
   /* Okurken ekran kararmasın (destekleyen telefonlarda) */
   function okUyanik(){ try{ if(navigator.wakeLock&&document.visibilityState==='visible') navigator.wakeLock.request('screen').then(function(k){ if(OK) OK.kilit=k; else k.release(); }).catch(function(){}); }catch(e){} }
   document.addEventListener('visibilitychange',function(){ if(OK&&document.visibilityState==='visible') okUyanik(); });
   function okIki(p){ return OK.d.mod==='sayfa'&&okCift()&&(p-p%2)<604; }
   function okSureler(p,iki){ if(iki) p-=p%2; var x=SYF[p][0], e=SYF[p+(iki?2:1)]||[115,1], y=e[1]>1?e[0]:e[0]-1; return y===x?x+'. '+S[x-1][0]:S[x-1][0]+(y-x>1?' – ':' · ')+S[y-1][0]; }  /* sayfadaki sûreler */
   function okYer(s,a,p){  /* kalınan yeri yaz, başlığı ve adresi güncelle */
-    var d=OK.d; d.s=s; d.a=a; okYaz(); OK.p=p;
+    var d=OK.d; d.s=s; d.a=a; okYaz(); OK.p=p; okCub(false);
     document.getElementById('okAd').textContent=OK.d.mod==='sayfa'?okSureler(p,okIki(p)):s+'. '+S[s-1][0]; document.getElementById('okAlt').textContent=okCuz(p)+'. cüz · sayfa '+(okIki(p)?(p-p%2)+'–'+(p-p%2+1):p);
     var h='#/oku/'+p; if(location.hash!==h){ try{ history.replaceState(history.state,'',h); son=h; }catch(e){} }
   }
-  function okCiz(){ if(KV.is) okKivBit(false); KVR=[]; okOto(false); OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ var v=b.dataset.md===OK.d.mod; b.classList.toggle('on',v); b.setAttribute('aria-pressed',v); }); OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
+  function okCiz(){ if(KV.is) okKivBit(false); KVR=[]; okOto(false); okMenuBoy(); OK.kok.querySelectorAll('.ok-sec button').forEach(function(b){ var v=b.dataset.md===OK.d.mod; b.classList.toggle('on',v); b.setAttribute('aria-pressed',v); }); OK.kok.classList.toggle('kayan',OK.d.mod==='kayan'); if(OK.d.mod==='kayan') okKayan(); else okSayfali(); }
   /* --- sayfa sayfa: 605 boş kap yan yana, yalnız yakındaki sayfalar doldurulur. Sağdan sola dizilir ama kap soldan sağadır; bölümler ters yazılır --- */
   function okSayfali(){
     var g=document.getElementById('okGov'), h=''; h='<section class="ok-sy bos-sy" aria-hidden="true"></section>'; for(var i=SYF.length-1;i>=0;i--) h+='<section class="ok-sy" data-p="'+i+'"></section>';  /* sayfalar ters yazılır; CSS order kullanma: 604 sayfada açılışı 20 saniye kilitliyordu */  /* iki sayfa düzeninde 604'ün karşısı */
@@ -693,7 +700,7 @@ mark{background:#6b5620;color:#fff}
     gl.clearColor(0,0,0,0); gl.clear(gl.COLOR_BUFFER_BIT); gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
   }
   function okKivBas(yon,ust){  /* yon 1: sonraki sayfa, -1: önceki */
-    if(KV.is) okKivBit(KV.is.son); var cift=okCift(), p=OK.p, e=p-p%2, q=cift?e+2*yon:p+yon; if(q<0||q>604||!okKivVar()) return false;
+    okCub(false); if(KV.is) okKivBit(KV.is.son); var cift=okCift(), p=OK.p, e=p-p%2, q=cift?e+2*yon:p+yon; if(q<0||q>604||!okKivVar()) return false;
     okDoldur(p); var gl=KV.gl, bos=null, L=(cift?(yon>0?[e+1,e+2,e]:[e,e-1,e+1]):[yon>0?p:p-1]).map(function(n){ if(n<=604) return okResim(n); bos=document.createElement('canvas'); bos.width=bos.height=2; var x=bos.getContext('2d'); x.fillStyle=getComputedStyle(OK.kok).backgroundColor; x.fillRect(0,0,2,2); return bos; }), c=L[0], en=gl.getParameter(gl.MAX_TEXTURE_SIZE);
     if(L.some(function(x){ return !x||x.width*2>en||x.height>en; })) return false;
     var W=OK.ray.clientWidth/(cift?2:1), H=OK.ray.clientHeight, P=cift?KV.iki:KV.tek; KV.c.width=c.width*(cift?2:1); KV.c.height=c.height; gl.viewport(0,0,KV.c.width,KV.c.height); gl.useProgram(P.p);
@@ -757,11 +764,11 @@ mark{background:#6b5620;color:#fff}
   }
   function okGit(s,a){ okPanelKapat(); var d=OK.d; d.s=s; d.a=a; okCiz(); }
   /* --- alttan açılan pano: âyet · git · görünüm --- */
-  function okPanel(h){ okPanelKapat(); var k=document.createElement('div'); k.className='ok-pn'; k.id='okPn'; k.innerHTML='<div class="ok-dim"></div><div class="ok-pan" role="dialog" aria-modal="true"><i class="tut"></i>'+h+'</div>'; OK.kok.appendChild(k);
+  function okPanel(h){ okPanelKapat(); okCub(false); var k=document.createElement('div'); k.className='ok-pn'; k.id='okPn'; k.innerHTML='<div class="ok-dim"></div><div class="ok-pan" role="dialog" aria-modal="true"><i class="tut"></i>'+h+'</div>'; OK.kok.appendChild(k);
     var pan=k.lastChild, y0=null; k.firstChild.onclick=okPanelKapat;
     pan.addEventListener('touchstart',function(e){ y0=pan.scrollTop<=0?e.touches[0].clientY:null; },{passive:true}); pan.addEventListener('touchend',function(e){ if(y0!=null&&e.changedTouches[0].clientY-y0>70) okPanelKapat(); },{passive:true}); return pan; }
   function okPanelKapat(){ var k=document.getElementById('okPn'); if(k) k.remove(); [].forEach.call(document.querySelectorAll('.ok-ay.sc'),function(e){ e.classList.remove('sc'); }); }
-  document.addEventListener('click',function(e){ if(!OK||!e.target.closest) return; var v=e.target.closest('.ok-ay'); if(v&&!(getSelection&&String(getSelection()).length)) okAyet(+v.dataset.s,+v.dataset.a,v); });
+  document.addEventListener('click',function(e){ if(!OK||!e.target.closest) return; var v=e.target.closest('.ok-ay'); if(v&&!(getSelection&&String(getSelection()).length)) okAyet(+v.dataset.s,+v.dataset.a,v); else if(!v&&e.target.closest('#okRay')&&document.documentElement.classList.contains('ok-tam')) okCub(!document.documentElement.classList.contains('ok-cub')); });
   function okAyet(s,a,v){
     var im=OK.d.im, var_=im&&im.s===s&&im.a===a, mk=MEAL.filter(function(m){ return !m.ar&&!m.bel&&secili.indexOf(m.k)>=0; })[0]||MEAL[0];
     var pan=okPanel('<h2>'+esc(S[s-1][0])+' '+a+(secdeMi(s,a)?' <small class="scd-ad">۩ Secde âyeti</small>':'')+'</h2><div id="okM"><p class="yuk">Yükleniyor…</p></div><div class="ok-dg"><button type="button" id="okKk">Kelime kelime</button><a href="#/'+s+'/'+a+'">Bütün mealler</a><button type="button" id="okIm">'+(var_?'İşareti kaldır':'İşaret koy')+'</button></div>');
